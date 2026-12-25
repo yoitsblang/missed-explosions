@@ -70,7 +70,7 @@ Red circles mark the place. Pictures are 79″ wide, from surveys taken at other
 4. Left out everything within 10″ of an entry in the Open Supernova Catalog, the lists of D. Bishop (Rochester Astronomy, 2013 to 2020) and the Gaia Science Alerts.
 5. Looked up each one left by hand at the Transient Name Server, 30″ around the place, on 25 December 2026. All 47 gave nothing, or only a different event: S1 (SN 2008fj, same galaxy), S10 (AT 2026imo, 10″ away, a 2026 event), S13 (SN 2026abyk, 19″ away, a 2026 event), S21 (AT 2022py, 13″ away, a 2022 event), S32 (SN 2014O, 16″ away, a February 2014 event) and S37 (SN 2022cru, 13″ away, a 2022 event).
 
-The same search also caught events near galaxies that others had already listed. 503 of those have a class in the Open Supernova Catalog or the Gaia Alerts: 500 are supernovae, 2 are "LBV or IIn", 1 is unclear. That flatters the method a little, because those lists mostly classify what already looks like a supernova. More candidates from the same search are still being checked.
+The same search also caught events near galaxies that others had already listed. 503 of those have a class in the Open Supernova Catalog or the Gaia Alerts: 500 are supernovae, 2 are "LBV or IIn", 1 is unclear. That flatters the method a little, because those lists mostly classify what already looks like a supernova. 117 more candidates from the same search are in [waiting_for_lookup.csv](waiting_for_lookup.csv), put here on 25 December 2026. They are in none of the downloaded lists, but have not been looked up at the Transient Name Server yet, so some will turn out to be registered.
 
 ## The four looked at hardest
 
