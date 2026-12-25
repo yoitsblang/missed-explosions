@@ -6,7 +6,7 @@ There are two lists. 121 events sit on the larger galaxies of the 2MASS catalogu
 
 **[Both lists, with places and dates](LIST.md)** · as table files: [large galaxies](list.csv), [small galaxies](small_galaxies.csv), [photos by a second telescope](chance_photos.csv) · every single visit: [large](light_curves.csv), [small](small_galaxies_light_curves.csv)
 
-First 47 events: 25 December 2026, early morning. The rest were added later the same day, after every candidate had been compared with the full public list of the Transient Name Server (the official register, 217,852 objects, its file of 25 December 2026, 00:00 UT) and with everything reported there up to 09:16 that morning (New York time). 
+First 47 events: 25 December 2026, early morning. The rest were added later the same day, after every candidate had been compared with the full public list of the Transient Name Server (the official register, 217,852 objects, its file of 25 December 2026, 00:00 UT) and with everything reported there up to 10:00 that morning (New York time) (New York time). 
 
 **Corrected the same day.** Six numbers of the first list are gone. A second, separate check searched 11 more lists and broke them, or left too much doubt:
 
@@ -17,18 +17,18 @@ First 47 events: 25 December 2026, early morning. The rest were added later the 
 | S88 | ZTF sent out 49 public alerts, ZTF18abvueau, from September to December 2018, with the shape of a type Ia supernova. Never registered. |
 | S116, S122, S126 | Faint, near the core, and their blue and red light rose too little for a new point of light. Not disproved, but too doubtful for this list. |
 
-## Caught twice: 14 of them are on photos from Chile
+## Caught twice: 37 of them are on photos from Chile
 
 The strongest check I could think of: did any other telescope happen to look at the same spot at the right time? The Dark Energy Camera in Chile photographed large parts of the southern sky in those years, for other reasons, and its archive is public. For every event I looked for photos taken while Gaia saw it, subtracted a photo of the same spot from another year, and measured what was left.
 
-**14 events show a new point of light, on 16 photos**: S2, S6, S10, S33, S34, S39, S59, S60, S130, S131, S134, S137, S138 and S146. It sits 0.10″ from Gaia's place in the middle case and 0.19″ at most. So these are real new lights in the sky, seen by two telescopes, and not a fault in Gaia's data.
+**37 events show a new point of light, on 39 photos**: S2, S6, S10, S33, S34, S39, S59, S60, S70, S71, S73, S78, S106, S107, S117, S121, S130, S131, S134, S137, S138, S146, S147, S148, S150, S151, S158, S167, S168, S171, S172, S173, S175, S180, S183, S184 and S189. It sits 0.12″ from Gaia's place in the middle case and 0.20″ at most. So these are real new lights in the sky, seen by two telescopes, and not a fault in Gaia's data.
 
 ![photos of the events](chance_photos.jpg)
 
 Each row of three: during the event, another year, the difference. Pictures are 21″ wide.
 
-- **Photos from before.** For S33, S52 and S132 there is a photo from before the explosion, and the point is not there yet. The shortest gap: S52, 25 days before Gaia first saw it.
-- **Not clear:** S17 (2015-08-18, Gaia had it at G 20.9); S31 (2017-06-19, before Gaia saw it); S54 (2016-12-31, Gaia had it at G 20.1); S144 (2016-08-26, Gaia had it at G 21.2). There the bright core of the galaxy does not subtract cleanly.
+- **Photos from before.** For S33, S52, S102 and S132 there is a photo from before the explosion, and the point is not there yet. The shortest gap: S52, 25 days before Gaia first saw it.
+- **Not clear:** S17 (2015-08-18, in a long gap between two Gaia visits); S31 (2017-06-19, before Gaia saw it); S54 (2016-12-31, Gaia had it at G 20.1); S77 (2015-09-12, Gaia had it at G 22.2); S81 (2016-08-28, in a long gap between two Gaia visits); S96 (2016-06-07, Gaia had it at G 21.1); S144 (2016-08-26, Gaia had it at G 21.2); S159 (2018-07-17, Gaia had it at G 20.4); S169 (2015-11-05, Gaia had it at G 21.7); S181 (2016-09-25, Gaia had it at G 21.7). There the bright core of the galaxy does not subtract cleanly, or the light was already very faint.
 - **How often this fools itself:** the same steps with two photos that were both taken outside the event gave 0 false points in 4 tries.
 
 A point counts as seen when it stands out by more than 8 times the noise, lies within 0.5″ of Gaia's place in both directions, at least 8 stars line the two photos up, and there is no dark spot right beside it (that would mean the core moved or blurred between the two photos). S2 and S59 are judged by eye: the point is plain to see, but only 6 and 7 stars line their photos up. All measurements: [chance_photos.csv](chance_photos.csv).
@@ -110,7 +110,7 @@ The same search, away from the 2MASS galaxies. Here most candidates turn out to 
 - 1 that Noel McDermott registered a few hours before this list went out (AT 2015kq).
 - 20 where the galaxy is too faint to be sure of, or no galaxy can be seen.
 
-That leaves 62, each on a galaxy one can see in the picture. 31 of them had the "SN" label already in 2022. They were compared with the same lists as the others (register, Open Supernova Catalog, Rochester pages, CBAT, MASTER, OGLE, ASAS-SN tables, ZTF alerts north of -31°). About 240 more without a label are still to be looked at.
+That leaves 62, each on a galaxy one can see in the picture. 31 of them had the "SN" label already in 2022. They were compared with the same lists as the others (register, Open Supernova Catalog, Rochester pages, CBAT, MASTER, OGLE, ASAS-SN tables, ZTF alerts north of -31°). The separate checker that went through the first list has not gone through this one. About 240 more without a label are still to be looked at.
 
 ## What is not proven
 

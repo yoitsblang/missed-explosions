@@ -4,7 +4,7 @@ Star explosions that ESA's Gaia satellite recorded between 2014 and 2020, found 
 
 | Folder | What is in it |
 |---|---|
-| [supernovae](supernovae/README.md) | 183 probable supernovae in other galaxies, 2014 to 2019 (14 of them also caught by a telescope in Chile): places, dates, light curves, pictures, and a direct count of how many explosions the surveys missed in the bright middles of galaxies |
+| [supernovae](supernovae/README.md) | 183 probable supernovae in other galaxies, 2014 to 2019 (37 of them also caught by a telescope in Chile): places, dates, light curves, pictures, and a direct count of how many explosions the surveys missed in the bright middles of galaxies |
 | [nova-scuti-2013-14](nova-scuti-2013-14/README.md) | A probable nova in our own galaxy that went off between September 2013 and April 2014 |
 
 **Read this first.** "Reported nowhere" means: not in the lists named on each page, on the date given there. Gaia's own automatic classifier had already put the label "SN" on 124 of the 183 supernovae, and on 86 of them back in June 2022 (Gaia DR3), without anyone reporting them one by one. Six events of the first version were taken out again on 25 December 2026, one of them because it was a supernova known since 2015; the [page](supernovae/README.md) says which and why. Nobody took a proper spectrum of any of these while they were bright, as far as I know, and now nobody can. So they stay *probable*, and a careful reader should treat the list as candidates.
