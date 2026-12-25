@@ -2,9 +2,12 @@
 import json,math,numpy as np
 P='F:/Clusters/nova/sn/'; C=json.load(open(P+'cand.json')); v=json.load(open(P+'verdict.json')); H=json.load(open(P+'tns_hit.json')); T={x['id']:x for x in json.load(open(P+'table.json'))}
 MC={'4584235993385708416','1048679216654277376','1111742736860747008','3288591935255940992','4529488526309607040','1443723745830922752'}
+SO=set(json.load(open(P+'seen_by_others.json'))); OU=set(json.load(open(P+'out.json')))
 yr=lambda s:float(s[:4])+float(s[5:7])/12
 def st(c):
     i=c['id']; h=[q for q in H.get(i,[]) if q[0]<3 and int(q[3][:4])<=2021]
+    if i in SO: return 'known'
+    if i in OU: return None
     if c['known'] or any(q[7]<'2026-12-01' for q in h): return 'known'
     if i in v and (v[i]['keep'] or (h and v[i]['both']!='no')): return 'missed'
 R=[(st(c),c) for c in C if c['gal'] and c['id'] not in MC and c['mn']<19]; R=[r for r in R if r[0]]

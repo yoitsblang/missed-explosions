@@ -4,10 +4,10 @@ Star explosions that ESA's Gaia satellite recorded between 2014 and 2020, found 
 
 | Folder | What is in it |
 |---|---|
-| [supernovae](supernovae/README.md) | 127 probable supernovae in other galaxies, 2014 to 2019: places, dates, light curves, pictures, and a direct count of how many explosions the surveys missed in the bright middles of galaxies |
+| [supernovae](supernovae/README.md) | 121 probable supernovae in other galaxies, 2014 to 2019: places, dates, light curves, pictures, and a direct count of how many explosions the surveys missed in the bright middles of galaxies |
 | [nova-scuti-2013-14](nova-scuti-2013-14/README.md) | A probable nova in our own galaxy that went off between September 2013 and April 2014 |
 
-**Read this first.** "Reported nowhere" means: not in the lists named on each page, on the date given there. Gaia's own automatic classifier had already put the label "SN" on 65 of the 127 supernovae, without anyone reporting them. Nobody took a proper spectrum of any of these while they were bright, as far as I know, and now nobody can. So they stay *probable*, and a careful reader should treat the list as candidates.
+**Read this first.** "Reported nowhere" means: not in the lists named on each page, on the date given there. Gaia's own automatic classifier had already put the label "SN" on 62 of the 121 supernovae, and on 55 of them back in June 2022 (Gaia DR3), without anyone reporting them one by one. Six events of the first version were taken out again on 25 December 2026, one of them because it was a supernova known since 2015; the [page](supernovae/README.md) says which and why. Nobody took a proper spectrum of any of these while they were bright, as far as I know, and now nobody can. So they stay *probable*, and a careful reader should treat the list as candidates.
 
 Others are working through the same data. Noel McDermott registered six Gaia DR4 supernova candidates at the Transient Name Server on 14 December 2026 ([AstroNote 2026-378](https://www.wis-tns.org/astronotes/astronote/2026-378)), and Deepnil Ray, Phuong Cao, Simonluca Landi and others have registered several hundred more since. Events they already registered are left out here. If I missed one, please open an issue and I will credit it.
 
