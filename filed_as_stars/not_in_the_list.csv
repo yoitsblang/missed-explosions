@@ -1,0 +1,438 @@
+filed_as,ra_deg,dec_deg,why
+ZTF J204650.10+022555.8,311.70877,2.43218,glare of a bright star
+ZTF J150757.87+581702.3,226.99116,58.28398,weak or too short a light curve
+ZTF J185252.26+505836.4,283.21776,50.97678,weak or too short a light curve
+ZTF J174433.08+171815.6,266.13785,17.30436,only 2018 data
+ZTF J155642.61+432313.8,239.17756,43.38719,weak or too short a light curve
+ZTF J160014.47+394750.4,240.06032,39.79736,weak or too short a light curve
+ZTF J172813.17+511537.4,262.05491,51.26039,in a list: paper/SIMBAD: 0.14 ZTF18aaybkrg SN?
+ZTF J183742.87+450002.0,279.42863,45.00056,weak or too short a light curve
+ZTF J214850.59+200123.1,327.21081,20.02311,no sharp new point of light in the pictures
+ZTF J121613.12+612642.5,184.05469,61.44515,weak or too short a light curve
+ZTF J002213.14+513943.0,5.55477,51.66197,"SIMBAD: ['WISE J002213.14+513943.1', 'AGN']"
+ZTF J165941.01+310354.8,254.92089,31.06525,weak or too short a light curve
+ZTF J181622.35+391835.7,274.09313,39.30993,weak or too short a light curve
+ZTF J172247.56+504931.6,260.69817,50.82546,no sharp new point of light in the pictures
+ZTF J192615.93+501225.7,291.56638,50.20714,weak or too short a light curve
+ZTF J182833.54+382424.3,277.13976,38.40677,no sharp new point of light in the pictures
+ZTF J171129.61+462204.1,257.87339,46.36782,weak or too short a light curve
+ZTF J172410.87+300704.1,261.0453,30.11783,weak
+ZTF J183352.92+591120.3,278.47052,59.18899,weak
+ZTF J175247.63+395805.6,268.19846,39.96825,weak
+ZTF J205749.19+182602.4,314.45496,18.434,weak or too short a light curve
+ZTF J165413.37+430420.9,253.55575,43.07249,weak
+ZTF J185124.04+543811.9,282.8502,54.63665,weak or too short a light curve
+ZTF J181300.11+475907.1,273.25047,47.98532,weak or too short a light curve
+ZTF J155917.57+455448.5,239.82321,45.91349,weak or too short a light curve
+ZTF J144613.94+490723.2,221.55812,49.12312,weak or too short a light curve
+ZTF J021921.89-025817.5,34.84124,-2.97155,glare of a bright star
+ZTF J173932.05+032332.1,264.88357,3.39227,glare of a bright star
+ZTF J142946.45+385140.3,217.44356,38.86122,glare of a bright star
+ZTF J173546.35+195035.9,263.94313,19.84333,glare of a bright star
+ZTF J181452.00+394357.9,273.71668,39.73276,glare of a bright star
+ZTF J142944.64+385154.2,217.436,38.86507,glare of a bright star
+ZTF J203402.33+181106.5,308.50971,18.18516,glare of a bright star
+ZTF J183518.30+315851.4,278.82627,31.98097,glare of a bright star
+ZTF J191848.21+373508.4,289.70089,37.58569,glare of a bright star
+ZTF J172508.25+371042.7,261.28438,37.17853,glare of a bright star
+ZTF J174352.92+690425.5,265.97051,69.07377,glare of a bright star
+ZTF J175309.39-055533.0,268.28913,-5.92585,"erratic, not one smooth flare"
+ZTF J203008.83+100203.3,307.53683,10.03427,glare of a bright star
+ZTF J183331.09+332423.3,278.37955,33.40648,"erratic, not one smooth flare"
+ZTF J231153.93+323957.7,347.97474,32.66603,glare of a bright star
+ZTF J194834.73+554330.3,297.14471,55.7251,glare of a bright star
+ZTF J183638.76+442124.8,279.16153,44.35689,glare of a bright star
+ZTF J184842.13+322947.2,282.17558,32.49645,glare of a bright star
+ZTF J190846.43+344536.3,287.19348,34.76009,glare of a bright star
+ZTF J181454.65+364011.9,273.72771,36.66999,glare of a bright star
+ZTF J192201.14+523902.5,290.50477,52.65071,glare of a bright star
+ZTF J180120.35+153016.1,270.33482,15.50448,glare of a bright star
+ZTF J142947.00+385140.4,217.44584,38.86125,glare of a bright star
+ZTF J201936.31+130037.7,304.90131,13.01049,glare of a bright star
+ZTF J184421.52+232530.2,281.08969,23.42506,glare of a bright star
+ZTF J193010.86+460851.9,292.54528,46.14777,glare of a bright star
+ZTF J190617.09+300436.8,286.57122,30.0769,glare of a bright star
+ZTF J202824.12+601520.4,307.10053,60.25569,glare of a bright star
+ZTF J182631.12+515949.4,276.62969,51.99708,glare of a bright star
+ZTF J223836.85+333241.2,339.65358,33.5448,glare of a bright star
+ZTF J185919.72+413811.6,284.83219,41.63657,glare of a bright star
+ZTF J214109.17+254304.5,325.28825,25.71793,glare of a bright star
+ZTF J190633.87+303415.0,286.64116,30.57086,glare of a bright star
+ZTF J213652.61+334305.4,324.21922,33.71818,glare of a bright star
+ZTF J190119.68+442312.0,285.33202,44.38669,glare of a bright star
+ZTF J165539.71+473528.2,253.91548,47.59119,glare of a bright star
+ZTF J193118.23+472851.3,292.82597,47.48093,glare of a bright star
+ZTF J185547.78+301843.3,283.94909,30.31203,glare of a bright star
+ZTF J144210.14+310812.1,220.54227,31.1367,glare of a bright star
+ZTF J175646.43+700453.1,269.19346,70.08144,glare of a bright star
+ZTF J190715.01+385742.6,286.81257,38.96186,glare of a bright star
+ZTF J171353.25-181308.3,258.47191,-18.21898,glare of a bright star
+ZTF J200218.73+521244.0,300.57808,52.21223,glare of a bright star
+ZTF J181643.22+373830.9,274.18012,37.64194,glare of a bright star
+ZTF J170440.69-182839.9,256.16958,-18.47777,glare of a bright star
+ZTF J131655.48+522639.6,199.2312,52.44434,"erratic, not one smooth flare"
+ZTF J183351.41+303813.2,278.46423,30.637,glare of a bright star
+ZTF J183551.11+365559.6,278.96296,36.93324,glare of a bright star
+ZTF J191044.04+313803.7,287.68354,31.63438,glare of a bright star
+ZTF J155049.16+482856.5,237.70486,48.48238,glare of a bright star
+ZTF J182059.59+083741.5,275.24831,8.6282,glare of a bright star
+ZTF J200311.12+523431.6,300.79634,52.57546,glare of a bright star
+ZTF J192747.75+481036.2,291.94896,48.17675,glare of a bright star
+ZTF J191800.26+380939.5,289.50112,38.16098,glare of a bright star
+ZTF J193849.53+515004.0,294.70638,51.83445,glare of a bright star
+ZTF J211550.52+112842.5,318.96052,11.47848,glare of a bright star
+ZTF J192447.58+433114.5,291.19826,43.52072,glare of a bright star
+ZTF J180229.05+153349.4,270.62106,15.56374,glare of a bright star
+ZTF J183746.94+182629.1,279.44562,18.44144,glare of a bright star
+ZTF J141930.11+404231.5,214.8755,40.70876,"erratic, not one smooth flare"
+ZTF J183927.15+452150.6,279.86316,45.36408,glare of a bright star
+ZTF J212529.90+271235.4,321.3746,27.20985,glare of a bright star
+ZTF J192446.81+452048.4,291.19506,45.3468,glare of a bright star
+ZTF J181353.30+321717.8,273.47211,32.2883,glare of a bright star
+ZTF J191034.07+460652.9,287.64197,46.1147,glare of a bright star
+ZTF J183003.11+370316.1,277.51296,37.05449,glare of a bright star
+ZTF J175841.71+153638.8,269.67381,15.61079,glare of a bright star
+ZTF J192243.68+441724.9,290.68202,44.29026,glare of a bright star
+ZTF J184142.63+613249.1,280.42765,61.54699,glare of a bright star
+ZTF J143330.05+091226.1,218.37523,9.20727,glare of a bright star
+ZTF J181754.08+320159.1,274.47537,32.03309,glare of a bright star
+ZTF J175444.81+234644.7,268.68671,23.7791,"erratic, not one smooth flare"
+ZTF J195501.84+040338.4,298.75769,4.06068,glare of a bright star
+ZTF J115304.09+374139.2,178.26708,37.69423,glare of a bright star
+ZTF J172911.42+595520.4,262.29762,59.92234,glare of a bright star
+ZTF J192919.07+462124.9,292.32946,46.35693,glare of a bright star
+ZTF J191534.30+413532.9,288.89293,41.59249,glare of a bright star
+ZTF J171807.04+471537.7,259.52934,47.26049,glare of a bright star
+ZTF J172131.73+315138.4,260.38223,31.86068,glare of a bright star
+ZTF J202610.20+592030.1,306.54252,59.34171,glare of a bright star
+ZTF J213943.37+234109.6,324.93071,23.68601,glare of a bright star
+ZTF J170212.83+230826.7,255.55347,23.14077,glare of a bright star
+ZTF J183956.34+404432.0,279.98476,40.74223,glare of a bright star
+ZTF J184131.85+412320.6,280.38271,41.38906,glare of a bright star
+ZTF J184023.49+413247.9,280.0979,41.54665,glare of a bright star
+ZTF J190524.93+313420.6,286.35391,31.5724,glare of a bright star
+ZTF J183357.24+472137.5,278.48854,47.36042,glare of a bright star
+ZTF J155701.67+531451.1,239.25698,53.24753,glare of a bright star
+ZTF J195854.11+630159.4,299.72547,63.03318,glare of a bright star
+ZTF J185435.34+330541.4,283.64728,33.09486,glare of a bright star
+ZTF J183251.41+372555.6,278.21421,37.43212,glare of a bright star
+ZTF J203040.66+155323.3,307.66943,15.88981,glare of a bright star
+ZTF J205947.19+111932.9,314.94665,11.32581,glare of a bright star
+ZTF J210451.16+300207.1,316.21319,30.03531,glare of a bright star
+ZTF J170806.67-200614.0,257.02783,-20.1039,glare of a bright star
+ZTF J191342.96+380624.8,288.42902,38.1069,glare of a bright star
+ZTF J191155.27+512314.0,287.98032,51.38723,"erratic, not one smooth flare"
+ZTF J184309.68+212020.1,280.79035,21.33894,glare of a bright star
+ZTF J204939.75+245155.3,312.41565,24.86537,glare of a bright star
+ZTF J211028.15+321528.1,317.6173,32.25781,glare of a bright star
+ZTF J191656.90+441041.9,289.23712,44.17833,glare of a bright star
+ZTF J222438.12+411823.6,336.15887,41.30656,glare of a bright star
+ZTF J185152.69+371749.4,282.96958,37.29706,glare of a bright star
+ZTF J190133.08+404102.9,285.38784,40.68414,"erratic, not one smooth flare"
+ZTF J192815.60+410108.7,292.06502,41.0191,glare of a bright star
+ZTF J170937.25-195128.5,257.40522,-19.85794,glare of a bright star
+ZTF J173340.46+343218.9,263.41859,34.53861,"erratic, not one smooth flare"
+ZTF J182057.72+165104.7,275.24053,16.85131,glare of a bright star
+ZTF J192428.62+371116.7,291.11928,37.18798,glare of a bright star
+ZTF J190418.35+310019.5,286.07647,31.00542,glare of a bright star
+ZTF J230953.68+482336.0,347.47368,48.39335,glare of a bright star
+ZTF J192343.88+374430.1,290.93284,37.74172,glare of a bright star
+ZTF J173950.54+411851.3,264.96062,41.31426,glare of a bright star
+ZTF J195824.35+664726.1,299.6015,66.7906,glare of a bright star
+ZTF J190648.66+333856.1,286.70279,33.64893,glare of a bright star
+ZTF J215139.38+704728.2,327.91412,70.79119,glare of a bright star
+ZTF J192110.60+452519.3,290.29418,45.42203,glare of a bright star
+ZTF J190537.07+360814.3,286.40446,36.13731,"erratic, not one smooth flare"
+ZTF J173750.99+371857.8,264.46247,37.31606,glare of a bright star
+ZTF J174230.36+375431.8,265.62654,37.90886,glare of a bright star
+ZTF J185710.42+321112.6,284.29345,32.18685,glare of a bright star
+ZTF J182252.82+405456.9,275.7201,40.91581,glare of a bright star
+ZTF J200856.50+101034.1,302.23543,10.17615,glare of a bright star
+ZTF J175511.22+155259.5,268.79676,15.8832,glare of a bright star
+ZTF J165239.77+302448.0,253.16571,30.41336,glare of a bright star
+ZTF J183030.90+405829.4,277.62876,40.97484,glare of a bright star
+ZTF J205815.17+235339.9,314.56322,23.89442,glare of a bright star
+ZTF J183612.29+395405.9,279.05122,39.90164,glare of a bright star
+ZTF J190940.91+314540.6,287.4205,31.76128,glare of a bright star
+ZTF J194905.33+475123.2,297.27224,47.85645,glare of a bright star
+ZTF J185343.53+380104.7,283.43139,38.01798,glare of a bright star
+ZTF J190115.89+520122.5,285.31624,52.02292,glare of a bright star
+ZTF J175326.51+160800.4,268.36046,16.13347,glare of a bright star
+ZTF J173543.44+450926.6,263.93103,45.15741,glare of a bright star
+ZTF J190136.63+391040.1,285.40264,39.17782,glare of a bright star
+ZTF J185848.00+480706.1,284.70001,48.11837,glare of a bright star
+ZTF J143840.99+444924.0,219.67082,44.82335,"erratic, not one smooth flare"
+ZTF J192441.75+381536.1,291.17399,38.26003,glare of a bright star
+ZTF J175834.53+020807.4,269.6439,2.1354,glare of a bright star
+ZTF J181714.74+375132.0,274.31145,37.8589,camera ghost of a bright star
+ZTF J190626.36+445033.8,286.60985,44.84274,glare of a bright star
+ZTF J174015.15+153757.6,265.06313,15.63269,glare of a bright star
+ZTF J182326.71+232722.1,275.86133,23.45616,glare of a bright star
+ZTF J183356.97+310757.7,278.4874,31.13271,glare of a bright star
+ZTF J190126.99+305904.9,285.36249,30.98471,glare of a bright star
+ZTF J190449.65+330320.7,286.20689,33.05576,glare of a bright star
+ZTF J185245.63+513522.9,283.19015,51.5897,glare of a bright star
+ZTF J184306.35+224700.8,280.77648,22.78357,glare of a bright star
+ZTF J171815.63+303401.3,259.56514,30.56705,glare of a bright star
+ZTF J202023.86+642819.8,305.09942,64.47217,glare of a bright star
+ZTF J171911.32+251737.4,259.79719,25.29373,glare of a bright star
+ZTF J185906.91+412640.2,284.77881,41.44451,glare of a bright star
+ZTF J190705.10+451642.0,286.77129,45.27835,glare of a bright star
+ZTF J190940.97+381405.2,287.42075,38.23479,camera ghost of a bright star
+ZTF J222817.71+451027.8,337.0738,45.1744,glare of a bright star
+ZTF J175414.80+382956.6,268.56169,38.49908,glare of a bright star
+ZTF J191240.80+484323.1,288.17,48.7231,glare of a bright star
+ZTF J183554.86+400523.2,278.97861,40.0898,glare of a bright star
+ZTF J191237.69+613730.7,288.15705,61.6252,glare of a bright star
+ZTF J204817.16+182343.8,312.07151,18.39552,glare of a bright star
+ZTF J174958.63+302813.4,267.4943,30.47039,glare of a bright star
+ZTF J203129.96+163242.7,307.87484,16.54521,glare of a bright star
+ZTF J185109.87+442630.5,282.79113,44.44181,glare of a bright star
+ZTF J191119.31+371844.0,287.83049,37.31224,glare of a bright star
+ZTF J191515.74+404344.0,288.81562,40.72891,glare of a bright star
+ZTF J194546.76+461654.9,296.44486,46.28193,glare of a bright star
+ZTF J201124.29+595637.1,302.85122,59.94364,glare of a bright star
+ZTF J143325.91+292933.5,218.35799,29.49265,no sharp new point of light in the pictures
+ZTF J175328.05+160759.6,268.36689,16.13323,glare of a bright star
+ZTF J195500.75+040736.2,298.75313,4.12673,glare of a bright star
+ZTF J190406.16+295727.0,286.0257,29.95751,camera ghost of a bright star
+ZTF J175734.43+113154.7,269.39347,11.53188,glare of a bright star
+ZTF J183406.12+382616.1,278.52554,38.43783,glare of a bright star
+ZTF J212009.26+243459.5,320.03862,24.58322,glare of a bright star
+ZTF J183430.42+314344.6,278.62676,31.72908,glare of a bright star
+ZTF J204523.19+110822.3,311.34664,11.13953,glare of a bright star
+ZTF J174544.57+345146.1,266.43571,34.86282,glare of a bright star
+ZTF J182503.27+513622.8,276.26363,51.60636,glare of a bright star
+ZTF J191040.64+470302.3,287.66937,47.05064,glare of a bright star
+ZTF J190803.80+304731.9,287.01585,30.79222,glare of a bright star
+ZTF J210600.19+310834.3,316.50083,31.14287,glare of a bright star
+ZTF J190623.12+375521.9,286.59637,37.92275,glare of a bright star
+ZTF J204023.37+201638.3,310.09738,20.27733,glare of a bright star
+ZTF J184954.38+371056.2,282.47661,37.18229,camera ghost of a bright star
+ZTF J191411.56+375611.1,288.5482,37.93644,camera ghost of a bright star
+ZTF J174747.47+300152.3,266.94782,30.03121,glare of a bright star
+ZTF J185420.37+360002.6,283.58488,36.00073,glare of a bright star
+ZTF J213223.94+233654.9,323.09979,23.61527,glare of a bright star
+ZTF J190620.25+303835.3,286.58441,30.64314,glare of a bright star
+ZTF J184145.03+414333.2,280.43763,41.72589,glare of a bright star
+ZTF J190054.34+522646.8,285.22644,52.44634,glare of a bright star
+ZTF J180617.35+324601.9,271.57232,32.7672,glare of a bright star
+ZTF J175957.84+442202.6,269.99102,44.3674,glare of a bright star
+ZTF J183414.41+405516.2,278.56007,40.92117,glare of a bright star
+ZTF J190120.03+324104.9,285.33347,32.68471,glare of a bright star
+ZTF J185824.95+362534.0,284.60396,36.42612,glare of a bright star
+ZTF J162125.00+440521.7,245.3542,44.08938,"erratic, not one smooth flare"
+ZTF J165758.39+415922.7,254.49331,41.98964,glare of a bright star
+ZTF J183520.95+453016.1,278.83733,45.50449,camera ghost of a bright star
+ZTF J192152.64+365545.9,290.46934,36.92943,camera ghost of a bright star
+ZTF J181931.47+604707.9,274.88114,60.78554,glare of a bright star
+ZTF J192440.07+381204.6,291.16697,38.20128,camera ghost of a bright star
+ZTF J205749.64+301036.0,314.45684,30.17667,glare of a bright star
+ZTF J145530.19+304019.0,223.87582,30.67196,camera ghost of a bright star
+ZTF J185434.50+444246.4,283.64375,44.7129,camera ghost of a bright star
+ZTF J181114.85+390601.0,272.8119,39.10029,glare of a bright star
+ZTF J181640.71+370136.9,274.16966,37.02692,glare of a bright star
+ZTF J183428.11+514655.3,278.61713,51.78204,glare of a bright star
+ZTF J151827.05+551842.5,229.61271,55.31181,glare of a bright star
+ZTF J184406.09+262248.3,281.02539,26.38011,glare of a bright star
+ZTF J183342.55+302014.1,278.42732,30.33726,glare of a bright star
+ZTF J190734.17+370812.4,286.8924,37.13678,camera ghost of a bright star
+ZTF J212147.16+642153.7,320.44651,64.36492,glare of a bright star
+ZTF J190217.95+315808.8,285.5748,31.96912,glare of a bright star
+ZTF J185231.23+484405.4,283.13014,48.73484,glare of a bright star
+ZTF J185604.18+331132.8,284.01744,33.19247,glare of a bright star
+ZTF J202523.21+594741.9,306.34674,59.79498,camera ghost of a bright star
+ZTF J184934.10+315954.1,282.39209,31.99837,camera ghost of a bright star
+ZTF J190100.77+314023.9,285.25323,31.67331,glare of a bright star
+ZTF J190128.68+445701.1,285.36953,44.95031,glare of a bright star
+ZTF J155226.93+395839.7,238.11222,39.9777,glare of a bright star
+ZTF J200229.03+515102.4,300.62099,51.85068,glare of a bright star
+ZTF J211146.13+321104.8,317.94225,32.18467,glare of a bright star
+ZTF J193540.98+531201.5,293.92075,53.20044,glare of a bright star
+ZTF J184432.74+302338.1,281.13644,30.39393,camera ghost of a bright star
+ZTF J171955.09+243859.2,259.97958,24.64979,glare of a bright star
+ZTF J184221.61+343346.1,280.59005,34.56282,glare of a bright star
+ZTF J183833.82+561711.8,279.64093,56.28663,weak or too short a light curve
+ZTF J185642.74+342029.2,284.17812,34.34146,glare of a bright star
+ZTF J182725.46+385820.1,276.8561,38.97226,glare of a bright star
+ZTF J150347.45+545046.7,225.94773,54.84632,"erratic, not one smooth flare"
+ZTF J170408.02+714745.7,256.03342,71.79605,glare of a bright star
+ZTF J170135.08+424352.2,255.39617,42.73119,glare of a bright star
+ZTF J193018.46+444233.5,292.57695,44.70933,glare of a bright star
+ZTF J162124.37+440519.7,245.35157,44.08883,"erratic, not one smooth flare"
+ZTF J171118.99-192408.1,257.82915,-19.40226,glare of a bright star
+ZTF J190723.95+374707.3,286.84983,37.78538,glare of a bright star
+ZTF J190805.45+353112.4,287.02274,35.52012,glare of a bright star
+ZTF J181811.44+533659.2,274.54768,53.61647,glare of a bright star
+ZTF J174554.81+323041.0,266.47841,32.51141,camera ghost of a bright star
+ZTF J160041.44+313339.0,240.17269,31.56086,glare of a bright star
+ZTF J185937.42+345702.3,284.90592,34.95066,glare of a bright star
+ZTF J190121.80+381703.7,285.34086,38.28437,glare of a bright star
+ZTF J184912.19+532728.2,282.30081,53.45785,camera ghost of a bright star
+ZTF J205648.35+225135.0,314.20146,22.85974,camera ghost of a bright star
+ZTF J174858.22+371804.1,267.24261,37.30115,camera ghost of a bright star
+ZTF J185257.24+371902.0,283.23852,37.31723,glare of a bright star
+ZTF J135627.65+490056.6,209.11522,49.01574,glare of a bright star
+ZTF J212520.82+161448.9,321.33679,16.24694,camera ghost of a bright star
+ZTF J181147.31+322559.4,272.94714,32.43317,camera ghost of a bright star
+ZTF J192441.77+381534.9,291.17405,38.2597,glare of a bright star
+ZTF J181057.12+451934.3,272.73803,45.32621,glare of a bright star
+ZTF J183239.17+460559.2,278.16321,46.0998,glare of a bright star
+ZTF J124132.03+231010.6,190.3835,23.16962,glare of a bright star
+ZTF J201506.63+153229.9,303.77764,15.54165,glare of a bright star
+ZTF J200604.38+520025.5,301.51827,52.0071,glare of a bright star
+ZTF J193919.50+465254.4,294.83127,46.88179,camera ghost of a bright star
+ZTF J182036.68+085912.9,275.15286,8.98692,glare of a bright star
+ZTF J172131.65+315138.6,260.38189,31.86073,glare of a bright star
+ZTF J174535.23+152525.4,266.39683,15.42373,glare of a bright star
+ZTF J173830.73+483903.3,264.62808,48.65092,glare of a bright star
+ZTF J191708.13+412117.8,289.28388,41.35495,"erratic, not one smooth flare"
+ZTF J184219.85+343308.5,280.58274,34.55237,glare of a bright star
+ZTF J214430.04+250039.6,326.12517,25.01101,glare of a bright star
+ZTF J012520.71+041154.4,21.33632,4.19847,known variable star: ZTF18abquxad UG:
+ZTF J170446.72+235356.9,256.19467,23.89914,camera ghost of a bright star
+ZTF J145332.58+324525.1,223.38577,32.75698,camera ghost of a bright star
+ZTF J210921.56+315048.0,317.33987,31.84667,glare of a bright star
+ZTF J222019.72+364343.2,335.0822,36.72868,glare of a bright star
+ZTF J195332.00+631121.5,298.38334,63.18932,glare of a bright star
+ZTF J190743.62+584726.9,286.93175,58.79081,camera ghost of a bright star
+ZTF J173307.36+194205.9,263.28068,19.70164,camera ghost of a bright star
+ZTF J180108.63+355950.8,270.28596,35.99746,glare of a bright star
+ZTF J184127.04+534915.2,280.36269,53.82091,glare of a bright star
+ZTF J200401.99+080741.3,301.00831,8.12815,camera ghost of a bright star
+ZTF J175247.43+174958.4,268.19764,17.83291,glare of a bright star
+ZTF J190749.59+613945.6,286.95663,61.66269,glare of a bright star
+ZTF J180309.42+460604.2,270.78928,46.10117,glare of a bright star
+ZTF J190618.55+295330.7,286.57733,29.89188,camera ghost of a bright star
+ZTF J193741.80+451141.8,294.42417,45.19497,camera ghost of a bright star
+ZTF J235827.50+512403.8,359.61459,51.40106,"erratic, not one smooth flare"
+ZTF J175851.19+165058.8,269.71332,16.84969,glare of a bright star
+ZTF J173705.32+225445.8,264.27217,22.91274,glare of a bright star
+ZTF J195107.23+512514.9,297.78013,51.42081,glare of a bright star
+ZTF J195748.39+603437.2,299.45164,60.57701,glare of a bright star
+ZTF J174955.18+105738.8,267.47993,10.96078,glare of a bright star
+ZTF J174606.85+592410.9,266.52856,59.40304,glare of a bright star
+ZTF J185750.90+303505.7,284.46211,30.58492,glare of a bright star
+ZTF J175550.76+171338.2,268.96151,17.22728,glare of a bright star
+ZTF J185106.87+225252.4,282.77865,22.88124,glare of a bright star
+ZTF J180940.56+400114.8,272.41903,40.0208,camera ghost of a bright star
+ZTF J174230.27+375430.1,265.62615,37.90837,glare of a bright star
+ZTF J184815.81+301247.0,282.06588,30.21307,glare of a bright star
+ZTF J190848.32+445548.9,287.20134,44.93026,camera ghost of a bright star
+ZTF J183526.51+420710.3,278.86047,42.11955,glare of a bright star
+ZTF J175510.90+171458.4,268.79545,17.24957,glare of a bright star
+ZTF J184245.00+442728.9,280.68752,44.45804,glare of a bright star
+ZTF J193926.32+441914.3,294.85967,44.32064,camera ghost of a bright star
+ZTF J184718.65+224640.3,281.82772,22.77787,camera ghost of a bright star
+ZTF J182327.61+311130.3,275.86506,31.19177,glare of a bright star
+ZTF J224915.89+412328.1,342.31622,41.39115,glare of a bright star
+ZTF J182026.06+384637.4,275.1086,38.77707,glare of a bright star
+ZTF J210909.98+160749.8,317.2916,16.13051,camera ghost of a bright star
+ZTF J190543.68+301141.1,286.432,30.19476,glare of a bright star
+ZTF J184801.67+483230.8,282.00697,48.5419,glare of a bright star
+ZTF J190945.71+475643.1,287.44046,47.94532,glare of a bright star
+ZTF J174620.21+154527.8,266.58421,15.75774,camera ghost of a bright star
+ZTF J172942.42+444610.4,262.42677,44.76956,camera ghost of a bright star
+ZTF J184222.11+343342.5,280.59214,34.56182,glare of a bright star
+ZTF J184339.85+230615.1,280.91605,23.1042,glare of a bright star
+ZTF J201019.79+551622.8,302.58247,55.27301,glare of a bright star
+ZTF J190949.65+514205.6,287.4569,51.70156,glare of a bright star
+ZTF J192513.89+411622.5,291.30789,41.27293,glare of a bright star
+ZTF J184348.30+442446.0,280.95128,44.41278,glare of a bright star
+ZTF J180455.89+612541.8,271.2329,61.4283,glare of a bright star
+ZTF J171620.15-192419.6,259.08397,-19.40547,glare of a bright star
+ZTF J185244.55+344751.3,283.18564,34.7976,glare of a bright star
+ZTF J210936.89+225602.9,317.40374,22.93414,glare of a bright star
+ZTF J192417.17+472446.0,291.07155,47.4128,glare of a bright star
+ZTF J200238.61+542648.1,300.66088,54.44672,glare of a bright star
+ZTF J174827.14+550449.1,267.11309,55.08032,glare of a bright star
+ZTF J182626.35+315311.4,276.60982,31.88652,camera ghost of a bright star
+ZTF J192428.04+371117.0,291.11687,37.18808,glare of a bright star
+ZTF J190115.44+614421.2,285.31436,61.73924,glare of a bright star
+ZTF J171937.42+514504.4,259.90592,51.75124,camera ghost of a bright star
+ZTF J184232.71+480501.8,280.63632,48.08385,glare of a bright star
+ZTF J185801.22+451828.6,284.50509,45.30797,camera ghost of a bright star
+ZTF J181745.45+385140.5,274.43939,38.86126,camera ghost of a bright star
+ZTF J165400.41+602120.3,253.50173,60.35566,glare of a bright star
+ZTF J185609.35+590837.2,284.03899,59.14368,camera ghost of a bright star
+ZTF J173709.33+334446.6,264.28889,33.74628,glare of a bright star
+ZTF J190417.37+295446.5,286.0724,29.91294,glare of a bright star
+ZTF J193147.59+420601.6,292.9483,42.10046,glare of a bright star
+ZTF J162305.94+305051.0,245.77476,30.84752,glare of a bright star
+ZTF J194007.92+470600.0,295.03301,47.10002,camera ghost of a bright star
+ZTF J174917.45+464100.7,267.32272,46.68355,glare of a bright star
+ZTF J164944.84+381034.3,252.43687,38.1762,camera ghost of a bright star
+ZTF J184942.64+532722.3,282.4277,53.45622,glare of a bright star
+ZTF J180648.64+372418.1,271.70267,37.40503,glare of a bright star
+ZTF J172322.34+305732.0,260.84311,30.95891,glare of a bright star
+ZTF J184816.53+251505.5,282.0689,25.25154,glare of a bright star
+ZTF J145530.23+304017.8,223.87598,30.67163,camera ghost of a bright star
+ZTF J175552.32+675341.9,268.96802,67.895,camera ghost of a bright star
+ZTF J144444.25+352520.8,221.18441,35.42246,"SIMBAD: ['SDSS J144444.26+352520.7', 'QSO']"
+ZTF J183517.64+315849.0,278.82352,31.98029,glare of a bright star
+ZTF J173615.76+242020.7,264.0657,24.3391,"erratic, not one smooth flare"
+ZTF J185736.86+595922.1,284.4036,59.98949,camera ghost of a bright star
+ZTF J195511.26+533338.7,298.79693,53.56077,glare of a bright star
+ZTF J182201.80+613854.2,275.50751,61.6484,camera ghost of a bright star
+ZTF J173354.45+255311.9,263.4769,25.88666,camera ghost of a bright star
+ZTF J190215.87+332722.2,285.56616,33.45617,glare of a bright star
+ZTF J194450.63+012509.4,296.21096,1.4193,camera ghost of a bright star
+ZTF J193810.34+500519.3,294.54309,50.08871,glare of a bright star
+ZTF J181645.73+443733.5,274.19055,44.62598,camera ghost of a bright star
+ZTF J172336.09+344926.6,260.90041,34.82408,glare of a bright star
+ZTF J193435.25+612211.8,293.64689,61.36997,glare of a bright star
+ZTF J190838.94+585127.0,287.16228,58.85752,camera ghost of a bright star
+ZTF J161850.05+242827.0,244.70857,24.47419,glare of a bright star
+ZTF J182404.06+302259.8,276.01693,30.38329,camera ghost of a bright star
+ZTF J174256.52+553746.3,265.73552,55.62955,"erratic, not one smooth flare"
+ZTF J171423.71+322622.3,258.59882,32.43955,camera ghost of a bright star
+ZTF J182652.16+113118.1,276.71736,11.52172,glare of a bright star
+ZTF J184335.33+314317.5,280.89723,31.72155,camera ghost of a bright star
+ZTF J210224.40+153829.4,315.60167,15.64152,camera ghost of a bright star
+ZTF J193532.74+604607.9,293.88645,60.76887,camera ghost of a bright star
+ZTF J191655.70+423811.5,289.23211,42.63653,camera ghost of a bright star
+ZTF J174621.79+441601.7,266.59081,44.26715,camera ghost of a bright star
+ZTF J190050.83+444803.9,285.21183,44.8011,camera ghost of a bright star
+ZTF J184912.97+584449.0,282.30408,58.74697,camera ghost of a bright star
+ZTF J190510.97+583255.1,286.29573,58.54864,glare of a bright star
+ZTF J174214.51+380447.1,265.56049,38.07976,glare of a bright star
+ZTF J182843.14+592445.4,277.17975,59.41262,glare of a bright star
+ZTF J191236.23+592519.2,288.15096,59.42202,camera ghost of a bright star
+ZTF J230629.31+461623.3,346.62215,46.27316,camera ghost of a bright star
+ZTF J222743.96+333329.7,336.9332,33.55826,glare of a bright star
+ZTF J171634.94-183433.2,259.14559,-18.5759,camera ghost of a bright star
+ZTF J182557.81+543233.3,276.49088,54.54261,glare of a bright star
+ZTF J184830.70+334633.0,282.12795,33.77584,glare of a bright star
+ZTF J182139.32+732059.2,275.41386,73.34978,glare of a bright star
+ZTF J193258.28+660114.7,293.24286,66.02077,glare of a bright star
+ZTF J172754.25+224712.1,261.97608,22.78671,glare of a bright star
+ZTF J173709.66+541427.9,264.29027,54.24109,camera ghost of a bright star
+ZTF J163436.52+333142.9,248.6522,33.52859,"erratic, not one smooth flare"
+ZTF J172910.01+301848.8,262.29172,30.31356,known variable star: DDE 179 CV
+ZTF J152620.50+584840.3,231.58542,58.8112,"the object there looks like a point, so an outburst of a star of our own galaxy is possible"
+ZTF J182314.24+420112.9,275.80935,42.02027,"erratic, not one smooth flare"
+ZTF J173209.78+460519.8,263.04078,46.08885,"erratic, not one smooth flare"
+ZTF J140523.78+550246.1,211.3491,55.04616,"erratic, not one smooth flare"
+ZTF J171937.92+384640.2,259.90802,38.77786,"erratic, not one smooth flare"
+ZTF J165032.10+465021.7,252.63376,46.83938,no sharp new point of light in the pictures
+ZTF J162952.48+242630.0,247.46867,24.44169,no sharp new point of light in the pictures
+ZTF J181447.28+392409.0,273.69701,39.40251,"erratic, not one smooth flare"
+ZTF J222043.78+444615.4,335.18245,44.77095,glare of a bright star
+ZTF J151559.27+132832.6,228.99698,13.47573,"erratic, not one smooth flare"
+ZTF J152833.06+384403.2,232.13776,38.73424,glare of a bright star
+ZTF J150228.62+314017.7,225.61927,31.67159,no sharp new point of light in the pictures
+ZTF J144451.79+531500.5,221.21583,53.25015,no sharp new point of light in the pictures
+ZTF J164001.37+321443.7,250.00574,32.2455,no sharp new point of light in the pictures
+ZTF J153313.80+333645.0,233.30754,33.61252,weak
+ZTF J164115.56+365846.2,250.31487,36.97952,"erratic, not one smooth flare"
+ZTF J181121.51+421814.5,272.83964,42.30404,"very short outburst of a blue, star-like object"
+ZTF J101809.79+561527.3,154.54081,56.25761,no sharp new point of light in the pictures
+ZTF J163417.71+174055.7,248.57383,17.68216,"the object there looks like a point, so an outburst of a star of our own galaxy is possible"
+ZTF J175445.77+234649.8,268.69075,23.78052,glare of a bright star
+ZTF J180331.67+655940.8,270.88198,65.99469,weak
+ZTF J182648.15+293715.7,276.70064,29.62104,more than one flare
+ZTF J165139.82+352840.5,252.91593,35.47792,known active core: SDSS J165139.82+352840.4
+ZTF J181122.00+295355.7,272.8417,29.89881,glare of a bright star
+ZTF J160040.72+313322.5,240.16968,31.55626,glare of a bright star
+ZTF J161155.94+314335.6,242.98309,31.72656,known active core: SDSS J161155.95+314335.5
+ZTF J123640.17+251329.9,189.1674,25.22498,the galaxy has the infrared colour of an active core (WISE W1-W2 = 0.71)
