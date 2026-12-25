@@ -1,12 +1,14 @@
-# 121 probable supernovae that Gaia recorded and nobody announced one by one, as far as I could find
+# 183 probable supernovae that Gaia recorded and nobody announced one by one, as far as I could find
 
 A supernova is the explosion of a whole star, bright enough to see from other galaxies. ESA's Gaia satellite passed over every spot of the sky about once a month, and it caught these by accident between 2014 and 2019: a new point of light on a galaxy, which then faded over weeks or months and was gone.
 
-**[The list, with places and dates](LIST.md)** · [the same as a table file](list.csv) · [every single visit](light_curves.csv)
+There are two lists. 121 events sit on the larger galaxies of the 2MASS catalogue (S1 to S127), and 62 on smaller or fainter galaxies (S128 to S189).
+
+**[Both lists, with places and dates](LIST.md)** · as table files: [large galaxies](list.csv), [small galaxies](small_galaxies.csv), [photos by a second telescope](chance_photos.csv) · every single visit: [large](light_curves.csv), [small](small_galaxies_light_curves.csv)
 
 First 47 events: 25 December 2026, early morning. The rest were added later the same day, after every candidate had been compared with the full public list of the Transient Name Server (the official register, 217,852 objects, its file of 25 December 2026, 00:00 UT) and with everything reported there up to 09:16 that morning (New York time). 
 
-**Corrected the same day.** The numbers go up to S127, but six are gone. A second, separate check searched 11 more lists and broke them, or left too much doubt:
+**Corrected the same day.** Six numbers of the first list are gone. A second, separate check searched 11 more lists and broke them, or left too much doubt:
 
 | Taken out | Why |
 |---|---|
@@ -14,6 +16,23 @@ First 47 events: 25 December 2026, early morning. The rest were added later the 
 | S41 | The ZTF survey sent out a public alert, ZTF19aadauen, on 11 January 2019, ten days before Gaia's first visit. Never registered. |
 | S88 | ZTF sent out 49 public alerts, ZTF18abvueau, from September to December 2018, with the shape of a type Ia supernova. Never registered. |
 | S116, S122, S126 | Faint, near the core, and their blue and red light rose too little for a new point of light. Not disproved, but too doubtful for this list. |
+
+## Caught twice: 14 of them are on photos from Chile
+
+The strongest check I could think of: did any other telescope happen to look at the same spot at the right time? The Dark Energy Camera in Chile photographed large parts of the southern sky in those years, for other reasons, and its archive is public. For every event I looked for photos taken while Gaia saw it, subtracted a photo of the same spot from another year, and measured what was left.
+
+**14 events show a new point of light, on 16 photos**: S2, S6, S10, S33, S34, S39, S59, S60, S130, S131, S134, S137, S138 and S146. It sits 0.10″ from Gaia's place in the middle case and 0.19″ at most. So these are real new lights in the sky, seen by two telescopes, and not a fault in Gaia's data.
+
+![photos of the events](chance_photos.jpg)
+
+Each row of three: during the event, another year, the difference. Pictures are 21″ wide.
+
+- **Photos from before.** For S33, S52 and S132 there is a photo from before the explosion, and the point is not there yet. The shortest gap: S52, 25 days before Gaia first saw it.
+- **Not clear:** S17 (2015-08-18, Gaia had it at G 20.9); S31 (2017-06-19, before Gaia saw it); S54 (2016-12-31, Gaia had it at G 20.1); S144 (2016-08-26, Gaia had it at G 21.2). There the bright core of the galaxy does not subtract cleanly.
+- **How often this fools itself:** the same steps with two photos that were both taken outside the event gave 0 false points in 4 tries.
+
+A point counts as seen when it stands out by more than 8 times the noise, lies within 0.5″ of Gaia's place in both directions, at least 8 stars line the two photos up, and there is no dark spot right beside it (that would mean the core moved or blurred between the two photos). S2 and S59 are judged by eye: the point is plain to see, but only 6 and 7 stars line their photos up. All measurements: [chance_photos.csv](chance_photos.csv).
+
 
 ## What the surveys missed: the bright middles of galaxies
 
@@ -34,6 +53,8 @@ Limits of this number: the missed ones had to pass my rules and the known ones d
 
 ## The pictures
 
+### Large galaxies
+
 ![events, sheet 1](sheet_1.jpg)
 ![events, sheet 2](sheet_2.jpg)
 ![events, sheet 3](sheet_3.jpg)
@@ -42,6 +63,13 @@ Limits of this number: the missed ones had to pass my rules and the known ones d
 ![events, sheet 6](sheet_6.jpg)
 ![events, sheet 7](sheet_7.jpg)
 ![events, sheet 8](sheet_8.jpg)
+
+### Small galaxies
+
+![small galaxies, sheet 1](small_1.jpg)
+![small galaxies, sheet 2](small_2.jpg)
+![small galaxies, sheet 3](small_3.jpg)
+![small galaxies, sheet 4](small_4.jpg)
 
 Red circles mark the place. Pictures are 79″ wide, from surveys taken at other times, so the explosion itself is usually not in them.
 
@@ -73,12 +101,16 @@ A separate check tried to break these four, with spectra and older pictures, and
 - **S5**, near WKK 2131. Strong calcium, no strong hydrogen. Type not known.
 - **S19**, 1.6″ from the centre of CGCG 300-078 (redshift 0.0284). The centre of the galaxy is a separate Gaia source that stayed steady, so it is not the galaxy flickering. Type not known, possibly Ia.
 
-## Seen by a second telescope
+## The small galaxies
 
-These are not only in Gaia's data:
+The same search, away from the 2MASS galaxies. Here most candidates turn out to be glare beside a bright star or flaring stars of our own galaxy, so I took those first that Gaia's classifier had called "SN", all but one. 99 passed the same rules. Out went:
 
-- **S42**, **S75** and **S109** are on photos of the Pan-STARRS telescope in Hawaii, at the same spot and only during the event.
-- **S60** is baked into the reference picture that the ZTF telescope in California made in 2018.
+- 5 that the MASTER telescopes had announced at the time, as probable dwarf novae (flaring stars of our galaxy). The official register does not have them, MASTER's own list does.
+- 11 with a star-like point at the spot, probably also flaring stars.
+- 1 that Noel McDermott registered a few hours before this list went out (AT 2015kq).
+- 20 where the galaxy is too faint to be sure of, or no galaxy can be seen.
+
+That leaves 62, each on a galaxy one can see in the picture. 31 of them had the "SN" label already in 2022. They were compared with the same lists as the others (register, Open Supernova Catalog, Rochester pages, CBAT, MASTER, OGLE, ASAS-SN tables, ZTF alerts north of -31°). About 240 more without a label are still to be looked at.
 
 ## What is not proven
 

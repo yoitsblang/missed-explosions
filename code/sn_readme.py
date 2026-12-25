@@ -1,0 +1,17 @@
+# writes supernovae/README.md, supernovae/LIST.md from list.csv + tests.   readme.py
+import csv,json,sys,io,contextlib,re; sys.path[:0]=['F:/Clusters/nova/sn']
+P='F:/Clusters/nova/sn/'; D='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/'
+R=list(csv.DictReader(open(D+'list.csv',encoding='utf8'))); n=len(R); T={x['id']:x for x in json.load(open(P+'table.json'))}; import os
+b=io.StringIO()
+with contextlib.redirect_stdout(b): import centre
+c=b.getvalue(); OR=re.search(r'odds ratio 2.5" ([\d.]+) \(([\d.]+)-([\d.]+)\)',c).groups(); ST=re.search(r'"yes" only ([\d.]+) \(([\d.]+)-([\d.]+)\)',c).groups(); rows=re.findall(r'G ([\d.]+)-([\d.]+) missed centre (\d+)/(\d+)  known centre (\d+)/(\d+)',c); mis,kno=re.search(r'missed (\d+) known (\d+)',c).groups()
+R2=list(csv.DictReader(open(D+'small_galaxies.csv',encoding='utf8'))); S=lambda f:[r['name'] for r in R if f(r)]; J=lambda L:', '.join(L[:-1])+(' and ' if len(L)>1 else '')+L[-1] if L else 'none'
+lab=S(lambda r:r['gaia_automatic_label']=='SN'); oth=S(lambda r:r['gaia_automatic_label'] not in('','SN')); low=S(lambda r:abs(T[r['gaia_dr4']]['b'] if 'b' in T.get(r['gaia_dr4'],{}) else 9)<16); cen=S(lambda r:float(r['arcsec_from_centre'])<=2.5)
+two=lambda k:len(S(lambda r:r['two_colour_test']==k)); dif=[r for r in R if r['tns_check']!='nothing within 30 arcsec']; gl=S(lambda r:r['infrared_glow']=='yes'); gm=S(lambda r:r['infrared_glow']!='not measured')
+sheets=sorted([f for f in os.listdir(D) if re.match(r'sheet_\d+\.jpg',f)],key=lambda f:int(f[6:-4])); sheets=sheets[:-(-n//16)]
+extra=open(P+'extra.md',encoding='utf8').read() if os.path.exists(P+'extra.md') else ''
+t=''.join(f"| {'brighter than '+x[1] if x[0]=='0.0' else x[0]+' to '+x[1]} | {int(x[2])} of {int(x[2])+int(x[4])} ({100*int(x[2])/max(1,int(x[2])+int(x[4])):.0f} %) | {int(x[3])-int(x[2])} of {int(x[3])-int(x[2])+int(x[5])-int(x[4])} ({100*(int(x[3])-int(x[2]))/max(1,int(x[3])-int(x[2])+int(x[5])-int(x[4])):.0f} %) |\n" for x in rows)
+open(D+'LIST.md','w',encoding='utf8').write(f'# The {n+len(R2)} events\n\nBack to the [main page](README.md). "Brightest visit" is the brightest of Gaia\'s visits, not the true peak.\n\n## On large galaxies ({n})\n\n'+open(P+'table.md',encoding='utf8').read()+f'\n## On small galaxies ({len(R2)})\n\n'+open(P+'table2.md',encoding='utf8').read())
+M=open(P+'readme_template.md',encoding='utf8').read()
+for k,x in dict(TOT=n+len(R2),M=len(R2),LAST=max(int(r['name'][1:]) for r in R2),M3=sum(r['gaia_dr3_label_2022']=='SN' for r in R2),SHEETS2='\n'.join(f'![small galaxies, sheet {i+1}](small_{i+1}.jpg)' for i in range(-(-len(R2)//16))),DR3=len(S(lambda r:r['gaia_dr3_label_2022']=='SN')),N=n,LAB=len(lab),NOLAB=n-len(lab),LABLIST=J(lab),OTH=('None is labelled as anything else.' if not oth else 'Labelled as something else: '+J(oth)+'.'),LOW=J(low),NLOW=len(low),CEN=J(cen),NCEN=len(cen),YES=two('fades together in both colours'),UNC=two('too noisy to say'),FEW=two('too few points'),DIF=len(dif),DIFLIST='; '.join(r['name']+' ('+r['tns_check'].replace('only ','').replace(', another event','')+')' for r in dif),GL=J(gl),NGL=len(gl),NGM=len(gm),OR=OR[0],OR1=OR[1],OR2=OR[2],ST=ST[0],ST1=ST[1],ST2=ST[2],CTAB=t,MIS=mis,KNO=kno,SHEETS='\n'.join(f'![events, sheet {i+1}]({f})' for i,f in enumerate(sheets)),EXTRA=extra).items(): M=M.replace('{{'+k+'}}',str(x))
+assert '{{' not in M,re.findall(r'\{\{\w+\}\}',M); open(D+'README.md','w',encoding='utf8').write(M); print(n,'events;',c)
