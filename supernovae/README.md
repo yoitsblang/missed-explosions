@@ -1,4 +1,4 @@
-# 47 probable supernovae that Gaia recorded and I found reported nowhere
+# 47 probable supernovae that Gaia recorded and I found announced nowhere
 
 A supernova is the explosion of a whole star, bright enough to see from other galaxies. Gaia passes over every spot of the sky about once a month, and it caught these by accident: a new point of light on a galaxy, which then faded over weeks or months and was gone.
 
@@ -59,6 +59,8 @@ Red circles mark the place. Pictures are 79″ wide, from surveys taken at other
 | S45 | 10:57:54.47 +66:59:50.0 | 2MASX J10575464+6659499, 1″ from centre | 2015-11-27, G 18.12 | 2016-02-07, G 21.24 | 1060075036202241280 |
 | S46 | 21:33:34.63 +42:43:25.1 | 2MASX J21333460+4243266, 2″ from centre | 2014-12-29, G 18.12 | 2015-02-27, G 20.21 | 1967597193444716544 |
 | S47 | 05:57:48.65 -54:49:05.8 | 2MASX J05574884-5449051, 2″ from centre | 2019-05-02, G 18.13 | 2019-09-30, G 20.64 | 4767782348490636928 |
+
+**Gaia already had a hunch about 24 of them.** (Added 25 December 2026, 09:20. My first version left this out.) Gaia DR4 comes with the results of an automatic classifier, a program that sorts all variable sources. It gives 24 of these 47 the label "SN": S1, S2, S11, S12, S15, S16, S21, S23, S24, S25, S27, S28, S29, S30, S31, S33, S35, S36, S37, S38, S41, S43, S44 and S47. The other 23 have no label. So for those 24 the kind of object was already in Gaia's public table since 2 December 2026, without a report, a name or a galaxy. The label is in the column `gaia_automatic_label` of [list.csv](list.csv). It also counts as a second opinion: none of the 47 is labelled as anything else.
 
 "Brightest visit" is the brightest of Gaia's visits, not the true peak. Many were already fading when Gaia first came by. Full table with dates and checks: [list.csv](list.csv). Every visit: [light_curves.csv](light_curves.csv).
 
