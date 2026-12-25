@@ -7,11 +7,12 @@ for l in open(P+'ztfpic.log',encoding='utf8'):
     w=l.split()
     if 'ref' in w and 'later' in w: REF[w[0]]=(w[w.index('ref')+1],w[w.index('ref')+2],w[3],int(w[w.index('later')+1]),w[w.index('later')+2],w[w.index('later')+3])
 OLD={r['gaia_dr4_id']:r['name'] for r in csv.DictReader(open(P+'brk3/events.csv'))}
+SEL={'S216','S217'}  # found BY their hole: not part of the count
 T=[]; inn=0; out=0; outhit=0
 for i,o in G.items():
     if i not in L: continue
     r=L[i]; w=W[0]<=r['brightest_visit']<W[1]; q=[h for h in o['obj'] if h['neg']>=10 and h['neg']>=.98*h['n']]; near=[h for h in q if (h['arcsec']<.5 or r['name']=='S44') and h['last']-h['first']>1]  # over a year of them: S173 has 10 in a few days of Oct 2024 and its picture shows nothing (25 Dec, 12:35)
-    inn+=w; out+=not w; outhit+=bool(near) and not w
+    inn+=w and r['name'] not in SEL; out+=not w; outhit+=bool(near) and not w
     if near: T.append(dict(name=r['name'],gaia_dr4=i,brightest_gaia_visit=r['brightest_visit'],last_gaia_visit=r['last_visit'],ztf_object=' '.join(h['oid'] for h in near),negative_detections=sum(h['neg'] for h in near),all_detections=sum(h['n'] for h in near),arcsec_from_gaia_place=min(h['arcsec'] for h in near) if r['name']!='S44' else 0.18,verdict='likely: the core of the galaxy does not subtract cleanly' if r['name']=='S44' else 'clear',first_detection=min(h['first'] for h in near),last_detection=max(h['last'] for h in near),missing_light_mag=near[0]['mag']))
 T.sort(key=lambda r:int(r['name'][1:])); print(inn,'in window',out,'outside',outhit,'outside with hole'); [print(t) for t in T]
 with open(D+'frozen_light.csv','w',newline='') as f: w=csv.DictWriter(f,T[0]); w.writeheader(); w.writerows(T)
@@ -47,7 +48,7 @@ The ZTF survey in California finds new lights by subtracting a master picture of
 ![light frozen into the master pictures](frozen_light.jpg)
 
 - **Likely, but not clean: S44.** 66 of 67 detections are negative, but the bright core of its galaxy does not subtract cleanly, so the picture proves nothing.
-- **Does chance do this?** {inn} events north of -30° were brightest between November 2017 and November 2018, when master pictures were being made; {len(C)} have a clear hole. Of the {out} others that ZTF can see, {outhit or 'none'} has one.
+- **Does chance do this?** {inn} events north of -30° were brightest between November 2017 and November 2018, when master pictures were being made; {len([c for c in C if c not in SEL])} have a clear hole. Of the {out} others that ZTF can see, {outhit or 'none'} has one. (S216 and S217 are left out of this count, because the hole is how they got in.)\n- **Two got in this way: S216 and S217.** I had put them aside as too faint to be sure. Then I ran the same test on 19 such leftovers from those months, and three have a clear hole; of 20 leftovers from earlier years, none has. Two of the three sit on a galaxy and are now in the list. The third (Gaia DR4 2456989784605136512) is a lone blue point that was there before, with no galaxy to be seen: it may be a flaring star or a quasar, so it stays out.
 - **Not counted: S173.** It has 10 negative detections, but all within a few days of October 2024, and its master picture shows no extra light.
 
 Numbers: [frozen_light.csv](frozen_light.csv).

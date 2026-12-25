@@ -1,8 +1,8 @@
-# The 209 events
+# The 211 events
 
 Back to the [main page](README.md). "Brightest visit" is the brightest of Gaia's visits, not the true peak.
 
-## On large galaxies (121)
+## On large galaxies (123)
 
 | | Position (J2000) | Galaxy | Brightest visit | Last visit | Gaia DR4 number |
 |---|---|---|---|---|---|
@@ -127,6 +127,8 @@ Back to the [main page](README.md). "Brightest visit" is the brightest of Gaia's
 | S124 | 08:48:19.15 +38:32:24.6 | 2MASX J08481914+3832254, 1″ from centre | 2015-03-09, G 19.39 | 2016-04-04, G 21.99 | 718321705322119552 |
 | S125 | 22:46:20.26 +33:17:34.0 | 2MASX J22462052+3317296, 5″ from centre | 2019-01-18, G 19.40 | 2019-04-26, G 20.87 | 1890840046189242240 |
 | S127 | 07:42:17.14 -24:22:57.5 | 2MASX J07421777-2422528, 10″ from centre | 2014-12-03, G 19.55 | 2015-03-09, G 21.11 | 5615435307323134080 |
+| S216 | 08:17:58.38 -09:15:28.7 | WISEA J081758.56-091532.7, 5″ from centre | 2018-10-17, G 19.15 | 2018-12-08, G 20.65 | 5752624465498377088 |
+| S217 | 10:07:07.77 +07:46:29.6 | WISEA J100707.48+074628.0, 5″ from centre | 2018-10-18, G 19.20 | 2018-12-07, G 20.66 | 3874866412951321600 |
 
 ## On small galaxies (88)
 

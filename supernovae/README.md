@@ -1,8 +1,8 @@
-# 209 probable supernovae that Gaia recorded and nobody announced one by one, as far as I could find
+# 211 probable supernovae that Gaia recorded and nobody announced one by one, as far as I could find
 
 A supernova is the explosion of a whole star, bright enough to see from other galaxies. ESA's Gaia satellite passed over every spot of the sky about once a month, and it caught these by accident between 2014 and 2019: a new point of light on a galaxy, which then faded over weeks or months and was gone.
 
-There are two lists. 121 events sit on the larger galaxies of the 2MASS catalogue (S1 to S127), and 88 on smaller or fainter galaxies (S128 to S215).
+There are two lists. 123 events sit on the larger galaxies of the 2MASS catalogue (S1 to S127, S216 and S217), and 88 on smaller or fainter galaxies (S128 to S215).
 
 **[Both lists, with places and dates](LIST.md)** · as table files: [large galaxies](list.csv), [small galaxies](small_galaxies.csv), [photos by a second telescope](chance_photos.csv) · every single visit: [large](light_curves.csv), [small](small_galaxies_light_curves.csv)
 
@@ -17,11 +17,11 @@ First 47 events: 25 December 2026, early morning. The rest were added later the 
 | S88 | ZTF sent out 49 public alerts, ZTF18abvueau, from September to December 2018, with the shape of a type Ia supernova. Never registered. |
 | S116, S122, S126 | Faint, near the core, and their blue and red light rose too little for a new point of light. Not disproved, but too doubtful for this list. |
 
-## Caught twice: 45 of them are on photos from Chile
+## Caught twice: 46 of them are on photos from Chile
 
 The strongest check I could think of: did any other telescope happen to look at the same spot at the right time? The Dark Energy Camera in Chile photographed large parts of the southern sky in those years, for other reasons, and its archive is public. For every event I looked for photos taken while Gaia saw it, subtracted a photo of the same spot from another year, and measured what was left.
 
-**45 events show a new point of light, on 47 photos**: S2, S6, S10, S33, S34, S39, S59, S60, S70, S71, S73, S78, S106, S107, S117, S121, S130, S131, S134, S137, S138, S146, S147, S148, S150, S151, S158, S167, S168, S171, S172, S173, S175, S180, S183, S184, S189, S194, S195, S201, S203, S204, S205, S206 and S207. It sits 0.11″ from Gaia's place in the middle case and 0.20″ at most. So these are real new lights in the sky, seen by two telescopes, and not a fault in Gaia's data.
+**46 events show a new point of light, on 48 photos**: S2, S6, S10, S33, S34, S39, S59, S60, S70, S71, S73, S78, S106, S107, S117, S121, S130, S131, S134, S137, S138, S146, S147, S148, S150, S151, S158, S167, S168, S171, S172, S173, S175, S180, S183, S184, S189, S194, S195, S201, S203, S204, S205, S206, S207 and S217. It sits 0.11″ from Gaia's place in the middle case and 0.20″ at most. So these are real new lights in the sky, seen by two telescopes, and not a fault in Gaia's data.
 
 ![photos of the events](chance_photos.jpg)
 
@@ -34,16 +34,17 @@ Each row of three: during the event, another year, the difference. Pictures are 
 A point counts as seen when it stands out by more than 8 times the noise, lies within 0.5″ of Gaia's place in both directions, at least 8 stars line the two photos up, and there is no dark spot right beside it (that would mean the core moved or blurred between the two photos). S2 and S59 are judged by eye: the point is plain to see, but only 6 and 7 stars line their photos up. All measurements: [chance_photos.csv](chance_photos.csv).
 
 
-## Missing light: 4 explosions frozen into a master picture
+## Missing light: 6 explosions frozen into a master picture
 
 The ZTF survey in California finds new lights by subtracting a master picture of the sky, and it took many of those master pictures in 2018. If a star was exploding just then, its light got into the master picture. Ever since, the survey sees a hole at that spot: light that should be there and is not.
 
-S60, S168, S206 and S209 have such a hole. Every one of the 1,698 detections ZTF made there is negative, spread over years, within 0.2″ of Gaia's place, and the master picture itself shows the extra point when later pictures are subtracted. So a second telescope recorded these too. I found no mention of it anywhere.
+S60, S168, S206, S209, S216 and S217 have such a hole. Every one of the 2,950 detections ZTF made there is negative, spread over years, within 0.2″ of Gaia's place, and the master picture itself shows the extra point when later pictures are subtracted. So a second telescope recorded these too. I found no mention of it anywhere.
 
 ![light frozen into the master pictures](frozen_light.jpg)
 
 - **Likely, but not clean: S44.** 66 of 67 detections are negative, but the bright core of its galaxy does not subtract cleanly, so the picture proves nothing.
-- **Does chance do this?** 8 events north of -30° were brightest between November 2017 and November 2018, when master pictures were being made; 4 have a clear hole. Of the 99 others that ZTF can see, none has one.
+- **Does chance do this?** 8 events north of -30° were brightest between November 2017 and November 2018, when master pictures were being made; 4 have a clear hole. Of the 99 others that ZTF can see, none has one. (S216 and S217 are left out of this count, because the hole is how they got in.)
+- **Two got in this way: S216 and S217.** I had put them aside as too faint to be sure. Then I ran the same test on 19 such leftovers from those months, and three have a clear hole; of 20 leftovers from earlier years, none has. Two of the three sit on a galaxy and are now in the list. The third (Gaia DR4 2456989784605136512) is a lone blue point that was there before, with no galaxy to be seen: it may be a flaring star or a quasar, so it stays out.
 - **Not counted: S173.** It has 10 negative detections, but all within a few days of October 2024, and its master picture shows no extra light.
 
 Numbers: [frozen_light.csv](frozen_light.csv).
@@ -100,7 +101,7 @@ Red circles mark the place. Pictures are 79″ wide, from surveys taken at other
 
 1. All stars and star-like points in Gaia DR4's variability table that changed by more than 1.5 magnitudes, smoothly, and were seen for less than 800 days.
 2. Kept only those on or right beside one of the 1.65 million galaxies of the 2MASS extended source catalogue.
-3. The brightness curve must go up at most once and then fade by at least 1.4 magnitudes, with no comeback above 0.5. S4 and S6 miss that last mark late in their fade, when the light of the galaxy takes over, and were kept by hand. S5 and S14 came from an earlier search for bigger changes.
+3. The brightness curve must go up at most once and then fade by at least 1.4 magnitudes, with no comeback above 0.5. S4 and S6 miss that last mark late in their fade, when the light of the galaxy takes over, and were kept by hand. S5 and S14 came from an earlier search for bigger changes. S216 and S217 had failed the brightness limit of the two-colour test and came back because of their missing light.
 4. Left out everything within 10″ of an entry in the Open Supernova Catalog, the lists of D. Bishop (Rochester Astronomy, 2013 to 2020) and the Gaia Science Alerts.
 5. Compared with the Transient Name Server as described above. 16 have a *different* event nearby, from another time: S1 (SN 2008fj in the same galaxy); S10 (AT 2026imo, 10 arcsec away, a 2026 event); S13 (SN 2026abyk, 19 arcsec away, a 2026 event); S17 (AT 2021wki, 28 arcsec away, 2021); S21 (AT 2022py, 13 arcsec away, a 2022 event); S32 (SN 2014O, 16 arcsec away, a February 2014 event); S43 (SN 2026bsa, 4 arcsec away, 2026); S55 (AT 2017ym, 18 arcsec away, 2017); S74 (AT 2024eyt, 3 arcsec away, 2024); S84 (SN 2023rai, 15 arcsec away, 2023); S95 (AT 2022cwg, 6 arcsec away, 2022); S100 (AT 2025smc, 2 arcsec away, 2025); S104 (SN 2020axk, 19 arcsec away, 2020; AT 2024dtt, 22 arcsec away, 2024); S109 (AT 2021adse, 8 arcsec away, 2021); S119 (SN 2026omv, 9 arcsec away, 2026); S127 (SN 2023bg, 13 arcsec away, 2023).
 6. Looked at each one by eye, with its picture and its curve.
@@ -108,13 +109,13 @@ Red circles mark the place. Pictures are 79″ wide, from surveys taken at other
 ## How I tried to break them
 
 - **Backwards in time.** Explosions rise fast and fade slowly. Running the same rule on time-reversed curves finds far fewer: 177 pass forwards and 32 backwards. The backwards ones are mostly star clusters, variable stars and faint flicker of galaxy cores with peaks fainter than magnitude 19. That is why fainter events now need to pass the next test.
-- **Two colours at once.** Gaia has a second instrument that measures blue and red light on their own. If a real point of light fades, both must lose the matching amount. 82 pass clearly, 23 are too noisy to say, 12 have too few points. The ones that failed are not in the list. Known supernovae and the ones here give the same typical value, 1.31.
-- **More lists.** The second check compared all but S4, S5, S6 and S14 with the transient lists of CBAT, MASTER, OGLE, ASAS-SN, the ZTF Bright Transient Survey, ZTF's single alerts (north of -31°) and three lists of galaxy core flares. What it hit is in the table at the top. Not searched, or not reachable: the Astronomer's Telegrams, the Catalina survey, and the own tables of PTF and the Pan-STARRS survey.
-- **Known variable stars and active galaxies.** All 209 were compared with the VSX catalogue of variable stars and the Milliquas catalogue of active galaxies, within 5″. VSX has only S205 (see below). Six sit on galaxies with a known active core, see "What is not proven".
+- **Two colours at once.** Gaia has a second instrument that measures blue and red light on their own. If a real point of light fades, both must lose the matching amount. 82 pass clearly, 25 are too noisy to say, 12 have too few points. The ones that failed are not in the list. Known supernovae and the ones here give the same typical value, 1.31.
+- **More lists.** The second check compared all but S4, S5, S6, S14, S216 and S217 with the transient lists of CBAT, MASTER, OGLE, ASAS-SN, the ZTF Bright Transient Survey, ZTF's single alerts (north of -31°) and three lists of galaxy core flares. What it hit is in the table at the top. Not searched, or not reachable: the Astronomer's Telegrams, the Catalina survey, and the own tables of PTF and the Pan-STARRS survey.
+- **Known variable stars and active galaxies.** All 211 were compared with the VSX catalogue of variable stars and the Milliquas catalogue of active galaxies, within 5″. VSX has only S205 (see below). Seven sit on galaxies with a known active core, see "What is not proven".
 - **An older star at the spot.** Pan-STARRS pictures north of -30° were searched for a star that had always been there. Three candidates fell out.
 - **Glow in the infrared.** Explosions in dusty places can heat the dust, which then glows for years. Of the 54 galaxies that the NEOWISE satellite measured well enough, 5 got brighter in both infrared colours in the two years after the explosion: S34, S49, S73, S89 and S101. The same test at three made-up dates per galaxy gave 0 hits in 163 tries. In S89 the infrared was already bright and fading before Gaia saw the flash, so there something started earlier. The other four rise after it, stay up for two to three years and go back down. That is what a supernova running into thick gas and dust does, and also what a star torn apart by a black hole does; S101 is 5.6″ from its galaxy's centre, which speaks for the supernova there.
 
-**Gaia already had a hunch about many of them.** Gaia DR4 comes with the results of an automatic classifier, a program that sorts all variable sources. It gives 62 of these 121 the label "SN"; the other 59 have no label. None is labelled as anything else. An older version of that classifier already gave 55 of them the label "SN" in Gaia DR3, public since June 2022. So for those the kind of object has been in a public table for up to four years, as one line among millions, without a report, a name or a galaxy. What is added here is the check of each one, its galaxy, and the comparison with what was announced. The labels are in the columns `gaia_automatic_label` and `gaia_dr3_label_2022` of [list.csv](list.csv).
+**Gaia already had a hunch about many of them.** Gaia DR4 comes with the results of an automatic classifier, a program that sorts all variable sources. It gives 64 of these 123 the label "SN"; the other 59 have no label. None is labelled as anything else. An older version of that classifier already gave 55 of them the label "SN" in Gaia DR3, public since June 2022. So for those the kind of object has been in a public table for up to four years, as one line among millions, without a report, a name or a galaxy. What is added here is the check of each one, its galaxy, and the comparison with what was announced. The labels are in the columns `gaia_automatic_label` and `gaia_dr3_label_2022` of [list.csv](list.csv).
 
 ## The four looked at hardest
 
@@ -151,9 +152,9 @@ That makes 88, each on a galaxy one can see in the picture. They were compared w
 ## What is not proven
 
 - No proper spectrum exists of any of them, as far as I know. So they stay *probable*.
-- These 39 lie within 16° of the plane of the Milky Way: S3, S5, S8, S9, S13, S14, S18, S22, S24, S26, S29, S32, S35, S36, S40, S42, S46, S48, S49, S50, S51, S53, S61, S63, S65, S72, S74, S76, S79, S83, S85, S86, S91, S94, S105, S108, S114, S120 and S127. A nova or a dwarf nova of our own galaxy that happens to sit in front of a distant one is not excluded there.
+- These 40 lie within 16° of the plane of the Milky Way: S3, S5, S8, S9, S13, S14, S18, S22, S24, S26, S29, S32, S35, S36, S40, S42, S46, S48, S49, S50, S51, S53, S61, S63, S65, S72, S74, S76, S79, S83, S85, S86, S91, S94, S105, S108, S114, S120, S127 and S216. A nova or a dwarf nova of our own galaxy that happens to sit in front of a distant one is not excluded there.
 - These 39 lie within 2.5″ of the centre of their galaxy: S1, S4, S7, S11, S16, S19, S20, S23, S25, S28, S29, S30, S31, S34, S38, S43, S44, S45, S46, S47, S60, S66, S70, S71, S73, S77, S82, S86, S87, S89, S90, S95, S96, S103, S106, S110, S113, S114 and S124. There a star torn apart by a black hole, or a flare of the core, is also possible.
-- Six are on galaxies whose core is known to be active, so it can flare by itself: S96 (0.2″ from the core), S11 (1.3″), S103 (1.9″), S30 (2.2″), S2 (3.4″) and S33 (4.7″). S96 is the weakest: it is right on the core and was seen for 21 months.
+- Seven are on galaxies whose core is known to be active, so it can flare by itself: S96 (0.2″ from the core), S11 (1.3″), S103 (1.9″), S30 (2.2″), S2 (3.4″), S217 (4.6″) and S33 (4.7″). S96 is the weakest: it is right on the core and was seen for 21 months.
 - S23, S34 and S49 lasted more than a year at or near the centre of their galaxy. They may be long-lived supernovae or stars torn apart by a black hole; the data here cannot tell which.
 - Survey teams may have seen some of these and never made it public. The Transient Name Server only started in 2016.
 - Three have a later event almost at the same spot: S100 (AT 2025smc, 2″), S74 (AT 2024eyt, 3″) and S43 (SN 2026bsa, 4″). Two explosions in one galaxy are common, but at 2″ or 3″ it could also be one source that flares again.

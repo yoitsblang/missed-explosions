@@ -5,7 +5,8 @@ D='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/'; os.makedi
 C=json.load(open('F:/Clusters/nova/sn/checked.json')); T={x['id']:x for x in json.load(open('F:/Clusters/nova/sn/table.json'))}; H=json.load(open('F:/Clusters/nova/sn/hostz.json')); S={k:json.load(open(k)) if os.path.exists(k) else {} for k in['F:/Clusters/nova/sn/names.json','F:/Clusters/nova/sn/z.json','F:/Clusters/nova/sn/notes.json','F:/Clusters/nova/sn/tnsday.json']}; N,Z,NOTE,DAY=S.values()
 des={r['designation']:(float(r['ra']),float(r['dec'])) for k in range(6) for r in csv.DictReader(open(f'F:/Clusters/nova/sn/xsc_{k}.csv'))}; dk=list(des); da=np.array([des[k] for k in dk])
 extra={'5369457719932938880':(176.03201,-52.21005),'5843625407951388672':(200.26901,-70.75295)}
-MAN={'1908977280764095232','3721545357613414144',*extra}; OUT=set(json.load(open('F:/Clusters/nova/sn/out.json'))) if os.path.exists('F:/Clusters/nova/sn/out.json') else set()
+HOLE={'5752624465498377088','3874866412951321600'}  # S216, S217: proven by missing light in ZTF, ghost2.py
+MAN={'1908977280764095232','3721545357613414144',*HOLE,*extra}; OUT=set(json.load(open('F:/Clusters/nova/sn/out.json'))) if os.path.exists('F:/Clusters/nova/sn/out.json') else set()
 day=lambda y:(datetime.datetime(2010,1,1)+datetime.timedelta(days=(y-2010)*365.25)).strftime('%Y-%m-%d')
 def hms(a,d):
     h=a/15; s='-' if d<0 else '+'; d=abs(d); q=lambda x,n:'%02d:%02d:%05.2f'%(int(x),int(x%1*60),x*3600%60) if n else '%02d:%02d:%04.1f'%(int(x),int(x%1*60),x*3600%60); return q(h,1),s+q(d,0)
