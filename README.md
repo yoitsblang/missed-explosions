@@ -4,7 +4,7 @@ Star explosions that ESA's Gaia satellite recorded between 2014 and 2020, found 
 
 | Folder | What is in it |
 |---|---|
-| [supernovae](supernovae/README.md) | 27 probable supernovae in other galaxies, 2014 to 2019: places, dates, light curves, pictures |
+| [supernovae](supernovae/README.md) | 47 probable supernovae in other galaxies, 2014 to 2019: places, dates, light curves, pictures |
 | [nova-scuti-2013-14](nova-scuti-2013-14/README.md) | A probable nova in our own galaxy that went off between September 2013 and April 2014 |
 
 **Read this first.** "Reported nowhere" means: not in the lists named on each page, on the date given there. Nobody took a proper spectrum of any of these while they were bright, as far as I know, and now nobody can. So they stay *probable*, and a careful reader should treat the list as candidates.

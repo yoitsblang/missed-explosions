@@ -1,9 +1,10 @@
-# 27 probable supernovae that Gaia recorded and I found reported nowhere
+# 47 probable supernovae that Gaia recorded and I found reported nowhere
 
 A supernova is the explosion of a whole star, bright enough to see from other galaxies. Gaia passes over every spot of the sky about once a month, and it caught these by accident: a new point of light on a galaxy, which then faded over weeks or months and was gone.
 
-![events 1 to 16](sheet_1.jpg)
-![events 17 to 27](sheet_2.jpg)
+![events, sheet 1](sheet_1.jpg)
+![events, sheet 2](sheet_2.jpg)
+![events, sheet 3](sheet_3.jpg)
 
 Red circles mark the place. Pictures are 79″ wide, from surveys taken at other times, so the explosion itself is usually not in them.
 
@@ -38,6 +39,26 @@ Red circles mark the place. Pictures are 79″ wide, from surveys taken at other
 | S25 | 16:05:43.12 +37:10:42.9 | 2MASX J16054322+3710450, 2″ from centre | 2015-06-01, G 17.89 | 2015-09-09, G 21.34 | 1378439590096293632 |
 | S26 | 15:57:50.02 -70:17:14.6 | 2MASX J15575188-7017044, 14″ from centre | 2015-01-10, G 17.90 | 2015-06-23, G 21.55 | 5819112376016948096 |
 | S27 | 07:12:29.14 +28:35:48.4 | 2MASX J07122907+2835444, 4″ from centre | 2015-03-02, G 18.04 | 2015-10-28, G 21.35 | 884580988861462912 |
+| S28 | 01:47:23.92 -54:26:40.8 | 2MASX J01472384-5426408, 1″ from centre | 2017-04-23, G 17.22 | 2017-08-01, G 20.65 | 4912100190303244672 |
+| S29 | 07:11:09.51 -33:10:13.3 | 2MASX J07110953-3310126, 1″ from centre | 2015-07-23, G 17.36 | 2015-10-09, G 20.33 | 5603334529024468992 |
+| S30 | 05:47:06.47 -32:36:09.4 | 2MASX J05470635-3236074, 2″ from centre | 2015-12-25, G 17.43 | 2016-03-28, G 20.56 | 2901088853256349312 |
+| S31 | 03:06:14.24 -85:24:12.2 | 2MASX J03061317-8524138, 2″ from centre | 2017-07-10, G 17.48 | 2017-09-12, G 20.17 | 4613806156021701248 |
+| S32 | 10:06:46.44 -47:41:40.7 | 2MASX J10064620-4741467, 6″ from centre | 2015-09-25, G 17.59 | 2016-02-18, G 20.85 | 5407548032531694848 |
+| S33 | 01:38:37.04 -40:00:36.7 | 2MASX J01383714-4000412, 5″ from centre | 2015-11-22, G 17.83 | 2016-02-14, G 21.01 | 4960542782835166080 |
+| S34 | 04:27:35.10 -65:44:01.3 | 2MASX J04273531-6544031, 2″ from centre | 2016-03-22, G 17.85 | 2017-04-29, G 19.83 | 4674771292643090048 |
+| S35 | 09:00:58.49 -27:51:39.9 | 2MASX J09005882-2751357, 6″ from centre | 2015-11-12, G 17.87 | 2016-01-05, G 20.26 | 5647996313390234752 |
+| S36 | 08:57:10.89 -26:13:59.7 | 2MASX J08571013-2614014, 10″ from centre | 2015-09-22, G 17.89 | 2015-12-12, G 20.82 | 5649511062453643520 |
+| S37 | 08:23:25.78 -04:54:56.3 | 2MASX J08232629-0454549, 8″ from centre | 2015-09-18, G 17.90 | 2016-03-25, G 21.19 | 3065999173466550784 |
+| S38 | 14:14:26.32 +54:30:19.7 | 2MASX J14142638+5430206, 1″ from centre | 2015-10-24, G 18.00 | 2016-05-21, G 22.69 | 1609478559693790848 |
+| S39 | 01:21:37.50 -39:54:47.2 | 2MASX J01213687-3954444, 8″ from centre | 2016-05-20, G 18.05 | 2016-09-10, G 20.47 | 4985176413144203904 |
+| S40 | 07:17:13.94 -34:36:32.6 | 2MASX J07171390-3436347, 2″ from centre | 2015-07-23, G 18.05 | 2015-11-12, G 20.87 | 5590949045937775232 |
+| S41 | 22:01:14.86 +37:17:11.7 | 2MASX J22011491+3717107, 1″ from centre | 2019-01-21, G 18.07 | 2019-06-06, G 20.87 | 1949688691653096576 |
+| S42 | 20:26:59.47 +56:31:55.0 | 2MASX J20265839+5631458, 13″ from centre | 2014-11-06, G 18.07 | 2015-05-13, G 21.15 | 2187000237641388160 |
+| S43 | 08:10:56.04 +36:49:44.5 | 2MASX J08105615+3649435, 2″ from centre | 2014-10-18, G 18.10 | 2015-09-07, G 21.78 | 907780409327370624 |
+| S44 | 01:50:51.36 +36:16:31.8 | 2MASX J01505120+3616327, 2″ from centre | 2018-06-10, G 18.11 | 2018-09-19, G 20.88 | 342350129474027520 |
+| S45 | 10:57:54.47 +66:59:50.0 | 2MASX J10575464+6659499, 1″ from centre | 2015-11-27, G 18.12 | 2016-02-07, G 21.24 | 1060075036202241280 |
+| S46 | 21:33:34.63 +42:43:25.1 | 2MASX J21333460+4243266, 2″ from centre | 2014-12-29, G 18.12 | 2015-02-27, G 20.21 | 1967597193444716544 |
+| S47 | 05:57:48.65 -54:49:05.8 | 2MASX J05574884-5449051, 2″ from centre | 2019-05-02, G 18.13 | 2019-09-30, G 20.64 | 4767782348490636928 |
 
 "Brightest visit" is the brightest of Gaia's visits, not the true peak. Many were already fading when Gaia first came by. Full table with dates and checks: [list.csv](list.csv). Every visit: [light_curves.csv](light_curves.csv).
 
@@ -47,9 +68,9 @@ Red circles mark the place. Pictures are 79″ wide, from surveys taken at other
 2. Kept only those on or right beside one of the 1.65 million galaxies of the 2MASS extended source catalogue.
 3. The brightness curve must go up at most once and then fade by at least 1.4 magnitudes, with no comeback above 0.5. S4 and S6 miss that last mark late in their fade, when the light of the galaxy takes over, and were kept by hand. S5 and S14 came from an earlier search for bigger changes.
 4. Left out everything within 10″ of an entry in the Open Supernova Catalog, the lists of D. Bishop (Rochester Astronomy, 2013 to 2020) and the Gaia Science Alerts.
-5. Looked up each one left by hand at the Transient Name Server, 30″ around the place, on 25 December 2026. All 27 gave nothing, or only a different event: S1 (SN 2008fj, same galaxy), S10 (AT 2026imo, 10″ away), S13 (SN 2026abyk, 19″ away), S21 (AT 2022py, 13″ away).
+5. Looked up each one left by hand at the Transient Name Server, 30″ around the place, on 25 December 2026. All 47 gave nothing, or only a different event: S1 (SN 2008fj, same galaxy), S10 (AT 2026imo, 10″ away, a 2026 event), S13 (SN 2026abyk, 19″ away, a 2026 event), S21 (AT 2022py, 13″ away, a 2022 event), S32 (SN 2014O, 16″ away, a February 2014 event) and S37 (SN 2022cru, 13″ away, a 2022 event).
 
-The same search also turned up many supernovae that were reported at the time. That is the check that it works.
+The same search also caught events near galaxies that others had already listed. 503 of those have a class in the Open Supernova Catalog or the Gaia Alerts: 500 are supernovae, 2 are "LBV or IIn", 1 is unclear. That flatters the method a little, because those lists mostly classify what already looks like a supernova. More candidates from the same search are still being checked.
 
 ## The four looked at hardest
 
@@ -62,9 +83,9 @@ A separate check tried to break these four, with spectra and older pictures, and
 
 ## What is not proven
 
-- No proper spectrum exists of any of them, as far as I know. For the other 23 I have not yet looked at Gaia's own small spectra.
-- S3, S5, S8, S9, S13, S14, S18, S22, S24 and S26 lie within 16° of the plane of the Milky Way. A nova or a dwarf nova of our own galaxy that happens to sit in front of a distant one is not excluded there.
-- S1, S4, S7, S10, S11, S16, S19, S20, S22, S23 and S25 lie within 2.5″ of the centre of their galaxy. There a star torn apart by a black hole, or a flare of the core, is also possible.
+- No proper spectrum exists of any of them, as far as I know. For the others I have not yet looked at Gaia's own small spectra.
+- S3, S5, S8, S9, S13, S14, S18, S22, S24, S26, S29, S32, S35, S36, S40, S41, S42 and S46 lie within 16° of the plane of the Milky Way. A nova or a dwarf nova of our own galaxy that happens to sit in front of a distant one is not excluded there.
+- S1, S4, S7, S10, S11, S16, S19, S20, S22, S23, S25, S28, S29, S30, S31, S34, S38, S40, S41, S43, S44, S45, S46 and S47 lie within 2.5″ of the centre of their galaxy. There a star torn apart by a black hole, or a flare of the core, is also possible.
 - Survey teams may have seen some of these and never made it public. The Transient Name Server only started in 2016.
 
 ## Who else
