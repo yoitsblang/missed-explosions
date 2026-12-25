@@ -42,7 +42,7 @@ open(P+'ghost.md','w',encoding='utf8').write(f"""## Missing light: {len(C)} expl
 
 The ZTF survey in California finds new lights by subtracting a master picture of the sky, and it took many of those master pictures in 2018. If a star was exploding just then, its light got into the master picture. Ever since, the survey sees a hole at that spot: light that should be there and is not.
 
-{J(C)} have such a hole. Every one of the {sum(t['all_detections'] for t in T if t['verdict']=='clear'):,} detections ZTF made there is negative, spread over years, within {max(t['arcsec_from_gaia_place'] for t in T if t['verdict']=='clear'):.1f}″ of Gaia's place, and the master picture itself shows the extra point when later pictures are subtracted. So a second telescope recorded these too, without anybody noticing.
+{J(C)} have such a hole. Every one of the {sum(t['all_detections'] for t in T if t['verdict']=='clear'):,} detections ZTF made there is negative, spread over years, within {max(t['arcsec_from_gaia_place'] for t in T if t['verdict']=='clear'):.1f}″ of Gaia's place, and the master picture itself shows the extra point when later pictures are subtracted. So a second telescope recorded these too. I found no mention of it anywhere.
 
 ![light frozen into the master pictures](frozen_light.jpg)
 
