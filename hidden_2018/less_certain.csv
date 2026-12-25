@@ -1,0 +1,32 @@
+ztf_object,ra_deg,dec_deg,missing_light_mag,behaviour,why_not_in_the_list
+ZTF18aaxtcai,231.357456,2.259526,18.37,gone,no galaxy in the picture
+ZTF18aaltdmh,243.698101,66.331562,19.09,fades,"not clear which galaxy, if any"
+ZTF18abaaobw,322.749549,27.405994,19.2,fades,no galaxy in the picture
+ZTF18abcxjgf,338.157817,16.840935,19.21,fades,"SIMBAD lists it as a candidate long-period variable (ZTF J223237.87+165027.2), probably because a program took the fading for a slow period"
+ZTF18aaymjak,280.305673,30.498509,19.45,gone,no galaxy of sufficient size at the spot in the catalogue
+ZTF18abpenwu,15.278699,-3.351698,19.95,gone,galaxy fainter than magnitude 21
+ZTF18acwvxug,122.657892,-5.757591,19.97,fades,picture in one colour only
+ZTF19aaaphdz,191.789308,-12.103067,19.97,gone,galaxy fainter than magnitude 21
+ZTF18ablqkla,250.333171,8.90622,20.09,fades,a red star at the spot
+ZTF18abolmti,12.7404,37.650929,20.12,fades,galaxy too faint to be sure
+ZTF18abwybkq,11.585424,-20.547431,20.16,gone,galaxy fainter than magnitude 21
+ZTF20aageuxj,137.487109,-17.623739,20.17,gone,no galaxy in the picture
+ZTF18aarpjji,251.846294,41.820508,20.18,gone,no galaxy in the picture
+ZTF18acclacc,71.421285,-11.516471,20.2,gone,outside the nearest galaxy
+ZTF18aaqkwnq,191.594485,56.62849,20.2,fades,galaxy fainter than magnitude 21
+ZTF18abycjpk,27.517234,43.732825,20.23,fades,no clear galaxy
+ZTF18acaqmqu,309.811113,13.555201,20.28,gone,outside the nearest galaxy
+ZTF18aasbpnn,228.811769,56.51461,20.29,fades,galaxy fainter than magnitude 21
+ZTF20acbqmet,7.627534,-20.438354,20.29,fades,no galaxy of sufficient size at the spot in the catalogue
+ZTF18acaxfoj,288.404802,42.727629,20.32,fades,"crowded, galaxy not clear"
+ZTF19aaakdtw,72.200799,-3.350355,20.32,gone,"a blue star-like point at the spot, no galaxy"
+ZTF19aaagmqe,26.287798,30.76749,20.34,gone,a star-like point at the spot
+ZTF18acvryra,77.459758,8.616808,20.39,gone,galaxy too faint to be sure
+ZTF18aahjfau,203.157531,51.375733,20.4,fades,the neighbour may be a star
+ZTF18aaqdqdq,175.711431,31.914333,20.45,gone,galaxy fainter than magnitude 21
+ZTF18abtjaqq,325.583951,14.166913,20.52,fades,galaxy fainter than magnitude 21
+ZTF18abtujff,273.295391,35.407919,20.6,fades,galaxy fainter than magnitude 21
+ZTF19acmshsn,58.988667,26.881785,20.68,gone,no galaxy of sufficient size at the spot in the catalogue
+ZTF18accmpao,103.655576,61.084876,20.68,fades,galaxy fainter than magnitude 21
+ZTF19abpfogr,17.451033,-6.022568,20.71,gone,no galaxy of sufficient size at the spot in the catalogue
+ZTF18abmoipq,22.462436,35.580045,20.71,fades,galaxy too faint to be sure
