@@ -36,7 +36,7 @@ if __name__=='__main__':
         if r['name'] not in best or (r['significance'] or 999)>(best[r['name']]['significance'] or 999): best[r['name']]=r
     L=sorted(best.values(),key=lambda r:int(r['name'][1:])); W,H=420,162; nc=3; S=Image.new('RGB',(nc*W-20,-(-len(L)//nc)*H),'white'); d=ImageDraw.Draw(S); ft=ImageFont.truetype('C:/Windows/Fonts/segoeui.ttf',15)
     for k,r in enumerate(L):
-        nm=r['name'] if os.path.exists(P+f"exp/{r['name']}_{r['filter']}_{r['_y']:.3f}.png") else r['gaia_dr4']; q=P+f"exp/{nm}_{r['filter']}_{r['_y']:.3f}.png"; x,y=k%nc*W,k//nc*H
+        q=next((g for t in (0,.001,-.001) for m in (r['name'],r['gaia_dr4']) if os.path.exists(g:=P+f"exp/{m}_{r['filter']}_{r['_y']+t:.3f}.png")),''); x,y=k%nc*W,k//nc*H
         if not os.path.exists(q): print('no picture',r['name'],q); continue
         S.paste(Image.open(q).convert('RGB').resize((400,130),3),(x,y+24)); d.text((x,y+1),f"{r['name']}   photo of {r['photo_date']}, compared with {r['comparison_photo']}",fill='black',font=ft)
     S.save(D+'chance_photos.jpg',quality=88); no=sorted({r['name'] for r in R if r['result']=='nothing there'},key=lambda s:int(s[1:])); lim=[(r['name'],-r['days_from_first_gaia_visit']) for r in R if r['result']=='nothing there' and r['days_from_first_gaia_visit']<0]

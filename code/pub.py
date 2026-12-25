@@ -9,7 +9,7 @@ MAN={'1908977280764095232','3721545357613414144',*extra}; OUT=set(json.load(open
 day=lambda y:(datetime.datetime(2010,1,1)+datetime.timedelta(days=(y-2010)*365.25)).strftime('%Y-%m-%d')
 def hms(a,d):
     h=a/15; s='-' if d<0 else '+'; d=abs(d); q=lambda x,n:'%02d:%02d:%05.2f'%(int(x),int(x%1*60),x*3600%60) if n else '%02d:%02d:%04.1f'%(int(x),int(x%1*60),x*3600%60); return q(h,1),s+q(d,0)
-DR=json.load(open('F:/Clusters/nova/sn/dr3_label.json')); R=[]; VD=json.load(open('F:/Clusters/nova/sn/verdict.json')); CL={c['id']:c['cl'] for c in json.load(open('F:/Clusters/nova/sn/cand.json'))}; IR=json.load(open('F:/Clusters/nova/sn/ireb.json')); BO={'yes':'fades together in both colours','unclear':'too noisy to say','too few points':'too few points'}
+DR={**{k:v[0] for k,v in json.load(open('F:/Clusters/nova/sn/dr3_fill.json')).items()},**json.load(open('F:/Clusters/nova/sn/dr3_label.json'))}; R=[]; VD=json.load(open('F:/Clusters/nova/sn/verdict.json')); CL={c['id']:c['cl'] for c in json.load(open('F:/Clusters/nova/sn/cand.json'))}; IR=json.load(open('F:/Clusters/nova/sn/ireb.json')); BO={'yes':'fades together in both colours','unclear':'too noisy to say','too few points':'too few points'}
 ids=[i for i,c in C.items() if not c.startswith('KNOWN') and i not in OUT and (i in extra or i in MAN or (i in VD and VD[i]['keep']))]
 for i in ids:
     a,d=(T[i]['ra'],T[i]['dec']) if i in T else extra[i]; V=vis.visits(i); T.setdefault(i,{}).update(id=i,ra=a,dec=d,V=[[float(q) for q in v] for v in V]); k=int(V[:,1].argmin()); q=np.hypot((((da[:,0]-a+180)%360)-180)*np.cos(np.radians(d)),da[:,1]-d)*3600; j=int(q.argmin()); g=[r for r in H.get(i,[]) if '| G |' in r]

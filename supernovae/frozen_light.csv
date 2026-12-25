@@ -1,0 +1,6 @@
+name,gaia_dr4,brightest_gaia_visit,last_gaia_visit,ztf_object,negative_detections,all_detections,arcsec_from_gaia_place,verdict,first_detection,last_detection,missing_light_mag
+S44,342350129474027520,2018-06-10,2018-09-19,ZTF17aaazrnw,66,67,0.18,likely: the core of the galaxy does not subtract cleanly,2018.84,2024.45,19.4
+S60,5668232412578285824,2018-05-28,2019-01-26,ZTF19aaaemmb ZTF19adfnaed,687,687,0.05,clear,2018.99,2026.98,18.9
+S168,4017934006964507648,2017-11-24,2018-07-27,ZTF19aaaerot,116,116,0.11,clear,2018.95,2026.07,20.5
+S206,3262505987526148992,2018-06-29,2018-09-29,ZTF18abwsfyp,202,202,0.06,clear,2018.92,2026.96,20.1
+S209,1103966269074570240,2018-08-26,2019-06-08,ZTF18acclbpa,693,693,0.18,clear,2018.76,2026.1,19.6
