@@ -34,7 +34,7 @@ On 29 May 2018 the Gaia satellite's alert team reported a new star, Gaia18bjh (A
 
 - The search is not finished. Spots right at the centre of a galaxy, and many fainter ones, are still to be tested. The fading test is also picky: only about four in ten of the known supernovae in the harvest pass it, and of the six events from the [Gaia list](../supernovae/README.md) that left missing light only one does (H22 here is S216 there, found twice in two different ways).
 - There is no spectrum of any of them, and now nobody can take one. They stay *probable*.
-- "Not in the lists" means: Transient Name Server (full public list of 25 December 2026 and the hourly additions of that day up to 19:00 UT), Open Supernova Catalog, the SNAD catalogue, the Catalina survey's lists, MASTER, the ZTF Bright Transient Survey and the CBAT list, on 25 December 2026. The ZTF team may well have some of them in its own files.
+- "Not in the lists" means: Transient Name Server (full public list of 25 December 2026 and the hourly additions of that day up to 19:00 UT), Open Supernova Catalog, the SNAD catalogue, the Catalina survey's lists, MASTER, the ZTF Bright Transient Survey, the catalogue of 12,993 ZTF light curves by Garretson and others (2021) and the CBAT list, on 25 December 2026. The ZTF team may well have some of them in its own files.
 - H2, H35 and H37 are less than 0.7″ from the centre of their galaxy, so a flare of the core is possible there.
 - A few could be other rare outbursts, or flaring stars of our own galaxy that happen to lie in front of another one.
 - The survey's masters only caught what was bright in the first months, so this list says little about how many supernovae were missed in all.

@@ -2,7 +2,7 @@
 
 In 2020 a computer went through the public data of the Zwicky Transient Facility (ZTF) and made a list of stars that pulsate. It is a very useful list of more than 780,000 stars, with 1.4 million "suspected" ones in a second table. But a star that explodes once also gets brighter and fainter. The computer took some explosions for the slow swing of a red giant and gave them a period, such as "247.88 days". 36 of the 82 on this page come from the first table, and 36 are in the International Variable Star Index today as such stars. The other 46 come from the second.
 
-As far as I can tell they are not stars of our own galaxy. Each one is a new point of light on another galaxy. It flared once, faded, and nothing has happened there since. I found none of them in the lists of supernovae named below. 11 of them I had already published as [holes in the survey's master pictures](../hidden_2018/README.md): F3 is H13, F4 is H6, F11 is H23, F16 is H29, F20 is H46, F22 is H18, F35 is H54, F39 is H31, F42 is H30, F46 is H32, F60 is H41. So 71 are new here.
+As far as I can tell they are not stars of our own galaxy. Each one is a new point of light on another galaxy. It flared once, faded, and nothing has happened there since. I found none of them in the lists of supernovae named below. 11 of them I had already published as [holes in the survey's master pictures](../hidden_2018/README.md): F3 is H13, F4 is H6, F11 is H23, F16 is H29, F20 is H46, F22 is H18, F35 is H54, F39 is H31, F42 is H30, F46 is H32, F60 is H41. 5 more (F2, F19, F27, F32 and F36) stand in the catalogue of [Garretson and others 2021](https://arxiv.org/abs/2112.10766), who sorted 12,993 ZTF light curves by computer into kinds of supernova. The register had no entry for them then either. So 66 are new here.
 
 ![Examples](examples.jpg)
 
@@ -44,7 +44,7 @@ Most of them went off in the first months of the survey. The archive of public Z
 
 - As far as I know there is no spectrum of any of them, and now nobody can take one. They stay *probable*.
 - Close to the centre a flare of the galaxy core, or a star torn apart by its black hole, is also possible. This applies to F1, F26, F28, F44, F45, F49, F51, F56, F57, F58, F63 and F72.
-- "Not in the lists" means: Transient Name Server (full public list of 25 December 2026), Open Supernova Catalog, the two public type Ia samples of the ZTF team (4,389 events), the ZTF Bright Transient Survey, the SNAD catalogue, the Catalina survey's lists, MASTER, the CBAT list, all objects with a ZTF name in SIMBAD, and Milliquas for active galaxies. The ZTF team may well have some of them in its own files.
+- "Not in the lists" means: Transient Name Server (full public list of 25 December 2026), Open Supernova Catalog, the two public type Ia samples of the ZTF team (4,389 events), the ZTF Bright Transient Survey, the catalogue of Garretson and others (12,993 light curves), the SNAD catalogue, the Catalina survey's lists, MASTER, the CBAT list, all objects with a ZTF name in SIMBAD, and Milliquas for active galaxies. The ZTF team may well have some of them in its own files.
 - A few could be an outburst of a faint star of our own galaxy that happens to lie in front of another one.
 - The place of a star in the old list is often that of the galaxy. The places here are those of the new dot, good to a few tenths of an arcsecond.
 
@@ -52,6 +52,7 @@ Most of them went off in the first months of the survey. The archive of public Z
 
 - The star list is the work of [Chen and others 2020](https://arxiv.org/abs/2005.08662). A few wrong entries among 780,000 are normal, and without their list I would not have found these.
 - Jiashuo Zhang showed [in July 2025](https://forums.aavso.org/t/some-misclassified-variable-star-entries-in-vsx/2963) that eleven of these "stars" are supernovae that were already known. That the list holds supernovae is therefore not my discovery. What is new here, as far as I know, are the ones that nobody had reported as supernovae.
+- [Garretson and others 2021](https://arxiv.org/abs/2112.10766) have F2, F19, F27, F32 and F36 in their public table of supernova-like ZTF light curves. I missed that at first; it was added here on 25 December 2026.
 - The SNAD team found unreported supernovae of 2018 in the public ZTF data with other methods ([Aleo and others 2021](https://arxiv.org/abs/2111.11555)).
 
 If one of these is on a list I did not check, please open an issue. Corrections are made in the open.
