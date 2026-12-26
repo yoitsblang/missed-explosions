@@ -65,7 +65,7 @@ A light with the name AT is not proven to be a supernova.
 
 Everything is in [families.csv](families.csv), also the distances and the true brightness where a redshift is known. The redshift is that of the partner, or a measured one of the galaxy.
 
-- **Three were on none of my lists before.** ZTF22abyotcf (December 2022, magnitude 18.4), ZTF19aavnzpv (June 2019, 19.6) and ZTF23aagwfum (April 2023, 20.0) had not passed my first search. A registered neighbour made me look again. For the last two I measured the light on ZTF's own photos: it is there, less than half an arcsecond from the place of the alerts, and gone some months later. ZTF22abyotcf shows in the full ZTF record as well.
+- **Three were on none of my lists before.** ZTF22abyotcf (December 2022, magnitude 18.4), ZTF19aavnzpv (June 2019, 19.6) and ZTF23aagwfum (April 2023, 20.0) had not passed my first search. A registered neighbour made me look again. I measured all three on ZTF's own photos: the light is there, about half an arcsecond or less from the place of the alerts, and it fades over the following months.
 - **S104 has two partners.** VII Zw 285 is a pair of galaxies pulling at each other. S104 went off in the big one in 2015, SN 2020axk (type Ia) and AT 2024dtt in the small one.
 - **S43** sits in UGC 4261, two galaxies in collision, 4″ from the type Ia supernova SN 2026bsa.
 

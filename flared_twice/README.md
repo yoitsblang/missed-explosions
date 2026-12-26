@@ -2,7 +2,7 @@
 
 Most flashes in the middle of a galaxy happen once. A supernova goes off, or a star is torn apart by the giant black hole there, and then it is dark again for thousands of years. A flash that comes back is special. One explanation is a star on a long, narrow orbit around the black hole. Each time it passes close by, the black hole rips off a piece, and each time there is a flare. Only a handful of such cases are known.
 
-I went through the public light curves of 6,030 unexplained flares in galaxy centres ([Anilkumar and others 2026](https://arxiv.org/abs/2607.28510)) and looked for those that flared again after a quiet time. Most of what turns up are active cores, which flicker all the time. Three galaxies are left over that were quiet and then flared twice, and eight galaxies in which two supernovae seem to have gone off within a few years.
+I went through the public light curves of 6,030 unexplained flares in galaxy centres ([Anilkumar and others 2026](https://arxiv.org/abs/2607.28510)) and looked for those that flared again after a quiet time. Most of what turns up are active cores, which flicker all the time. Three galaxies are left over that were quiet and then flared twice, and eight galaxies in which two supernovae seem to have gone off within a few years. A ninth came from another search, see below.
 
 ## ZTF19abqyosy: two flares, and the dust glowed twice
 
@@ -65,6 +65,20 @@ In these eight galaxies both flares look like ordinary supernovae: up in two or 
 | ZTF19adcbhxn | 126.78861 +25.61764 | mid-December 2019, mag 20.1 | early May 2021, mag 19.6 | 1.0 ± 0.1″ | first: AT 2019zmi |
 
 "Apart" is measured from the ZTF alerts. ZTF19aawsrra is the odd one: its two explosions lie at the same spot within the error, both at the very centre. The first flare of ZTF19adcbhxn stayed blue longer than a type Ia supernova does.
+
+### A ninth pair, from the alerts nobody registered
+
+I then went through the 31,346 ZTF alert series that are in no register, looked for two short bursts in different years, and checked the best ones by eye, in the full ZTF record and on the photos. One more clean pair came out: **ZTF22aavepyn**, 22:22:23.47 +12:57:32.0 (335.59778, +12.95890), in a galaxy about 2 billion light-years away (redshift 0.151, SDSS spectrum).
+
+![ZTF22aavepyn](ZTF22aavepyn.jpg)
+
+*Measured on ZTF's own photos. In red the scatter is larger than the error bars.*
+
+The first burst was brightest in late July 2022, the second in the first half of August 2024. Both were gone within about two months, and nothing shows in between. On the photos they lie 1.0″ apart (1.4″ in the alerts), which is about 8,000 light-years in that galaxy. At that distance both had a true brightness of about −19, as a type Ia supernova has. Neither is in the register.
+
+Others that looked like pairs did not hold up: in ZTF18aauzvbf the light of 2018 came from something 4.6″ further east, and in ZTF18acbxoie and ZTF18abskhcp a supernova of 2018 was followed by an active core that woke up.
+
+Galaxies where the second explosion has an entry of its own in the register are on the page [siblings](../siblings/README.md).
 
 ## What is not proven
 
