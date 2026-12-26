@@ -44,6 +44,8 @@ All of them, with the slower ones, are in [list.csv](list.csv).
 
 Who sent them in: ZTF 54, MASTER 18, Pan-STARRS 11, ATLAS 5, others 6. This is not meant as blame. It takes a list of fast stars, wound to the right day, to see it.
 
+**My own lists** went through the same check: none of the roughly 2,000 candidates on the other pages sits on a fast star.
+
 ## Check your own
 
 [check.py](check.py) tells you whether a fast star was at your place on your day. It needs only Python and the file [fast_stars.csv](fast_stars.csv) (4,746 stars).
