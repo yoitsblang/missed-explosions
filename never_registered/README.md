@@ -4,11 +4,11 @@ The Zwicky Transient Facility (ZTF) in California sends out a public alert whene
 
 **1367 flares that look like supernovae have no entry in the register: 417 probable ones and 950 possible ones.**
 
-608 of the 1367 are not new as candidates. 556 are in the public table of [Garretson and others 2021](https://arxiv.org/abs/2112.10766), who sorted ZTF light curves by computer, 38 are in the table of [van Velzen, Stein and others 2024](https://arxiv.org/abs/2111.09391), who collected flares in the centres of galaxies, and 138 are in the table of [Anilkumar, van Velzen and others 2026](https://arxiv.org/abs/2607.28510), who did the same with later data. Many are in more than one. For all of them, new here are the checks, the pictures and the fact that nobody registered them. The other **759** (169 probable, 590 possible) I could find reported nowhere.
+621 of the 1367 are not new as candidates. 556 are in the public table of [Garretson and others 2021](https://arxiv.org/abs/2112.10766), who sorted ZTF light curves by computer, 38 are in the table of [van Velzen, Stein and others 2024](https://arxiv.org/abs/2111.09391), who collected flares in the centres of galaxies, 138 are in the table of [Anilkumar, van Velzen and others 2026](https://arxiv.org/abs/2607.28510), who did the same with later data, 127 are in the table of [de Soto and others 2024](https://doi.org/10.5281/zenodo.12519870), whose computer program Superphot+ gives each one a supernova type, and 7 stand without a type in the public list of the ZTF Bright Transient Survey. Many are in more than one. For all of them, new here are the checks, the pictures and the fact that nobody registered them. The other **746** (164 probable, 582 possible) I could find reported nowhere.
 
 ![Highlights](highlights.jpg)
 
-*Six that are in none of the three tables. Dots: measured brightness, in green and red light. Small triangles: nights on which ZTF looked and saw nothing. The place is in the corner of the two white lines.*
+*Six that are in none of the five tables named above. Dots: measured brightness, in green and red light. Small triangles: nights on which ZTF looked and saw nothing. The place is in the corner of the two white lines.*
 
 ## The brightest of the probable ones that I found nowhere else
 
@@ -17,9 +17,7 @@ The Zwicky Transient Facility (ZTF) in California sends out a public alert whene
 | ZTF18abivoni | 22:09:05.55 +52:52:07.6 | 2018-07-28 | 17.4 (r) | 38 |
 | ZTF20acxlvdb | 22:29:27.78 +50:49:47.9 | 2020-12-23 | 17.6 (r) | 21 |
 | ZTF20abjobkp | 18:30:30.55 +06:53:24.4 | 2020-07-14 | 18.1 (r) | 13 |
-| ZTF22aaqpwef | 21:42:46.29 +41:49:36.6 | 2022-07-06 | 18.4 (r) | 27 |
 | ZTF25abmhgez | 18:50:11.48 -22:02:58.4 | 2025-08-27 | 18.6 (r) | 11 |
-| ZTF22aanmbrz | 02:40:26.59 +41:02:29.7 | 2022-06-14 | 18.8 (r) | 17 |
 | ZTF19aadvlrk | 04:11:23.06 +54:17:14.1 | 2019-01-27 | 18.8 (r) | 11 |
 | ZTF26aavkqlv | 19:30:04.50 -17:10:26.2 | 2026-05-14 | 18.8 (r) | 24 |
 | ZTF20abfuqqi | 18:08:44.59 +24:01:54.8 | 2020-07-01 | 18.8 (r) | 34 |
@@ -29,6 +27,8 @@ The Zwicky Transient Facility (ZTF) in California sends out a public alert whene
 | ZTF22abgwgfq | 20:10:24.55 +21:51:42.7 | 2022-09-21 | 18.9 (r) | 14 |
 | ZTF22abiqdyr | 00:30:02.86 +61:38:35.7 | 2022-10-06 | 19.0 (r) | 13 |
 | ZTF26abxpftt | 10:20:37.91 +25:15:44.7 | 2026-10-03 | 19.0 (r) | 11 |
+| ZTF18aarbbiu | 18:00:36.08 +20:36:57.6 | 2020-06-19 | 19.1 (r) | 22 |
+| ZTF18aavwuxk | 16:41:35.92 +30:49:27.0 | 2022-06-14 | 19.1 (g) | 9 |
 
 Four to look at:
 
@@ -85,8 +85,8 @@ One more check: did the place also get brighter at other times, in ZTF's archive
 
 ## What is not proven
 
-- I know of no published spectrum of the light of any of these. Van Velzen and others give a class for a few (`also_in_van_Velzen_2024`): ZTF19aavrxyy a supernova, ZTF19acbtlag and ZTF18ablqqeb perhaps stars torn apart by a black hole. All others stay *probable* or *possible*.
-- "In no register" means: not in the full TNS list of 26 December 2026, 0:00 UT, nor among the entries added that day until 18:00 UT, neither by ZTF name nor within 5″. "Reported nowhere" also covers the Open Supernova Catalog, the ZTF Bright Transient Survey, the two public type Ia samples of the ZTF team, the SNAD lists, the CBAT list, and SIMBAD. SIMBAD hardly answered while I worked, so about 590 of the 1367 are not checked there yet. The ZTF team may well have many of them in its own files.
+- With one exception I know of no published type from a spectrum for any of these. The exception is ZTF22aaqpwef: [Hinds and others 2025](https://doi.org/10.5281/zenodo.15229515) have it as a type II supernova at redshift 0.020, also without a register name. Van Velzen and others give a class for a few (`also_in_van_Velzen_2024`): ZTF19aavrxyy a supernova, ZTF19acbtlag and ZTF18ablqqeb perhaps stars torn apart by a black hole. All others stay *probable* or *possible*.
+- "In no register" means: not in the full TNS list of 26 December 2026, 0:00 UT, nor among the entries added that day until 18:00 UT, neither by ZTF name nor within 5″. "Reported nowhere" also covers the five tables named at the top, the Open Supernova Catalog, the two public type Ia samples of the ZTF team, the SNAD lists, the CBAT list, and SIMBAD. SIMBAD hardly answered while I worked, so about 590 of the 1367 are not checked there yet. The ZTF team may well have many of them in its own files.
 - For 491 there is no deep picture of the place in the Legacy Surveys. There I could only look at the Pan-STARRS or shallower ones, and a faint star may hide.
 - The years are uneven: 2018: 178, 2019: 331, 2020: 413, 2021: 89, 2022: 107, 2023: 86, 2024: 52, 2025: 80, 2026: 31. That says something about ALeRCE's programs and about how far I have got, and not about how many were missed.
 
@@ -96,6 +96,7 @@ One more check: did the place also get brighter at other times, in ZTF's archive
 - [Garretson and others 2021](https://arxiv.org/abs/2112.10766) have 556 of them. They are marked in the lists and with (G) on the picture pages.
 - [van Velzen, Stein and others 2024](https://arxiv.org/abs/2111.09391) have 38 ([their table](https://doi.org/10.5281/zenodo.7026636)). They are marked in the lists and with (V) on the picture pages. In my first version I had missed this table and wrongly called four of them "reported nowhere": ZTF19aawsyhf, ZTF20aavoumq, ZTF19abcomyo and ZTF18aboesgk.
 - [Anilkumar, van Velzen and others 2026](https://arxiv.org/abs/2607.28510) have 138 in [their table](https://doi.org/10.5281/zenodo.21628415) of 12,251 flares near galaxy centres, marked (A). They give no class, but two computer programs of theirs worked out chances. One of these programs gives a number for 132 of mine, and for 123 of them "supernova" is the likeliest. That is independent support. They also show two of mine as candidates for a star torn apart by a black hole: ZTF19acanuza and ZTF20aatpzog. The second one was shown before by [Quintin and others 2026](https://arxiv.org/abs/2511.19016).
+- [de Soto and others 2024](https://doi.org/10.5281/zenodo.12519870) have 127 in the tables of their program Superphot+, with a computed type. They are marked (S). The ZTF Bright Transient Survey has 7 in [its public list](https://sites.astro.caltech.edu/ztf/bts/explorer.php), marked (B). I checked these two properly only on the evening of 26 December 2026. Until then I had wrongly called 13 of them "reported nowhere": ZTF22aaqpwef, ZTF22aanmbrz, ZTF22aaokiza, ZTF22aarswdk, ZTF21aaxlkez, ZTF18aboivnq, ZTF19abhithl, ZTF19abycefe, ZTF20abdnsvo, ZTF20abnnzaw, ZTF20aboqzwp, ZTF22aatyxwt and ZTF23aaguimt.
 - [Pavez-Herrera and others 2025](https://arxiv.org/abs/2503.19698), who train the ALeRCE computer to find torn stars, list two of them among 56 candidates: ZTF20acbcceu and ZTF18abpefnq. Their experts marked both as "unsure".
 - Phuong M. Cao, Anna Cao, Alex Cao and Ayan Mitra are registering ZTF objects of 2026 right now. One of my candidates, ZTF26abxjkem, became AT 2026aqgu through them on 25 December 2026, so I took it out. 111 of the 1367 are from 2025 and 2026 and may follow.
 
