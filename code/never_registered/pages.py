@@ -10,7 +10,7 @@ for p in range(0,len(L),N):
             D=[q for q in J['det'] if q['fid']==fid and q['isdiffpos'] in(1,'1','t')]; a.errorbar([q['mjd'] for q in D],[q['magpsf'] for q in D],[q['sigmapsf'] for q in D],fmt='o',color=k,ms=2.6,lw=.7); y+=[q['magpsf'] for q in D]
             U=[z for z in J['non'] if z[1]==fid and z[2] and z[2]>18.5]; a.plot([z[0] for z in U],[z[2] for z in U],'v',color=k,ms=2,alpha=.35)
         t=[q['mjd'] for q in J['det']]; a.set_xlim(min(t)-35,max(t)+35); a.set_ylim(21.3,min(y)-.25); a.tick_params(labelsize=6.5,length=2); [a.spines[s].set_visible(False) for s in('top','right')]
-        a.set_title(f"{o}  {x['brightest_seen']}"+('  (G)' if x['also_in_Garretson_2021']=='yes' else '')+('  (V)' if x['also_in_van_Velzen_2024']!='no' else ''),fontsize=8.5,loc='left')
+        a.set_title(f"{o}  {x['brightest_seen']}"+('  (G)' if x['also_in_Garretson_2021']=='yes' else '')+('  (V)' if x['also_in_van_Velzen_2024']!='no' else '')+('  (A)' if x['also_in_Anilkumar_2026']!='no' else ''),fontsize=8.5,loc='left')
         f=P+f'pic/{o}.jpg'
         if os.path.exists(f):
             im=Image.open(f); w=im.size[0]; b.imshow(im); c=w/2; b.plot([c-w*.1,c-w*.045],[c,c],'w-',lw=1.1); b.plot([c,c],[c-w*.1,c-w*.045],'w-',lw=1.1)
