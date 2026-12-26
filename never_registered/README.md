@@ -2,9 +2,9 @@
 
 The Zwicky Transient Facility (ZTF) in California sends out a public alert whenever something new lights up. Computers sort these alerts, and people pass the good ones on to the official register, the Transient Name Server (TNS). Many never get there. I went through the alerts of 2018 to 2026 to find those.
 
-**1367 flares that look like supernovae have no entry in the register: 417 probable ones and 950 possible ones.**
+**1480 flares that look like supernovae have no entry in the register: 485 probable ones and 995 possible ones.**
 
-621 of the 1367 are not new as candidates. 556 are in the public table of [Garretson and others 2021](https://arxiv.org/abs/2112.10766), who sorted ZTF light curves by computer, 38 are in the table of [van Velzen, Stein and others 2024](https://arxiv.org/abs/2111.09391), who collected flares in the centres of galaxies, 138 are in the table of [Anilkumar, van Velzen and others 2026](https://arxiv.org/abs/2607.28510), who did the same with later data, 127 are in the table of [de Soto and others 2024](https://doi.org/10.5281/zenodo.12519870), whose computer program Superphot+ gives each one a supernova type, and 7 stand without a type in the public list of the ZTF Bright Transient Survey. Many are in more than one. For all of them, new here are the checks, the pictures and the fact that nobody registered them. The other **746** (164 probable, 582 possible) I could find reported nowhere.
+641 of the 1480 are not new as candidates. 568 are in the public table of [Garretson and others 2021](https://arxiv.org/abs/2112.10766), who sorted ZTF light curves by computer, 42 are in the table of [van Velzen, Stein and others 2024](https://arxiv.org/abs/2111.09391), who collected flares in the centres of galaxies, 148 are in the table of [Anilkumar, van Velzen and others 2026](https://arxiv.org/abs/2607.28510), who did the same with later data, 127 are in the table of [de Soto and others 2024](https://doi.org/10.5281/zenodo.12519870), whose computer program Superphot+ gives each one a supernova type, and 7 stand without a type in the public list of the ZTF Bright Transient Survey. Many are in more than one. For all of them, new here are the checks, the pictures and the fact that nobody registered them. The other **839** (189 probable, 650 possible) I could find reported nowhere.
 
 ![Highlights](highlights.jpg)
 
@@ -25,10 +25,10 @@ The Zwicky Transient Facility (ZTF) in California sends out a public alert whene
 | ZTF23aaxgkci | 22:24:06.66 +51:24:37.4 | 2023-08-31 | 18.9 (r) | 38 |
 | ZTF25abvqfzw | 07:30:20.22 -07:43:51.2 | 2025-10-13 | 18.9 (r) | 10 |
 | ZTF22abgwgfq | 20:10:24.55 +21:51:42.7 | 2022-09-21 | 18.9 (r) | 14 |
+| ZTF20abatkyi | 15:02:54.24 +38:13:12.7 | 2020-05-31 | 19.0 (r) | 10 |
 | ZTF22abiqdyr | 00:30:02.86 +61:38:35.7 | 2022-10-06 | 19.0 (r) | 13 |
 | ZTF26abxpftt | 10:20:37.91 +25:15:44.7 | 2026-10-03 | 19.0 (r) | 11 |
 | ZTF18aarbbiu | 18:00:36.08 +20:36:57.6 | 2020-06-19 | 19.1 (r) | 22 |
-| ZTF18aavwuxk | 16:41:35.92 +30:49:27.0 | 2022-06-14 | 19.1 (g) | 9 |
 
 Four to look at:
 
@@ -67,7 +67,7 @@ If you can take a spectrum: it is fading, so soon is better. The measurements ar
 1. The [ALeRCE](https://alerce.science) broker has several computer programs that sort ZTF alert objects. 108,393 objects were called "transient" by at least one of three of them. 65,652 are not in the register and were not on my own lists.
 2. 16,371 of these have at least 10 alerts over 15 to 400 days. I have the light curves of all of them. 5,223 show **one** clean flare that rises and fades like an explosion. 357 of those I looked at had one or two stray measurements years away from the flare, which I left out.
 3. Known variable stars (VSX), active galaxies (Milliquas and infrared colours), places where Gaia, the Legacy Surveys or Pan-STARRS see a permanent star, and objects already published as something else were taken out.
-4. A fixed rule took out the weakest ones. I looked at the light curve and picture of all others. 945 were too weak to say anything, 407 were galaxy cores that flicker, 56 looked like outbursts of a star in our own galaxy.
+4. A fixed rule took out the weakest ones. I looked at the light curve and picture of all others. Later I went back to the weak ones with the full archive of 2018 to 2025: 117 of them show one clear flare in both green and red light and nothing else in all those years, so they are in the lists now. 799 stay too weak to say anything, 407 were galaxy cores that flicker, 56 looked like outbursts of a star in our own galaxy.
 5. "Probable" means: seen on at least 8 nights, both the rise and the fall seen by at least half a magnitude, nothing point-like at the place before, and not in front of the Andromeda galaxy, where ordinary novae look alike. The rest is "possible".
 
 ## How good is this method?
@@ -77,37 +77,37 @@ I tested it on objects from the same alert list whose nature is known from a spe
 - **Supernovae get through.** 366 of 400 random ones passed the light curve test. I mixed 60 of those with 42 other things, hid the names, and sorted them by eye. 57 of the 60 were kept.
 - **Outbursts of stars in our own galaxy do not.** None of 70 dwarf novae ended up in the "supernova" pile.
 - **Some other things do.** Of 128 things that are neither supernovae nor stars torn apart by black holes, 13 were kept: five eruptions of very massive stars, three merging-star or similar red outbursts, three active galaxy cores, one nova in the Andromeda galaxy and one whose spectrum showed only the galaxy. There are few of these compared with supernovae (199 against 8,736 in the register's part of the list), but some will be in my list, and I cannot say which.
-- **Stars torn apart by a black hole** (tidal disruption events) pass almost always. 211 of the 813 events with a measured distance to a galaxy core are less than 0.4″ from it, so any of those could be such a flare or an active core. Some that stayed blue and faded slowly look so much like it that I took them out of this list. They have [their own page](../torn_stars/README.md).
+- **Stars torn apart by a black hole** (tidal disruption events) pass almost always. 246 of the 894 events with a measured distance to a galaxy core are less than 0.4″ from it, so any of those could be such a flare or an active core. Some that stayed blue and faded slowly look so much like it that I took them out of this list. They have [their own page](../torn_stars/README.md).
 
-730 have a galaxy whose distance is known or can be estimated. Their true brightness is −19.3 in the middle, and two thirds lie between −20.3 and −18.2. That is what supernovae have. Most of these distances are estimated from the galaxy's colours, so single values can be well off.
+809 have a galaxy whose distance is known or can be estimated. Their true brightness is −19.4 in the middle, and two thirds lie between −20.3 and −18.2. That is what supernovae have. Most of these distances are estimated from the galaxy's colours, so single values can be well off.
 
-One more check: did the place also get brighter at other times, in ZTF's archive of finished measurements? 575 were quiet, 595 are too faint there to tell, and 195 had other bright nights, so they went to the "possible" list. The answer is in the column `quiet_outside_the_flare`.
+One more check: did the place also get brighter at other times? An active core or a flaring star would do that, a supernova would not. I put together ZTF's archive of finished measurements from 2018 to 2025 for all of them, in groups of 40 days. For 792 of the 1480 the archive is good enough in green and red light. 779 of these 792 were quiet outside the flare. 13 show a second rise. One of them looks real: ZTF18abdmegb had another flare in April 2022, 1.4″ away (ZTF22aahmuew, also not registered), so that galaxy probably had two supernovae. The other 12 are short and look like bad nights to me. 586 are too faint to tell. The answer is in the column `quiet_outside_the_flare`.
 
 ## What is not proven
 
 - With one exception I know of no published type from a spectrum for any of these. The exception is ZTF22aaqpwef: [Hinds and others 2025](https://doi.org/10.5281/zenodo.15229515) have it as a type II supernova at redshift 0.020, also without a register name. Van Velzen and others give a class for a few (`also_in_van_Velzen_2024`): ZTF19aavrxyy a supernova, ZTF19acbtlag and ZTF18ablqqeb perhaps stars torn apart by a black hole. All others stay *probable* or *possible*.
-- "In no register" means: not in the full TNS list of 26 December 2026, 0:00 UT, nor among the entries added that day until 18:00 UT, neither by ZTF name nor within 5″. "Reported nowhere" also covers the five tables named at the top, the Open Supernova Catalog, the two public type Ia samples of the ZTF team, the SNAD lists, the CBAT list, and SIMBAD. SIMBAD hardly answered while I worked, so about 590 of the 1367 are not checked there yet. The ZTF team may well have many of them in its own files.
-- For 491 there is no deep picture of the place in the Legacy Surveys. There I could only look at the Pan-STARRS or shallower ones, and a faint star may hide.
-- The years are uneven: 2018: 178, 2019: 331, 2020: 413, 2021: 89, 2022: 107, 2023: 86, 2024: 52, 2025: 80, 2026: 31. That says something about ALeRCE's programs and about how far I have got, and not about how many were missed.
+- "In no register" means: not in the full TNS list of 26 December 2026, 0:00 UT, nor among the entries added that day until 20:00 UT, neither by ZTF name nor within 5″. "Reported nowhere" also covers the five tables named at the top, the Open Supernova Catalog, the two public type Ia samples of the ZTF team, the SNAD lists, the CBAT list, and SIMBAD. SIMBAD hardly answered while I worked, so about 707 of the 1480 are not checked there yet. The ZTF team may well have many of them in its own files.
+- For 522 there is no deep picture of the place in the Legacy Surveys. There I could only look at the Pan-STARRS or shallower ones, and a faint star may hide.
+- The years are uneven: 2018: 179, 2019: 353, 2020: 440, 2021: 99, 2022: 116, 2023: 103, 2024: 61, 2025: 98, 2026: 31. That says something about ALeRCE's programs and about how far I have got, and not about how many were missed.
 
 ## Who was first
 
 - ZTF discovered every one of these. ALeRCE's computer called them transients. What I add is the comparison with the register, the checks and the sorting.
-- [Garretson and others 2021](https://arxiv.org/abs/2112.10766) have 556 of them. They are marked in the lists and with (G) on the picture pages.
-- [van Velzen, Stein and others 2024](https://arxiv.org/abs/2111.09391) have 38 ([their table](https://doi.org/10.5281/zenodo.7026636)). They are marked in the lists and with (V) on the picture pages. In my first version I had missed this table and wrongly called four of them "reported nowhere": ZTF19aawsyhf, ZTF20aavoumq, ZTF19abcomyo and ZTF18aboesgk.
-- [Anilkumar, van Velzen and others 2026](https://arxiv.org/abs/2607.28510) have 138 in [their table](https://doi.org/10.5281/zenodo.21628415) of 12,251 flares near galaxy centres, marked (A). They give no class, but two computer programs of theirs worked out chances. One of these programs gives a number for 132 of mine, and for 123 of them "supernova" is the likeliest. That is independent support. They also show two of mine as candidates for a star torn apart by a black hole: ZTF19acanuza and ZTF20aatpzog. The second one was shown before by [Quintin and others 2026](https://arxiv.org/abs/2511.19016).
+- [Garretson and others 2021](https://arxiv.org/abs/2112.10766) have 568 of them. They are marked in the lists and with (G) on the picture pages.
+- [van Velzen, Stein and others 2024](https://arxiv.org/abs/2111.09391) have 42 ([their table](https://doi.org/10.5281/zenodo.7026636)). They are marked in the lists and with (V) on the picture pages. In my first version I had missed this table and wrongly called four of them "reported nowhere": ZTF19aawsyhf, ZTF20aavoumq, ZTF19abcomyo and ZTF18aboesgk.
+- [Anilkumar, van Velzen and others 2026](https://arxiv.org/abs/2607.28510) have 148 in [their table](https://doi.org/10.5281/zenodo.21628415) of 12,251 flares near galaxy centres, marked (A). They give no class, but two computer programs of theirs worked out chances. One of these programs gives a number for 142 of mine, and for 135 of them "supernova" is the likeliest. That is independent support. They also show two of mine as candidates for a star torn apart by a black hole: ZTF19acanuza and ZTF20aatpzog. The second one was shown before by [Quintin and others 2026](https://arxiv.org/abs/2511.19016).
 - [de Soto and others 2024](https://doi.org/10.5281/zenodo.12519870) have 127 in the tables of their program Superphot+, with a computed type. They are marked (S). The ZTF Bright Transient Survey has 7 in [its public list](https://sites.astro.caltech.edu/ztf/bts/explorer.php), marked (B). I checked these two properly only on the evening of 26 December 2026. Until then I had wrongly called 13 of them "reported nowhere": ZTF22aaqpwef, ZTF22aanmbrz, ZTF22aaokiza, ZTF22aarswdk, ZTF21aaxlkez, ZTF18aboivnq, ZTF19abhithl, ZTF19abycefe, ZTF20abdnsvo, ZTF20abnnzaw, ZTF20aboqzwp, ZTF22aatyxwt and ZTF23aaguimt.
 - [Pavez-Herrera and others 2025](https://arxiv.org/abs/2503.19698), who train the ALeRCE computer to find torn stars, list two of them among 56 candidates: ZTF20acbcceu and ZTF18abpefnq. Their experts marked both as "unsure".
-- Phuong M. Cao, Anna Cao, Alex Cao and Ayan Mitra are registering ZTF objects of 2026 right now. One of my candidates, ZTF26abxjkem, became AT 2026aqgu through them on 25 December 2026, so I took it out. 111 of the 1367 are from 2025 and 2026 and may follow.
+- Phuong M. Cao, Anna Cao, Alex Cao and Ayan Mitra are registering ZTF objects of 2026 right now. One of my candidates, ZTF26abxjkem, became AT 2026aqgu through them on 25 December 2026, so I took it out. 129 of the 1480 are from 2025 and 2026 and may follow.
 
 If one of these is on a list I did not check, please open an issue and I will credit it.
 
 ## The files
 
-- [list.csv](list.csv): the 417 probable ones, newest first
-- [possible.csv](possible.csv): the 950 possible ones
+- [list.csv](list.csv): the 485 probable ones, newest first
+- [possible.csv](possible.csv): the 995 possible ones
 - [light_curves.csv](light_curves.csv): all ZTF alert measurements of both lists
-- `probable_01.jpg` to `probable_11.jpg` and `possible_01.jpg` to `possible_24.jpg`: light curve and picture of each one, 40 to a page, in the order of the lists. Yellow dots are infrared light.
+- `probable_01.jpg` to `probable_13.jpg` and `possible_01.jpg` to `possible_25.jpg`: light curve and picture of each one, 40 to a page, in the order of the lists. Yellow dots are infrared light.
 - [left_out.csv](left_out.csv): what I took out, and why
 
 ---

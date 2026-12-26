@@ -22,8 +22,6 @@ ZTF18abytumn,74.9909,30.585236,variable star (VSX)
 ZTF18abzfsdn,77.660541,33.222956,variable star (VSX)
 ZTF18acafzqg,127.371385,29.804872,light curve not like a supernova
 ZTF18acbavjy,253.53836,10.655082,variable star (VSX)
-ZTF18acbvmzg,95.661968,30.814925,weak
-ZTF18aceoqlg,154.374686,58.352443,weak
 ZTF18acnblfr,147.417101,32.771529,"flared before (Catalina survey, January 2019) or not a supernova"
 ZTF18acsiybb,319.862776,36.896305,variable star (VSX)
 ZTF18acszfrj,9.920768,41.315636,light curve not like a supernova
@@ -40,9 +38,10 @@ ZTF19aakkhdt,288.416992,7.823723,variable star (VSX)
 ZTF19aampmbv,268.956482,28.729858,variable star (VSX)
 ZTF19aapbhpr,297.133005,26.827038,variable star (VSX)
 ZTF19aapfyri,262.995003,60.605393,light curve not like a supernova
+ZTF19aarisvo,197.438507,25.222637,"two flares of the same galaxy core, 2019 and 2022"
 ZTF19aarzoeh,107.29943,51.875455,light curve not like a supernova
 ZTF19aauerdz,274.619326,-15.926204,Gaia sees a permanent source there (no galaxy data)
-ZTF19aavakhx,328.754308,15.560026,weak
+ZTF19aavakhx,328.754308,15.560026,"changes slowly, like an active galaxy core"
 ZTF19aavndrc,281.83695,-4.338098,variable star (VSX)
 ZTF19aavneaw,307.260999,15.084496,outburst of a star of our own galaxy (dwarf nova)
 ZTF19aavvvza,15.05762,23.766313,"possible torn star, now on its own page (torn_stars)"
@@ -50,7 +49,6 @@ ZTF19aawbthw,262.569744,-8.637365,weak
 ZTF19aaxrnxw,242.608005,-16.189474,weak
 ZTF19aaxsdqz,283.497174,-1.15228,Gaia sees a permanent source there (no galaxy data)
 ZTF19aaypwzs,274.604742,15.638491,Gaia sees a permanent source there (no galaxy data)
-ZTF19aayroku,306.097965,4.007622,weak
 ZTF19aayroyd,313.647978,15.115675,weak
 ZTF19aaywapb,297.099794,2.30392,Gaia sees a permanent source there (no galaxy data)
 ZTF19aazfrrc,334.720318,14.840742,point source at the place
@@ -62,9 +60,7 @@ ZTF19abbxrmr,322.685166,-21.266689,Gaia sees a permanent source there (no galaxy
 ZTF19abcudna,307.018915,18.165825,probably a star of our own galaxy
 ZTF19abdcbbb,356.632102,36.82996,weak
 ZTF19abdooly,290.641258,0.8784,variable star (VSX)
-ZTF19abdxyvf,352.174832,40.935059,weak
 ZTF19abexnlu,288.633957,21.313244,probably a star of our own galaxy
-ZTF19abeyyjf,20.586942,36.907727,weak
 ZTF19abffsfz,333.313903,1.571979,point source at the place
 ZTF19abflufo,301.924932,19.288338,Gaia sees a permanent source there (no galaxy data)
 ZTF19abgkxtl,290.940315,32.780019,outburst of a star of our own galaxy (dwarf nova)
@@ -74,7 +70,6 @@ ZTF19abiptgp,355.923931,20.692296,weak
 ZTF19abitchg,211.443754,67.885104,light curve not like a supernova
 ZTF19abiwkrj,279.468554,32.88497,active galaxy core (class used by Anilkumar and others 2026)
 ZTF19abizrzm,23.290581,42.870206,weak
-ZTF19abjgbwx,40.118325,-0.007304,weak
 ZTF19abjgfxv,50.959144,25.893703,weak
 ZTF19abjklzj,328.746085,37.189211,weak
 ZTF19abkczyk,2.682382,-0.041636,"flared before (SDSS-II, 2007): probably an active core"
@@ -86,13 +81,11 @@ ZTF19abrnzdx,33.353321,48.017493,point source at the place in Pan-STARRS
 ZTF19abrrmpo,296.801477,43.20605,outburst of a star of our own galaxy (dwarf nova)
 ZTF19abtrbhb,352.820231,45.050813,weak
 ZTF19abubxiw,14.855314,32.882327,infrared colour of an active core
-ZTF19abznciw,262.164711,79.653039,weak
 ZTF19abzpboz,333.407593,39.308006,weak
 ZTF19acaagdx,298.683917,5.402592,Gaia sees a permanent source there (no galaxy data)
 ZTF19acalzye,348.55605,47.507045,weak
 ZTF19acaxhiv,352.042935,47.494698,Gaia sees a permanent source there (no galaxy data)
 ZTF19acbptvn,315.713331,32.811673,Gaia sees a permanent source there (no galaxy data)
-ZTF19accwylz,21.070024,33.171537,weak
 ZTF19acdbupw,351.303415,46.384942,weak
 ZTF19acdmcpe,334.573248,79.511356,weak
 ZTF19acdzwpp,57.593566,34.85328,light curve not like a supernova
@@ -113,7 +106,6 @@ ZTF19adazxnz,84.213156,42.554998,outburst of a star of our own galaxy (dwarf nov
 ZTF19adbsiat,65.329219,30.694982,Gaia sees a permanent source there (no galaxy data)
 ZTF19adcecyr,166.85035,54.001716,weak
 ZTF19adceodf,150.854121,32.885265,light curve not like a supernova
-ZTF19adcfqcj,182.385069,28.538581,weak
 ZTF19adcfwyt,220.449957,60.938685,light curve not like a supernova
 ZTF19adcgage,187.506578,47.223784,active galaxy core (Milliquas)
 ZTF20aaaybmp,120.48753,55.337268,point source at the place
@@ -127,7 +119,6 @@ ZTF20aaertmd,219.090934,34.636306,light curve not like a supernova
 ZTF20aaggoxh,169.264592,32.761519,active galaxy core (Milliquas)
 ZTF20aaghcgg,179.39873,70.159681,weak
 ZTF20aagkuyp,175.708909,59.494434,active galaxy core (Milliquas)
-ZTF20aagnfpg,187.419913,30.883287,weak
 ZTF20aahgjsa,204.447043,43.234499,light curve not like a supernova
 ZTF20aairpoc,144.260382,26.002463,active galaxy core (Milliquas)
 ZTF20aairuzh,134.266307,6.985933,active galaxy core (Milliquas)
@@ -137,11 +128,9 @@ ZTF20aajzfri,100.298956,36.77574,second ZTF name of ZTF20aajidsj
 ZTF20aakbsls,153.238298,37.422217,second ZTF name of ZTF20aajqzad
 ZTF20aaljovd,194.754624,25.872588,weak
 ZTF20aamedfv,281.742867,9.421106,variable star (VSX)
-ZTF20aamoeum,186.090199,61.615467,weak
 ZTF20aanamdy,11.075055,39.295818,varies all the time
 ZTF20aanduah,161.385593,48.659853,weak
 ZTF20aandvdv,158.741738,65.026421,already in a paper (SIMBAD has it as a supernova)
-ZTF20aanepfv,116.752305,54.222086,weak
 ZTF20aansybg,186.088286,57.936568,active galaxy core (Milliquas)
 ZTF20aaosyyo,163.882564,57.340041,variable star (VSX)
 ZTF20aaqtmsk,223.558858,11.048098,active galaxy core (Milliquas)
@@ -163,13 +152,10 @@ ZTF20aazpjjc,239.73844,49.104263,active galaxy core (Milliquas)
 ZTF20aazusyv,287.415769,5.584513,probably a star of our own galaxy
 ZTF20aazvump,287.241227,24.970569,outburst of a star of our own galaxy (dwarf nova)
 ZTF20abagzwt,272.145262,1.772876,Gaia sees a permanent source there (no galaxy data)
-ZTF20abatkyi,225.726017,38.220184,weak
-ZTF20abatzio,176.16595,68.857019,weak
 ZTF20abbhfzd,310.400674,30.660924,probably a star of our own galaxy
 ZTF20abblyuj,237.242825,18.821636,active galaxy core (Milliquas)
 ZTF20abbynqb,301.318179,55.322572,Gaia sees a permanent source there (no galaxy data)
 ZTF20abconem,290.427995,84.801103,light curve not like a supernova
-ZTF20abctvsi,256.338962,63.132094,weak
 ZTF20abctzai,277.318417,52.870734,weak
 ZTF20abcvpjt,279.902207,65.535078,point source at the place
 ZTF20abefdgo,202.197169,30.075299,weak
@@ -191,15 +177,12 @@ ZTF20ablmwwg,11.118696,37.007236,weak
 ZTF20ablnetl,12.488947,36.308712,weak
 ZTF20ablpxqu,315.205253,59.194171,outburst of a star of our own galaxy (dwarf nova)
 ZTF20ablrfrt,7.280759,9.451965,weak
-ZTF20ablvxqm,334.699561,16.454159,weak
 ZTF20ablwenr,9.215517,41.610826,weak
 ZTF20ablxnai,335.397256,11.391146,weak
 ZTF20abmaxyn,356.212044,61.059451,variable star (VSX)
-ZTF20abmbyej,348.959423,30.758128,weak
 ZTF20abmdkfs,24.77887,5.798999,weak
 ZTF20abmdzfq,8.736887,24.447187,galaxy core that keeps flickering
 ZTF20abmsiaz,335.523547,22.468035,light curve not like a supernova
-ZTF20abmtsfs,332.092663,26.910016,weak
 ZTF20abmymcu,355.426414,0.553479,active galaxy core (Milliquas)
 ZTF20abnamhy,15.590127,50.1069,Gaia sees a permanent source there (no galaxy data)
 ZTF20abndbyu,264.208528,59.264867,weak
@@ -211,38 +194,30 @@ ZTF20abnuxim,28.254103,33.010667,weak
 ZTF20abobkhb,314.585271,18.524447,Gaia sees a permanent source there (no galaxy data)
 ZTF20abodkdq,40.977367,1.499943,weak
 ZTF20abojnrz,351.342026,9.596661,point source at the place
-ZTF20abonxxf,275.815463,59.79307,weak
 ZTF20abovhbc,301.789926,32.970213,variable star (VSX)
 ZTF20abpbqod,15.916663,53.684471,Gaia sees a permanent source there (no galaxy data)
 ZTF20abpgprf,335.534922,49.860726,outburst of a star of our own galaxy (dwarf nova)
 ZTF20abpjdym,23.451001,48.455806,weak
-ZTF20abpndko,5.068729,33.443946,weak
 ZTF20abqowig,52.023343,56.402478,probably a star of our own galaxy
-ZTF20abqozwb,20.829024,35.600927,weak
 ZTF20abqursy,22.138438,51.326452,weak
 ZTF20abrclgl,11.268245,17.694395,already in a paper (SIMBAD has it as a supernova)
 ZTF20abrnwad,27.288259,17.315428,weak
 ZTF20abrtuvb,297.788309,38.820293,variable star (VSX)
 ZTF20absfigg,339.426652,11.431774,weak
 ZTF20absijar,42.485454,53.508997,weak
-ZTF20absitci,39.483596,22.656807,weak
 ZTF20abtapqj,295.37623,9.308417,outburst of a star of our own galaxy (dwarf nova)
 ZTF20abvximq,358.468761,-11.388795,galaxy core that keeps flickering
 ZTF20abwfjst,15.477289,12.08644,weak
 ZTF20abwtmla,40.823995,4.414494,active galaxy core (Milliquas)
 ZTF20abyzmea,296.878093,31.759387,outburst of a star of our own galaxy (dwarf nova)
-ZTF20abzuxyd,273.808186,69.433667,weak
 ZTF20abzxclm,353.213184,29.996963,weak
 ZTF20abzzgwz,10.453564,40.764428,probably a star of our own galaxy
 ZTF20accbzmx,351.043517,-1.263867,weak
 ZTF20accssbk,20.643423,0.930558,weak
 ZTF20acfacce,109.566912,29.976902,weak
-ZTF20achjjeb,316.288947,17.335908,weak
 ZTF20achvnsg,133.157643,55.686914,weak
-ZTF20aciaynv,45.453373,40.371808,weak
 ZTF20acimaxo,78.698581,2.121953,weak
 ZTF20acjevrv,69.650929,-20.457698,infrared colour of an active core
-ZTF20acjxvzq,38.073231,13.089676,weak
 ZTF20aclflei,89.304943,52.357382,Gaia sees a permanent source there (no galaxy data)
 ZTF20acmewfw,123.246124,-17.565156,outburst of a star of our own galaxy (dwarf nova)
 ZTF20acmmyyn,10.060358,18.6366,active galaxy core (Milliquas)
@@ -266,11 +241,9 @@ ZTF21aaekepo,232.891248,32.652789,weak
 ZTF21aafbref,151.989696,11.564508,infrared colour of an active core
 ZTF21aafdwdp,200.717573,4.98227,point source at the place
 ZTF21aagdhky,229.453978,32.839194,active galaxy core (Milliquas)
-ZTF21aagdlyt,241.083742,60.553832,weak
 ZTF21aagofzs,129.552941,-20.117398,Gaia sees a permanent source there (no galaxy data)
 ZTF21aahmqou,200.101847,49.466908,weak
 ZTF21aahmqvd,176.944816,62.277677,weak
-ZTF21aahyepf,126.84291,-10.562137,weak
 ZTF21aaigpcs,242.902445,54.278201,active galaxy core (Milliquas)
 ZTF21aajtsoh,186.66739,-2.839993,active galaxy core (Milliquas)
 ZTF21aaklged,76.406444,4.066264,light curve not like a supernova
@@ -301,13 +274,10 @@ ZTF21aayduns,203.5634,41.384144,active galaxy core (Milliquas)
 ZTF21aayglfq,281.016698,23.605996,Gaia sees a permanent source there (no galaxy data)
 ZTF21aaygooe,269.206787,-18.039411,Gaia sees a permanent source there (no galaxy data)
 ZTF21aayrykr,11.560207,56.173063,weak
-ZTF21aazgnch,320.016613,27.785517,weak
 ZTF21abaadpm,301.548705,7.073256,weak
-ZTF21abafbyh,229.136665,56.54123,weak
 ZTF21abahgnj,265.912233,-1.571538,variable star (VSX)
 ZTF21abaozyn,233.443271,22.463844,weak
 ZTF21abascvm,193.223254,40.106623,active galaxy core (Milliquas)
-ZTF21abbgpky,180.745383,56.427885,weak
 ZTF21abbpomb,199.433467,37.403029,point source at the place
 ZTF21abbtzor,324.626558,-12.377777,weak
 ZTF21abccqgl,310.978305,35.902987,variable star (VSX)
@@ -324,11 +294,9 @@ ZTF21abgkqel,29.162144,29.610633,weak
 ZTF21abidxip,300.286294,35.934167,outburst of a star of our own galaxy (dwarf nova)
 ZTF21abigxhm,341.956927,55.434066,outburst of a star of our own galaxy (dwarf nova)
 ZTF21abjrvpb,337.916987,4.692099,weak
-ZTF21ablbblx,278.585236,32.366103,weak
 ZTF21abmdfoc,14.357136,19.375796,point source at the place
 ZTF21abqlgxt,252.356165,30.38209,point source at the place
 ZTF21abqvmuq,15.553686,14.115061,weak
-ZTF21abtxaul,31.880691,9.534772,weak
 ZTF21abulpbq,11.391405,-8.063634,weak
 ZTF21abuudvz,322.794076,40.063371,outburst of a star of our own galaxy (dwarf nova)
 ZTF21abvichg,346.340842,5.412666,point source at the place in Pan-STARRS
@@ -367,14 +335,12 @@ ZTF22aaffvlj,207.871884,30.249589,weak
 ZTF22aafmijp,327.281822,28.623868,Gaia sees a permanent source there (no galaxy data)
 ZTF22aafwiae,280.188881,40.386653,galaxy core that keeps flickering
 ZTF22aagdbar,223.392282,31.233762,active galaxy core (Milliquas)
-ZTF22aahefzh,220.201554,32.137288,weak
 ZTF22aahisuq,265.140027,-13.06223,Gaia sees a permanent source there (no galaxy data)
 ZTF22aahnznl,312.86556,58.885147,variable star (VSX)
 ZTF22aaiealq,169.702373,22.439739,weak
 ZTF22aaiulhz,217.30586,38.843506,weak
 ZTF22aajbfhm,277.063354,53.216742,point source at the place
 ZTF22aajlqhv,297.599524,-5.22273,variable star (VSX)
-ZTF22aakganj,239.560195,40.940716,weak
 ZTF22aakolyk,261.72589,-11.004739,Gaia sees a permanent source there (no galaxy data)
 ZTF22aalfsqd,276.163397,-19.22244,variable star (VSX)
 ZTF22aalftxa,276.158822,-17.442507,Gaia sees a permanent source there (no galaxy data)
@@ -382,7 +348,6 @@ ZTF22aalpehr,236.232151,-17.241396,varies all the time
 ZTF22aalqnil,242.247472,25.418127,infrared colour of an active core
 ZTF22aalqznh,321.922005,15.366721,weak
 ZTF22aaluyzd,294.08938,27.180819,outburst of a star of our own galaxy (dwarf nova)
-ZTF22aamgxkd,323.065038,-8.04709,weak
 ZTF22aamqhmz,284.94255,16.14704,Gaia sees a permanent source there (no galaxy data)
 ZTF22aamvkdt,249.462054,18.314445,infrared colour of an active core
 ZTF22aandnlv,254.642654,-19.547884,outburst of a star of our own galaxy (dwarf nova)
@@ -404,15 +369,12 @@ ZTF22aaykqfd,14.764041,39.769058,Gaia sees a permanent source there (no galaxy d
 ZTF22aaynsmc,335.753152,16.602233,infrared colour of an active core
 ZTF22aazpsuq,57.903917,14.53519,Gaia sees a permanent source there (no galaxy data)
 ZTF22aazyfoz,283.657207,-23.279224,outburst of a star of our own galaxy (dwarf nova)
-ZTF22abchcct,335.238293,1.301255,weak
 ZTF22abcssmt,28.011642,37.4728,weak
 ZTF22abdbepq,59.254302,32.939665,weak
 ZTF22abdbjlc,60.526055,5.136066,weak
-ZTF22abdfpwl,348.631467,-8.427256,weak
 ZTF22abelzvw,57.426727,-20.415024,point source at the place
 ZTF22abfeabr,332.364665,25.689868,weak
 ZTF22abfyset,8.126201,-4.742431,weak
-ZTF22abggray,32.374735,23.208488,weak
 ZTF22abgiypf,330.453806,30.868439,weak
 ZTF22abgnfiy,16.540595,35.101164,"possible torn star, now on its own page (torn_stars)"
 ZTF22abgxsrw,324.642816,-11.259618,point source at the place
@@ -432,7 +394,6 @@ ZTF23aaasxlv,11.360942,41.835105,variable star (VSX)
 ZTF23aabfghv,233.364904,-2.304616,weak
 ZTF23aabfije,237.079176,30.561892,weak
 ZTF23aacnohy,294.959676,5.68486,variable star (VSX)
-ZTF23aacvmtr,249.896704,32.448877,weak
 ZTF23aaczxen,173.213149,29.974522,point source at the place
 ZTF23aadtlyv,84.814036,42.075449,outburst of a star of our own galaxy (dwarf nova)
 ZTF23aadtrgp,186.513468,-18.222159,Gaia sees a permanent source there (no galaxy data)
@@ -444,13 +405,11 @@ ZTF23aaihhlz,276.73747,-8.936619,probably a star magnified by gravity (microlens
 ZTF23aajfpiu,286.440784,21.434202,weak
 ZTF23aajfqzi,240.262544,25.716553,weak
 ZTF23aajgekp,286.390947,55.848476,weak
-ZTF23aajgjdj,260.337745,29.70015,weak
 ZTF23aajsiej,227.894172,32.790655,active galaxy core (Milliquas)
 ZTF23aakdqwq,292.58173,20.976463,Gaia sees a permanent source there (no galaxy data)
 ZTF23aakeanj,14.292449,42.044577,Gaia sees a permanent source there (no galaxy data)
 ZTF23aakimve,283.106703,-12.842228,variable star (VSX)
 ZTF23aamlrms,25.998992,51.794648,weak
-ZTF23aansoed,255.110289,76.946453,weak
 ZTF23aaokymj,265.303481,-23.691777,Gaia sees a permanent source there (no galaxy data)
 ZTF23aaosaqm,330.495076,37.487877,weak
 ZTF23aapgswl,25.460177,9.139295,variable star (VSX)
@@ -460,7 +419,6 @@ ZTF23aappmzt,276.624499,-6.323374,probably a star magnified by gravity (microlen
 ZTF23aaqlsej,281.056592,-4.946938,Gaia sees a permanent source there (no galaxy data)
 ZTF23aaqmiqx,216.014343,76.454558,weak
 ZTF23aaqxddg,271.301085,-20.506429,outburst of a star of our own galaxy (dwarf nova)
-ZTF23aarxzze,345.194427,48.158542,weak
 ZTF23aavahzp,280.755837,4.319075,Gaia sees a permanent source there (no galaxy data)
 ZTF23aavvlax,90.699081,34.100421,outburst of a star of our own galaxy (dwarf nova)
 ZTF23aavwqoh,289.67306,77.649262,varies all the time
@@ -472,7 +430,7 @@ ZTF23abcibqq,23.957355,9.02831,infrared colour of an active core
 ZTF23abcxnhr,84.816228,-0.061573,point source at the place in Pan-STARRS
 ZTF23abcxoov,69.526512,-3.551306,point source at the place
 ZTF23abdaxnd,309.762304,11.167497,weak
-ZTF23abdmmkj,349.513961,-7.79503,weak
+ZTF23abdmmkj,349.513961,-7.79503,"changes slowly, like an active galaxy core"
 ZTF23abeetxd,95.349769,49.91518,weak
 ZTF23abfmqpk,92.2046,-14.401042,point source at the place in Pan-STARRS
 ZTF23abhprqf,314.387478,19.326212,outburst of a star of our own galaxy (dwarf nova)
@@ -483,7 +441,6 @@ ZTF23abiedkg,161.04754,21.218593,variable star (VSX)
 ZTF23abifpwp,348.875431,1.057819,weak
 ZTF23abitjtc,89.295776,51.24575,weak
 ZTF23abitpxp,104.928702,33.737736,weak
-ZTF23abjbcxp,3.501398,11.10786,weak
 ZTF23abjfpib,17.686998,30.131455,weak
 ZTF23abjrpoi,134.551735,1.112532,active galaxy core (Milliquas)
 ZTF23abjyxzv,120.611604,50.391767,weak
@@ -492,7 +449,6 @@ ZTF23ablgnlt,339.333525,81.973139,weak
 ZTF23ablvhyp,119.727902,8.264031,weak
 ZTF23ablvmes,168.936517,34.297401,point source at the place
 ZTF23abowmot,293.408153,24.456191,variable star (VSX)
-ZTF23abpkjit,132.428649,23.798107,weak
 ZTF23abrrdor,317.888328,42.085024,point source at the place in Pan-STARRS
 ZTF25aadbrpl,94.804631,13.322253,variable star (VSX)
 ZTF25ackvsaw,80.307998,2.344287,variable star (VSX)
@@ -566,7 +522,6 @@ ZTF25aabgyng,51.187848,67.784174,weak
 ZTF25aabynru,281.179302,20.001674,variable star (VSX)
 ZTF25aabyojg,283.337156,21.643189,variable star (VSX)
 ZTF25aadopkw,144.025348,10.635746,active galaxy core (Milliquas)
-ZTF25aafefoi,247.027454,60.068618,weak
 ZTF25aafgavq,24.391,41.50794,weak
 ZTF25aagvkbg,217.154504,22.746581,weak
 ZTF25aaiqlmo,171.1722,-9.977484,weak
@@ -575,8 +530,6 @@ ZTF25aakhjcy,220.959867,12.975668,infrared colour of an active core
 ZTF25aakhxcg,252.772669,17.253358,point source at the place
 ZTF25aaljkmi,157.25196,41.015575,weak
 ZTF25aalkmsg,211.499832,62.587732,galaxy core that keeps flickering
-ZTF25aamkuuh,265.269329,66.122702,weak
-ZTF25aaneyvb,86.584748,75.182612,weak
 ZTF25aanhsis,333.729272,50.332565,weak
 ZTF25aaochnt,211.831401,59.747612,galaxy core that keeps flickering
 ZTF25aaosowz,239.435465,76.004011,point source at the place
@@ -606,8 +559,7 @@ ZTF25aarlimc,277.892635,60.289395,galaxy core that keeps flickering
 ZTF25aaryprm,325.12097,56.598721,probably a star of our own galaxy
 ZTF25aaryxkr,312.129132,-8.930801,point source at the place
 ZTF25aasamin,172.788028,-14.965903,probably a star of our own galaxy
-ZTF25aasfndp,295.135812,-26.298606,weak
-ZTF25aaslgmm,337.153521,20.286036,weak
+ZTF25aasfndp,295.135812,-26.298606,"changes slowly, like an active galaxy core"
 ZTF25aaswlot,331.002691,25.09331,infrared colour of an active core
 ZTF25aathumm,269.782695,-16.584587,probably a star of our own galaxy
 ZTF25aatozqz,241.020407,58.803762,weak
@@ -625,7 +577,6 @@ ZTF25aawrnwg,274.919135,64.51023,weak
 ZTF25aawtxxj,330.601288,58.993178,probably a star of our own galaxy
 ZTF25aaxdmez,326.290594,0.388288,galaxy core that keeps flickering
 ZTF25aaxipja,269.257744,-18.198735,variable star (VSX)
-ZTF25aaxsnlg,36.628341,28.150682,weak
 ZTF25aayeavy,267.741433,40.694317,point source at the place
 ZTF25aaykpqo,286.330052,-1.705523,variable star (VSX)
 ZTF25aazabgm,311.220496,5.280026,point source at the place
@@ -635,19 +586,15 @@ ZTF25abaghqw,322.884365,-20.358657,weak
 ZTF25abagryt,11.100321,-6.342367,weak
 ZTF25abahapu,48.358022,4.775424,probably a star of our own galaxy
 ZTF25abbpynu,80.526339,38.22566,probably a star of our own galaxy
-ZTF25abcllkc,309.941139,16.669482,weak
-ZTF25abcnfxe,325.69341,15.56034,weak
 ZTF25abcpfoi,339.533755,-13.286205,weak
 ZTF25abdmrfi,12.587698,45.545923,Gaia sees a permanent source there (no galaxy data)
-ZTF25abdymum,27.985072,1.299517,weak
+ZTF25abdymum,27.985072,1.299517,"changes slowly, like an active galaxy core"
 ZTF25abebpje,326.863467,18.211961,active galaxy core (Milliquas)
 ZTF25abecxbv,343.146396,19.697622,infrared colour of an active core
 ZTF25abgviek,42.820498,-3.893382,probably a star of our own galaxy
 ZTF25abhkhhv,44.844719,34.417671,weak
 ZTF25abiayix,329.239408,-1.898211,probably a star of our own galaxy
 ZTF25abibkyd,43.199691,1.926989,probably a star of our own galaxy
-ZTF25abiptxv,245.74969,70.864389,weak
-ZTF25abjalph,356.395018,19.196756,weak
 ZTF25abjqiid,357.814906,-5.882188,weak
 ZTF25abkoivs,294.492024,62.201846,weak
 ZTF25ablmdjx,1.298856,30.371175,weak
@@ -655,16 +602,12 @@ ZTF25abmgflj,77.390888,17.756147,Gaia sees a permanent source there (no galaxy d
 ZTF25abnewbk,357.465875,45.070271,Gaia sees a permanent source there (no galaxy data)
 ZTF25abnlesc,302.089928,44.774678,Gaia sees a permanent source there (no galaxy data)
 ZTF25abokosa,215.71705,-1.784924,point source at the place
-ZTF25aborone,18.988611,-8.37855,weak
 ZTF25abqjaag,302.858233,48.791338,outburst of a star of our own galaxy (dwarf nova)
 ZTF25abqkvrd,315.936785,54.444203,outburst of a star of our own galaxy (dwarf nova)
 ZTF25abrcdtd,134.605812,35.508887,weak
-ZTF25abroecd,42.557729,29.411631,weak
 ZTF25abrslkr,357.596643,85.984006,weak
-ZTF25abthwxb,56.179837,0.335236,weak
 ZTF25abttolx,129.091063,58.872617,weak
 ZTF25abuejow,91.898191,2.920213,probably a star of our own galaxy
-ZTF25abupibx,113.782829,34.705618,weak
 ZTF25abwbjxp,154.069011,63.603763,point source at the place
 ZTF25abxbodb,78.035029,-22.002025,infrared colour of an active core
 ZTF25abxhbfy,342.85626,29.663346,probably a star of our own galaxy
@@ -943,7 +886,6 @@ ZTF23abaijio,75.665731,-1.232367,Gaia sees a permanent source there (no galaxy d
 ZTF23abawzcw,344.388632,41.799905,light curve not like a supernova
 ZTF23abaxdgl,348.891178,36.423676,Gaia sees a permanent source there (no galaxy data)
 ZTF23abaxdtc,342.028838,41.814135,weak
-ZTF23abbakdk,306.413653,-9.634781,weak
 ZTF23abbemtt,357.332555,7.866622,point source at the place
 ZTF23abbodgy,320.857991,-14.948185,Gaia sees a permanent source there (no galaxy data)
 ZTF23abcdibk,96.919876,44.654143,variable star (VSX)
@@ -984,8 +926,9 @@ ZTF23ablaysb,123.732221,0.166743,point source at the place
 ZTF23abllyph,74.285423,-7.705496,infrared colour of an active core
 ZTF23ablossp,349.336814,27.366187,infrared colour of an active core
 ZTF23abmpbnq,90.679307,84.718098,weak
-ZTF23abmreke,139.077432,25.293278,weak
+ZTF23abmreke,139.077432,25.293278,"changes slowly, like an active galaxy core"
 ZTF23abmunkk,340.556087,-7.145362,point source at the place
+ZTF23abmzhcz,127.466729,-16.794502,"slow rise and fall over three years, no supernova"
 ZTF23abopvau,341.607803,12.322443,galaxy core that keeps flickering
 ZTF23abphsbw,119.019584,80.328215,galaxy core that keeps flickering
 ZTF23abpjtqg,150.864058,67.157954,weak
@@ -996,7 +939,6 @@ ZTF23abqfmkc,87.277124,79.962265,weak
 ZTF23abqrjey,56.373775,6.892828,light curve not like a supernova
 ZTF23abqwxql,340.347276,15.081046,point source at the place
 ZTF23abrdwml,104.81184,56.700081,weak
-ZTF23abrgdaq,137.136042,56.220183,weak
 ZTF23abrgeop,94.179024,43.852428,weak
 ZTF23absjiqp,187.237705,19.675734,infrared colour of an active core
 ZTF23absqois,199.019025,36.655684,active galaxy core (Milliquas)
@@ -1019,7 +961,7 @@ ZTF24aaejkvj,177.492132,1.716817,galaxy core that keeps flickering
 ZTF24aaejyhc,179.745377,0.775727,active galaxy core (Milliquas)
 ZTF24aaeklcb,238.64735,25.871181,weak
 ZTF24aaeklde,225.416087,8.35958,infrared colour of an active core
-ZTF24aaerdso,189.29277,78.670658,weak
+ZTF24aaerdso,189.29277,78.670658,"changes slowly, like an active galaxy core"
 ZTF24aaezqol,185.132711,-11.921325,galaxy core that keeps flickering
 ZTF24aafacuw,178.908914,19.536841,active galaxy core (Milliquas)
 ZTF24aafaien,222.883069,34.042267,active galaxy core (Milliquas)
@@ -1075,10 +1017,8 @@ ZTF24aajiuvt,232.522414,37.552905,active galaxy core (Milliquas)
 ZTF24aajjgkk,267.370604,15.423717,weak
 ZTF24aajjmbw,228.340687,57.232562,active galaxy core (Milliquas)
 ZTF24aajokeh,161.112001,12.161372,weak
-ZTF24aajxqhg,309.851216,-8.515421,weak
 ZTF24aakpwfl,272.945196,53.356931,weak
 ZTF24aakskix,258.649033,-21.007666,Gaia sees a permanent source there (no galaxy data)
-ZTF24aalckpp,224.928569,38.117436,weak
 ZTF24aalctax,269.610591,51.721281,galaxy core that keeps flickering
 ZTF24aalefil,275.12079,27.249837,weak
 ZTF24aalgpet,214.61856,77.274449,galaxy core that keeps flickering
@@ -1092,7 +1032,7 @@ ZTF24aalzmzh,281.898853,39.095101,galaxy core that keeps flickering
 ZTF24aalznuf,269.937528,46.943285,galaxy core that keeps flickering
 ZTF24aalzofr,276.076775,45.277777,infrared colour of an active core
 ZTF24aamfdfb,217.79749,29.931363,weak
-ZTF24aamfdnh,235.394407,67.688259,weak
+ZTF24aamfdnh,235.394407,67.688259,"changes slowly, like an active galaxy core"
 ZTF24aamfjmf,253.333847,60.348418,point source at the place
 ZTF24aamgfev,229.440756,37.768795,point source at the place
 ZTF24aamhlju,337.450088,50.133984,Gaia sees a permanent source there (no galaxy data)
@@ -1163,7 +1103,6 @@ ZTF24aauphzi,334.814487,6.324353,weak
 ZTF24aaupjds,321.137641,50.564513,weak
 ZTF24aauppun,13.788417,2.370671,infrared colour of an active core
 ZTF24aaupreu,359.585624,30.185191,"possible torn star, now on its own page (torn_stars)"
-ZTF24aauusss,288.748101,41.980146,weak
 ZTF24aavrcgi,331.165031,10.403471,galaxy core that keeps flickering
 ZTF24aavwuxg,4.072475,13.034228,point source at the place
 ZTF24aavxhwd,300.093805,-18.408691,weak
@@ -1204,7 +1143,6 @@ ZTF24abairfj,326.712329,0.542781,active galaxy core (Milliquas)
 ZTF24abaiznn,318.610048,5.843236,weak
 ZTF24abaizuz,313.59229,5.65802,galaxy core that keeps flickering
 ZTF24abajqii,341.08973,34.627387,point source at the place
-ZTF24abaknpc,20.058287,27.902588,weak
 ZTF24abaljlm,8.827332,3.10818,active galaxy core (Milliquas)
 ZTF24abalwbf,18.23759,-2.986336,galaxy core that keeps flickering
 ZTF24abalwzy,13.691873,-1.809476,active galaxy core (Milliquas)
@@ -1223,16 +1161,14 @@ ZTF24abbldde,337.831001,6.321822,active galaxy core (Milliquas)
 ZTF24abbsaei,4.207932,2.480016,active galaxy core (Milliquas)
 ZTF24abdajpx,11.642852,23.745696,light curve not like a supernova
 ZTF24abdioep,335.456006,-9.472921,galaxy core that keeps flickering
-ZTF24abdjhnj,16.113816,43.733883,weak
 ZTF24abdlrjf,348.363042,-6.844197,galaxy core that keeps flickering
 ZTF24abdmhhv,345.707284,12.272249,active galaxy core (Milliquas)
 ZTF24abecqrk,25.703625,39.695667,weak
 ZTF24abedote,102.08141,44.95516,galaxy core that keeps flickering
 ZTF24abejxzm,103.091129,39.159419,weak
-ZTF24abeowyg,336.878148,-10.514354,weak
+ZTF24abeowyg,336.878148,-10.514354,"changes slowly, like an active galaxy core"
 ZTF24abepnas,116.922724,85.860182,weak
 ZTF24abexmqz,7.227401,6.187869,galaxy core that keeps flickering
-ZTF24abfaraw,263.960507,78.981937,weak
 ZTF24abfsuqu,1.212311,51.460614,weak
 ZTF24abfvpig,308.881407,69.670909,light curve not like a supernova
 ZTF24abglbkt,337.486775,5.187461,galaxy core that keeps flickering
@@ -1241,7 +1177,6 @@ ZTF24abgtksi,4.270625,23.465933,infrared colour of an active core
 ZTF24abgzrel,333.5818,16.825959,weak
 ZTF24abhbczn,13.442631,2.391303,active galaxy core (Milliquas)
 ZTF24abhhzuo,354.846059,32.249988,infrared colour of an active core
-ZTF24abhvwil,9.033795,15.768829,weak
 ZTF24abinlmr,270.331293,41.553472,infrared colour of an active core
 ZTF24abipslm,343.615277,-27.627471,Gaia sees a permanent source there (no galaxy data)
 ZTF24abixtms,28.935913,74.16492,light curve not like a supernova
@@ -1258,13 +1193,12 @@ ZTF24abkkljo,0.91769,3.119708,infrared colour of an active core
 ZTF24abkkmik,0.946708,0.8958,active galaxy core (Milliquas)
 ZTF24abklusz,8.001537,0.071545,infrared colour of an active core
 ZTF24abkmsdz,2.060819,-5.361429,weak
-ZTF24abkuycj,8.540993,-5.301415,weak
+ZTF24abkuycj,8.540993,-5.301415,"changes slowly, like an active galaxy core"
 ZTF24ablenhx,8.071221,4.28433,active galaxy core (Milliquas)
 ZTF24ablojaf,337.212078,17.788692,active galaxy core (Milliquas)
 ZTF24ablyrkg,90.780174,-14.723697,Gaia sees a permanent source there (no galaxy data)
 ZTF24abmdnjt,71.114732,21.930807,Gaia sees a permanent source there (no galaxy data)
 ZTF24abmldob,107.714414,25.167748,galaxy core that keeps flickering
-ZTF24abmymmf,108.16451,58.997339,weak
 ZTF24abmyqny,72.311854,-25.707904,point source at the place
 ZTF24abnfnof,124.781682,71.960151,weak
 ZTF24abnyjaf,290.291414,55.830585,point source at the place
@@ -1272,7 +1206,6 @@ ZTF24abnzgwf,26.909393,20.148545,weak
 ZTF24abokcbk,142.961434,67.064971,infrared colour of an active core
 ZTF24abqcuyn,119.643965,82.70671,infrared colour of an active core
 ZTF24abqezdw,141.67834,46.054316,weak
-ZTF24abqluqr,43.179161,25.968059,weak
 ZTF24abqmfea,77.808368,17.156817,weak
 ZTF24absdovc,170.823594,40.943357,weak
 ZTF24absemug,51.157685,2.063328,weak
@@ -1368,7 +1301,6 @@ ZTF25aanyfrp,256.017201,38.987973,point source at the place
 ZTF25aanzrbr,283.89089,39.236444,infrared colour of an active core
 ZTF25aanzyaf,271.894567,47.995451,point source at the place
 ZTF25aaodbzr,191.601152,-6.74922,infrared colour of an active core
-ZTF25aaodmrr,270.14225,79.166921,weak
 ZTF25aaodtks,246.74151,-1.056265,galaxy core that keeps flickering
 ZTF25aaofygm,208.799205,82.345654,Gaia sees a permanent source there (no galaxy data)
 ZTF25aaoguzx,241.92575,48.961903,active galaxy core (Milliquas)
@@ -1387,7 +1319,6 @@ ZTF25aapkacg,311.170745,0.941994,active galaxy core (Milliquas)
 ZTF25aapmvhb,277.831359,58.397765,weak
 ZTF25aapnpks,272.827881,40.723583,point source at the place
 ZTF25aapnyob,279.596306,65.702692,point source at the place
-ZTF25aapohbz,295.657382,55.101632,weak
 ZTF25aapuxbw,282.768861,45.298427,infrared colour of an active core
 ZTF25aaqgksi,213.148959,74.199463,active galaxy core (Milliquas)
 ZTF25aaqirwb,193.379588,68.937632,infrared colour of an active core
@@ -1398,7 +1329,6 @@ ZTF25aarmsed,317.566726,-8.209517,infrared colour of an active core
 ZTF25aarmwgl,321.530118,-0.016698,weak
 ZTF25aarnibh,300.48005,61.404179,light curve not like a supernova
 ZTF25aarnlru,351.844766,36.516822,Gaia sees a permanent source there (no galaxy data)
-ZTF25aarxlgs,293.10389,59.28026,weak
 ZTF25aarxpud,290.498122,55.310968,point source at the place
 ZTF25aarxzdf,248.145986,70.410336,infrared colour of an active core
 ZTF25aarzhzk,272.603765,56.05457,infrared colour of an active core
@@ -1419,7 +1349,6 @@ ZTF25aatzybf,310.400325,-9.298448,infrared colour of an active core
 ZTF25aauvrjy,271.502383,48.684155,point source at the place
 ZTF25aauzmfj,196.924928,-0.217311,active galaxy core (Milliquas)
 ZTF25aavadgs,196.287675,14.575101,galaxy core that keeps flickering
-ZTF25aavcgzm,348.192664,26.992399,weak
 ZTF25aavcjsc,319.013753,23.659694,light curve not like a supernova
 ZTF25aavmvtc,330.387646,46.081355,light curve not like a supernova
 ZTF25aavtenr,257.507507,34.883215,active galaxy core (Milliquas)
@@ -1457,7 +1386,7 @@ ZTF25aaznmtz,307.963162,-24.794778,weak
 ZTF25aaznwkx,339.281907,6.602214,weak
 ZTF25aazozzr,330.958447,13.023422,point source at the place
 ZTF25aazozzv,333.572271,4.984205,galaxy core that keeps flickering
-ZTF25aazqbvv,2.173331,-16.663201,weak
+ZTF25aazqbvv,2.173331,-16.663201,"changes slowly, like an active galaxy core"
 ZTF25aazufcm,329.26063,-19.817148,weak
 ZTF25abaguqr,21.979682,3.210978,galaxy core that keeps flickering
 ZTF25abalxhl,12.171474,-6.310021,active galaxy core (Milliquas)
@@ -1470,7 +1399,7 @@ ZTF25abcaecc,326.208329,-3.88157,point source at the place
 ZTF25abcgadu,333.935756,-3.27439,point source at the place
 ZTF25abckwit,266.202127,43.89936,weak
 ZTF25abcxhcl,292.707384,-8.088692,light curve not like a supernova
-ZTF25abcxnaq,342.792519,7.272505,weak
+ZTF25abcxnaq,342.792519,7.272505,"changes slowly, like an active galaxy core"
 ZTF25abczodi,342.018022,-10.31277,galaxy core that keeps flickering
 ZTF25abdalki,23.251092,6.322249,weak
 ZTF25abdatsi,8.28267,-0.183971,point source at the place
@@ -1478,7 +1407,7 @@ ZTF25abdehde,267.575867,65.084873,active galaxy core (Milliquas)
 ZTF25abdflfl,306.53418,-10.36603,Gaia sees a permanent source there (no galaxy data)
 ZTF25abdhqxf,339.560828,-5.216617,point source at the place
 ZTF25abdimzf,5.257554,-5.789029,weak
-ZTF25abdmblo,11.086948,53.410504,weak
+ZTF25abdmblo,11.086948,53.410504,"changes slowly, like an active galaxy core"
 ZTF25abdmtfv,351.026223,2.338458,galaxy core that keeps flickering
 ZTF25abdusvu,310.342181,-15.843597,Gaia sees a permanent source there (no galaxy data)
 ZTF25abdxpwn,341.009887,-10.018136,galaxy core that keeps flickering
@@ -1495,7 +1424,7 @@ ZTF25abglpig,316.325824,-23.411229,weak
 ZTF25abgttxp,342.62628,-11.332309,infrared colour of an active core
 ZTF25abgusrj,335.902912,-11.100948,point source at the place
 ZTF25abimbus,270.608232,50.350907,point source at the place
-ZTF25abiwodw,287.784698,46.903393,weak
+ZTF25abiwodw,287.784698,46.903393,"changes slowly, like an active galaxy core"
 ZTF25abiydyj,288.116658,47.251553,weak
 ZTF25abjprdb,358.565479,7.220443,weak
 ZTF17aadzlqq,44.451979,-1.363063,galaxy core that keeps flickering
@@ -1849,7 +1778,7 @@ ZTF22aamrlrr,340.134073,19.210617,weak
 ZTF22aamrznf,338.536607,30.90124,active galaxy core (Milliquas)
 ZTF22aamutgt,247.087974,29.881,galaxy core that keeps flickering
 ZTF22aamwwyg,273.026258,58.240517,weak
-ZTF22aancpth,235.892543,-13.365571,weak
+ZTF22aancpth,235.892543,-13.365571,"changes slowly, like an active galaxy core"
 ZTF22aanlobp,318.746274,10.915275,infrared colour of an active core
 ZTF22aanlsle,346.941742,31.936045,active galaxy core (Milliquas)
 ZTF22aansizc,264.082335,24.464288,infrared colour of an active core
@@ -1892,13 +1821,11 @@ ZTF22aasvyvs,347.302959,13.43736,point source at the place
 ZTF22aaswgak,309.779153,-23.968496,Gaia sees a permanent source there (no galaxy data)
 ZTF22aasxaur,24.418374,50.381029,light curve not like a supernova
 ZTF22aaszrld,19.722688,35.661222,light curve not like a supernova
-ZTF22aauuqlc,275.522244,53.425745,weak
 ZTF22aavdxqu,321.40797,20.177847,weak
 ZTF22aavtnyq,348.508928,20.139675,point source at the place
 ZTF22aawecvc,355.477588,22.160358,infrared colour of an active core
 ZTF22aawmapt,318.352675,2.194836,active galaxy core (Milliquas)
 ZTF22aawvyei,226.524954,78.275357,weak
-ZTF22aaxmoho,256.538356,40.732133,weak
 ZTF22aaxqhoo,3.900794,41.784202,weak
 ZTF22aayfqjq,37.996798,55.669394,Gaia sees a permanent source there (no galaxy data)
 ZTF22aayidnc,14.764039,39.769058,Gaia sees a permanent source there (no galaxy data)
@@ -1931,7 +1858,6 @@ ZTF22abdsszz,11.778448,-19.603285,point source at the place
 ZTF22abdtrfg,26.711361,18.08826,active galaxy core (Milliquas)
 ZTF22abdvbcn,51.75156,21.944631,Gaia sees a permanent source there (no galaxy data)
 ZTF22abdzphw,318.30362,-12.312647,infrared colour of an active core
-ZTF22abejyjw,329.935949,31.615791,weak
 ZTF22abejzdr,333.339704,34.095204,Gaia sees a permanent source there (no galaxy data)
 ZTF22abernvk,348.000108,21.434176,galaxy core that keeps flickering
 ZTF22abesiot,358.280641,46.800198,Gaia sees a permanent source there (no galaxy data)
@@ -1947,9 +1873,8 @@ ZTF22abghgst,148.152497,78.247634,infrared colour of an active core
 ZTF22abhabph,10.218184,44.237171,weak
 ZTF22abhaqwf,90.507013,75.419427,weak
 ZTF22abhdbqk,74.309829,-9.553873,point source at the place
-ZTF22abhegnv,229.415291,1.280692,weak
 ZTF22abhxnlh,275.656317,66.690526,galaxy core that keeps flickering
-ZTF22abiencj,77.880881,-16.529297,weak
+ZTF22abiencj,77.880881,-16.529297,"changes slowly, like an active galaxy core"
 ZTF22abiigzr,2.895819,50.794484,Gaia sees a permanent source there (no galaxy data)
 ZTF22abilfsc,89.797235,48.332968,Gaia sees a permanent source there (no galaxy data)
 ZTF22abiwsvi,284.362306,-5.208457,variable star (VSX)
@@ -1972,7 +1897,7 @@ ZTF22abqrflq,330.094988,25.573455,active galaxy core (Milliquas)
 ZTF22abqtxka,48.611279,15.918452,Gaia sees a permanent source there (no galaxy data)
 ZTF22abqyuax,353.790242,28.597958,galaxy core that keeps flickering
 ZTF22abrslgf,17.3934,34.17751,point source at the place
-ZTF22absmehh,170.239812,26.516644,weak
+ZTF22absmehh,170.239812,26.516644,"changes slowly, like an active galaxy core"
 ZTF22abtplci,356.141458,-12.256717,infrared colour of an active core
 ZTF22abwkyxf,8.049419,22.593295,active galaxy core (Milliquas)
 ZTF22abwtbxf,115.514129,-9.456631,Gaia sees a permanent source there (no galaxy data)
@@ -1981,7 +1906,7 @@ ZTF22abxkqki,135.429412,23.217113,active galaxy core (Milliquas)
 ZTF22abxlhzx,115.59478,37.924496,weak
 ZTF22abyyaep,135.94823,73.91038,infrared colour of an active core
 ZTF22abyzpmg,137.621636,-3.704403,infrared colour of an active core
-ZTF22abzacjf,149.741389,51.590926,weak
+ZTF22abzacjf,149.741389,51.590926,"changes slowly, like an active galaxy core"
 ZTF22abzyfyv,100.548377,29.267836,galaxy core that keeps flickering
 ZTF22acahfhp,208.690956,67.046409,infrared colour of an active core
 ZTF22acaigpl,212.303104,38.070653,active galaxy core (class used by Anilkumar and others 2026)
@@ -1991,7 +1916,6 @@ ZTF22acawczx,13.084227,46.022045,weak
 ZTF22acbadsg,220.087136,19.797631,point source at the place
 ZTF23aaafckr,22.750123,21.198157,galaxy core that keeps flickering
 ZTF23aaauqne,145.057358,42.761339,weak
-ZTF23aaavfgt,162.095876,28.378411,weak
 ZTF23aaavywz,219.561529,42.568342,active galaxy core (Milliquas)
 ZTF23aaayzqk,187.006914,8.733994,infrared colour of an active core
 ZTF23aaazfkx,223.439069,51.186314,active galaxy core (Milliquas)
@@ -2045,7 +1969,7 @@ ZTF23aafnjdd,210.027679,-13.958933,weak
 ZTF23aafnkgl,217.52438,-16.087855,Gaia sees a permanent source there (no galaxy data)
 ZTF23aafnnjl,221.640742,-19.454692,light curve not like a supernova
 ZTF23aafqsnr,278.578013,12.591552,Gaia sees a permanent source there (no galaxy data)
-ZTF23aafqsur,248.172201,26.689526,weak
+ZTF23aafqsur,248.172201,26.689526,"changes slowly, like an active galaxy core"
 ZTF23aafvmih,200.780054,8.430004,light curve not like a supernova
 ZTF23aafwxcq,262.06502,16.384159,infrared colour of an active core
 ZTF23aafwyzj,242.138652,25.753694,weak
@@ -2054,7 +1978,6 @@ ZTF23aagdhwf,222.255708,-4.209782,weak
 ZTF23aagdirg,221.699478,6.587338,weak
 ZTF23aagerfp,257.603019,37.712441,variable star (VSX)
 ZTF23aagfcep,305.838253,-0.527074,weak
-ZTF23aagfcne,297.200825,-8.84531,weak
 ZTF23aagfizv,264.37345,31.59822,infrared colour of an active core
 ZTF23aagfuyh,189.049086,46.666627,weak
 ZTF23aaghkhg,155.436009,60.009548,point source at the place
@@ -2082,13 +2005,12 @@ ZTF23aajojeu,276.145969,22.71572,light curve not like a supernova
 ZTF23aajrbzy,211.012429,-9.454057,light curve not like a supernova
 ZTF23aajsiwx,235.840254,38.805547,weak
 ZTF23aajspqo,236.48797,32.154238,galaxy core that keeps flickering
-ZTF23aajtfpp,316.491627,77.328494,weak
 ZTF23aajtwoy,301.03496,15.257692,Gaia sees a permanent source there (no galaxy data)
 ZTF23aajubyc,323.838132,18.786982,weak
 ZTF23aajzrla,161.941163,34.497155,active galaxy core (Milliquas)
 ZTF23aakcpox,249.319253,11.372968,weak
 ZTF23aakiqsf,332.202728,20.503586,infrared colour of an active core
-ZTF23aakmelq,261.040872,30.117633,weak
+ZTF23aakmelq,261.040872,30.117633,"changes slowly, like an active galaxy core"
 ZTF23aaknbsd,273.722376,45.198876,weak
 ZTF23aaknevf,295.055628,52.651222,Gaia sees a permanent source there (no galaxy data)
 ZTF23aaknote,359.260442,22.906088,infrared colour of an active core
@@ -2119,10 +2041,8 @@ ZTF23aanqrbr,337.355341,4.72466,active galaxy core (Milliquas)
 ZTF23aanrkad,204.533258,16.500046,galaxy core that keeps flickering
 ZTF23aanslem,250.106852,23.692145,galaxy core that keeps flickering
 ZTF23aantbsh,275.821072,65.616352,point source at the place
-ZTF23aanvmmm,314.172558,31.301031,weak
 ZTF23aaoanfm,259.186965,52.169106,weak
 ZTF23aaoaovi,313.003763,8.992424,galaxy core that keeps flickering
-ZTF23aaoaoyh,338.331001,50.097405,weak
 ZTF23aaonuyg,190.476794,8.646252,point source at the place
 ZTF23aaoothn,287.744749,37.319588,galaxy core that keeps flickering
 ZTF23aaorjev,337.226171,48.383248,Gaia sees a permanent source there (no galaxy data)
@@ -2152,13 +2072,11 @@ ZTF23aaqymlr,316.748861,28.283213,weak
 ZTF23aaqyvkk,343.046575,44.786866,Gaia sees a permanent source there (no galaxy data)
 ZTF23aarcdic,255.545252,11.565262,infrared colour of an active core
 ZTF23aarkfmw,284.95705,64.564854,infrared colour of an active core
-ZTF23aasalil,238.474141,32.425422,weak
 ZTF23aascssq,327.061271,32.020183,Gaia sees a permanent source there (no galaxy data)
 ZTF23aasglar,346.506184,24.603697,galaxy core that keeps flickering
 ZTF23aaslipj,343.918996,-4.212124,point source at the place
 ZTF23aasllhs,345.262709,11.906022,galaxy core that keeps flickering
 ZTF23aaslxca,354.302319,22.927027,weak
-ZTF23aaspvka,274.688957,56.239816,weak
 ZTF23aasxenq,358.14051,29.342585,weak
 ZTF23aasxtfq,308.967079,9.40362,infrared colour of an active core
 ZTF23aatalhp,240.719813,41.199533,active galaxy core (Milliquas)
@@ -2172,7 +2090,6 @@ ZTF23aatwflm,293.770536,-27.527849,Gaia sees a permanent source there (no galaxy
 ZTF23aatzjbf,359.778728,-7.258519,infrared colour of an active core
 ZTF23aaumzpz,349.656307,-3.629426,weak
 ZTF23aaupwlc,312.672721,13.827953,light curve not like a supernova
-ZTF23aauxfke,4.491832,28.622703,weak
 ZTF23aavegvv,10.046722,78.840991,weak
 ZTF23aavehws,23.25413,51.372976,Gaia sees a permanent source there (no galaxy data)
 ZTF23aavenbi,28.101504,33.931273,light curve not like a supernova
@@ -2183,7 +2100,6 @@ ZTF23aavpvxb,304.755859,53.921989,weak
 ZTF23aawgtkv,42.819861,-3.892288,light curve not like a supernova
 ZTF23aawlysf,259.269268,16.654917,galaxy core that keeps flickering
 ZTF23aawmeys,254.243494,29.480993,point source at the place
-ZTF23aawvtsr,336.461046,10.519308,weak
 ZTF23aawympi,332.735882,67.626116,weak
 ZTF23aawzpgc,347.252241,15.402988,weak
 ZTF23aawzyru,346.545239,-6.317666,weak
@@ -2282,7 +2198,6 @@ ZTF25abhdiqr,348.832152,43.127127,weak
 ZTF25abhhzxq,337.149947,14.458345,infrared colour of an active core
 ZTF25abhjkis,351.320848,11.39396,weak
 ZTF25abimgkg,313.11863,17.723369,weak
-ZTF25abipybx,271.560406,23.068916,weak
 ZTF25abjcqjj,32.434601,43.418697,weak
 ZTF25abjfcax,239.934738,-12.147718,Gaia sees a permanent source there (no galaxy data)
 ZTF25abjjkvi,16.753663,27.911844,active galaxy core (Milliquas)
@@ -2291,7 +2206,7 @@ ZTF25abjpmhw,352.848195,-11.419754,infrared colour of an active core
 ZTF25abjrdfu,14.747084,-23.93178,weak
 ZTF25abkkivt,16.317948,27.923149,active galaxy core (Milliquas)
 ZTF25abkkoac,31.62385,52.127558,weak
-ZTF25abkpxeh,329.382479,-19.096235,weak
+ZTF25abkpxeh,329.382479,-19.096235,"changes slowly, like an active galaxy core"
 ZTF25abksdib,349.241795,11.431167,infrared colour of an active core
 ZTF25abksmra,359.798856,35.099784,Gaia sees a permanent source there (no galaxy data)
 ZTF25abkuufj,42.935386,27.02058,weak
@@ -2312,7 +2227,7 @@ ZTF25abozuri,90.352563,82.091959,weak
 ZTF25abppdzb,282.365897,54.576411,weak
 ZTF25abqkldf,314.170741,2.773892,point source at the place
 ZTF25abqqnqo,40.604432,-20.471198,point source at the place
-ZTF25abquxoe,329.038118,25.272426,weak
+ZTF25abquxoe,329.038118,25.272426,"changes slowly, like an active galaxy core"
 ZTF25abqvcjj,330.114192,37.051228,Gaia sees a permanent source there (no galaxy data)
 ZTF25abqvxim,4.221847,29.608317,galaxy core that keeps flickering
 ZTF25abqyecg,22.345624,-12.626363,point source at the place
@@ -2539,8 +2454,6 @@ ZTF20aadddvx,199.8444,47.563173,active galaxy core (Milliquas)
 ZTF20aadyllz,234.913477,49.171063,weak
 ZTF20aaerwkg,238.53761,49.294373,active galaxy core (Milliquas)
 ZTF20aaftymm,217.870295,72.166037,point source at the place
-ZTF20aaghzcf,176.011434,58.599506,weak
-ZTF20aaglvjo,135.649433,44.005216,weak
 ZTF20aagmdyn,196.202513,61.409165,galaxy core that keeps flickering
 ZTF20aagwxkq,153.965777,58.321129,infrared colour of an active core
 ZTF20aahhvpm,26.3801,2.013297,infrared colour of an active core
@@ -2568,10 +2481,9 @@ ZTF20aanpufp,158.001437,69.700661,weak
 ZTF20aansxav,178.276163,63.611308,point source at the place
 ZTF20aaoqkkk,99.947273,58.508568,point source at the place
 ZTF20aaostow,156.807315,15.092434,active galaxy core (Milliquas)
-ZTF20aaosvxu,169.823056,69.062195,weak
 ZTF20aaoyhij,192.842958,54.292443,active galaxy core (Milliquas)
-ZTF20aaozqma,202.724651,5.57764,weak
 ZTF20aapcfep,304.971073,69.447848,weak
+ZTF20aapdqlk,46.921514,39.182914,"possible torn star, now on its own page (torn_stars)"
 ZTF20aapnbwb,167.82326,54.42829,active galaxy core (Milliquas)
 ZTF20aaqjjww,57.767302,58.706946,variable star (VSX)
 ZTF20aaqqcpp,192.568935,32.13601,weak
@@ -2583,7 +2495,6 @@ ZTF20aarwoyg,252.924701,63.406569,infrared colour of an active core
 ZTF20aascags,195.311576,73.239983,weak
 ZTF20aasjohp,288.416502,66.500303,infrared colour of an active core
 ZTF20aaswpyx,284.622193,54.172296,point source at the place
-ZTF20aaswqyx,271.149274,38.096696,weak
 ZTF20aatufzi,228.10058,38.853552,galaxy core that keeps flickering
 ZTF20aatulyq,246.764047,72.264707,active galaxy core (Milliquas)
 ZTF20aavjklj,240.252727,-14.37959,Gaia sees a permanent source there (no galaxy data)
@@ -2591,7 +2502,6 @@ ZTF20aavpmsq,166.696275,8.063988,galaxy core that keeps flickering
 ZTF20aavrqym,231.875106,39.584159,infrared colour of an active core
 ZTF20aavtkmc,286.448065,84.054975,Gaia sees a permanent source there (no galaxy data)
 ZTF20aavvowb,170.80869,-11.073689,Gaia sees a permanent source there (no galaxy data)
-ZTF20aavvsfn,167.156335,39.994014,weak
 ZTF20aavybit,216.78261,49.449278,active galaxy core (Milliquas)
 ZTF20aavykvl,229.176349,8.75297,active galaxy core (Milliquas)
 ZTF20aavynrl,210.270468,18.369045,galaxy core that keeps flickering
@@ -2601,7 +2511,7 @@ ZTF20aavzvuq,262.377243,50.714856,slow blue flare at a galaxy core (own page: to
 ZTF20aawczqb,170.609678,72.008216,galaxy core that keeps flickering
 ZTF20aawdlvw,201.82632,61.265777,weak
 ZTF20aawfyhv,238.222007,29.801544,active galaxy core (Milliquas)
-ZTF20aawgaly,232.820638,37.328688,weak
+ZTF20aawgaly,232.820638,37.328688,"changes slowly, like an active galaxy core"
 ZTF20aawgnzh,260.646162,58.771086,galaxy core that keeps flickering
 ZTF20aawgqag,291.312641,67.864486,point source at the place
 ZTF20aawhmgz,266.176642,41.895717,weak
@@ -2645,7 +2555,6 @@ ZTF20aazqhzu,246.90898,52.26785,weak
 ZTF20aazqiur,245.526495,53.50671,active galaxy core (Milliquas)
 ZTF20aazrndc,154.073794,58.754747,weak
 ZTF20aazrvpe,170.531807,65.255287,point source at the place
-ZTF20aazswah,212.245126,67.682155,weak
 ZTF20aaztnfq,243.865292,29.680193,active galaxy core (Milliquas)
 ZTF20aazvoxy,284.277782,70.102392,weak
 ZTF20aazyrjq,209.499641,-3.821597,infrared colour of an active core
@@ -2698,7 +2607,7 @@ ZTF20abgaxeq,266.504795,39.723581,galaxy core that keeps flickering
 ZTF20abgdhhs,331.616815,-10.530388,galaxy core that keeps flickering
 ZTF20abgdoyl,339.40838,0.613518,active galaxy core (Milliquas)
 ZTF20abgdqln,349.87221,-2.056521,point source at the place
-ZTF20abgdrea,347.491646,2.068568,weak
+ZTF20abgdrea,347.491646,2.068568,"changes slowly, like an active galaxy core"
 ZTF20abgdxec,355.614282,36.749608,weak
 ZTF20abgggcv,254.161797,58.866317,infrared colour of an active core
 ZTF20abghcuq,268.585482,52.911256,weak
@@ -2715,17 +2624,14 @@ ZTF20abiorpa,284.535494,1.012103,galaxy core that keeps flickering
 ZTF20abisikv,326.806355,-3.943419,active galaxy core (Milliquas)
 ZTF20abjmysc,319.395038,59.561457,variable star (VSX)
 ZTF20abjwpjx,241.12889,64.905002,infrared colour of an active core
-ZTF20abjzvgb,202.911151,21.608881,weak
 ZTF20abkcsqy,274.333919,45.389543,weak
 ZTF20abkdjwh,23.208378,33.158929,point source at the place
 ZTF20abkdzwb,166.096771,63.718158,active galaxy core (Milliquas)
 ZTF20abkekbh,226.687578,13.14431,weak
 ZTF20abklkjd,260.465194,37.086306,weak
-ZTF20abldess,7.528186,47.162589,weak
 ZTF20ablkfoq,317.393314,-26.282417,Gaia sees a permanent source there (no galaxy data)
 ZTF20ablklbb,9.274985,23.217086,active galaxy core (Milliquas)
 ZTF20ablmcbj,13.820953,51.370092,Gaia sees a permanent source there (no galaxy data)
-ZTF20ablndhk,13.026075,39.633293,weak
 ZTF20ablnepl,18.711941,43.54106,Gaia sees a permanent source there (no galaxy data)
 ZTF20ablrgns,16.372019,13.21246,weak
 ZTF20ablrikr,10.995817,38.064363,weak
@@ -2734,11 +2640,10 @@ ZTF20ablwdnj,344.881516,15.306935,weak
 ZTF20ablwfso,9.947083,41.46815,weak
 ZTF20ablwlkm,351.092998,67.748155,light curve not like a supernova
 ZTF20ablxuph,20.95018,29.825589,weak
-ZTF20abmdhww,19.251372,12.910901,weak
+ZTF20abmdhww,19.251372,12.910901,"changes slowly, like an active galaxy core"
 ZTF20abmdnxq,9.658036,39.739162,weak
 ZTF20abmdvpl,357.732767,4.784791,active galaxy core (Milliquas)
 ZTF20abmgfkz,223.355033,43.298251,active galaxy core (Milliquas)
-ZTF20abmhjyc,303.991605,-1.610337,weak
 ZTF20abmkqpy,27.174387,2.031144,active galaxy core (Milliquas)
 ZTF20abmksap,16.285147,27.006534,active galaxy core (Milliquas)
 ZTF20abmkztt,35.346322,46.417614,light curve not like a supernova
@@ -2871,7 +2776,6 @@ ZTF21aaojvvx,79.218576,74.870076,Gaia sees a permanent source there (no galaxy d
 ZTF21aaomjjb,190.749958,85.509345,Gaia sees a permanent source there (no galaxy data)
 ZTF21aaowaen,253.989165,44.829262,active galaxy core (Milliquas)
 ZTF21aaowavz,261.666288,52.208127,weak
-ZTF21aaphjdx,182.186387,5.738547,weak
 ZTF21aapjsrt,193.98029,19.205177,point source at the place
 ZTF21aapkars,259.454125,22.087191,galaxy core that keeps flickering
 ZTF21aapkxna,212.702222,12.277779,weak
@@ -2881,7 +2785,7 @@ ZTF21aapqdzf,140.986618,37.154021,active galaxy core (Milliquas)
 ZTF21aaptpqe,227.744035,39.657342,active galaxy core (Milliquas)
 ZTF21aapwnfk,265.341533,22.543756,galaxy core that keeps flickering
 ZTF21aapwnjx,267.847844,23.96357,infrared colour of an active core
-ZTF21aaqaxcs,202.973072,37.280732,weak
+ZTF21aaqaxcs,202.973072,37.280732,"changes slowly, like an active galaxy core"
 ZTF21aaqduxf,225.663613,37.874807,active galaxy core (Milliquas)
 ZTF21aaqigae,192.372098,5.57664,infrared colour of an active core
 ZTF21aareahc,133.587165,47.897333,weak
@@ -2932,7 +2836,7 @@ ZTF21abbszma,248.042039,44.118327,active galaxy core (Milliquas)
 ZTF21abbtfvv,275.405564,17.691762,weak
 ZTF21abbxinb,301.879086,-14.855728,weak
 ZTF21abcexkz,281.319786,12.357992,variable star (VSX)
-ZTF21abchjyo,6.856844,22.690823,weak
+ZTF21abchjyo,6.856844,22.690823,"changes slowly, like an active galaxy core"
 ZTF21abcraed,238.091501,-21.508003,variable star (VSX)
 ZTF21abcsvvx,176.201537,6.774068,weak
 ZTF21abcwujo,235.300118,31.941602,active galaxy core (Milliquas)
@@ -2946,7 +2850,6 @@ ZTF21abfnqpw,217.616083,48.829965,infrared colour of an active core
 ZTF21abfvoyj,233.48073,14.585264,galaxy core that keeps flickering
 ZTF21abfxdpe,332.939356,17.618505,weak
 ZTF21abgdnfb,324.457645,19.741364,infrared colour of an active core
-ZTF21abgiugk,277.343355,44.042308,weak
 ZTF21abgjyjs,332.07852,11.192627,galaxy core that keeps flickering
 ZTF21abgjyqg,329.096988,30.410809,weak
 ZTF21abgknzm,25.470499,41.898321,Gaia sees a permanent source there (no galaxy data)
@@ -2957,7 +2860,6 @@ ZTF21abjbsrt,211.283311,53.997843,infrared colour of an active core
 ZTF21abjfjbj,239.487895,67.613534,weak
 ZTF21abjiorr,307.210464,-20.090854,weak
 ZTF21abkqhgy,340.585088,-10.262531,active galaxy core (Milliquas)
-ZTF21ablxhht,29.035698,38.342997,weak
 ZTF21abmwrfz,7.274647,84.244178,Gaia sees a permanent source there (no galaxy data)
 ZTF21abnenhz,340.454061,18.401499,active galaxy core (Milliquas)
 ZTF21abpiqmk,302.663144,66.818748,Gaia sees a permanent source there (no galaxy data)
@@ -3021,7 +2923,7 @@ ZTF21aclalbp,16.962179,-13.477848,weak
 ZTF21aclmqkb,357.437566,29.526763,active galaxy core (Milliquas)
 ZTF21aclzmln,148.134306,29.516434,point source at the place
 ZTF21acmcdrk,307.609441,65.560546,Gaia sees a permanent source there (no galaxy data)
-ZTF21acmqyez,155.099547,66.033224,weak
+ZTF21acmqyez,155.099547,66.033224,"changes slowly, like an active galaxy core"
 ZTF21acogsas,162.767432,21.359412,infrared colour of an active core
 ZTF21acqovcc,289.712771,12.582055,variable star (VSX)
 ZTF22aaaxzce,224.896591,15.504403,infrared colour of an active core
@@ -3112,7 +3014,7 @@ ZTF18aarpmxp,259.936886,37.068287,light curve not like a supernova
 ZTF18aaubgvn,271.947434,44.350269,light curve not like a supernova
 ZTF18aaucgvd,266.971977,16.507198,light curve not like a supernova
 ZTF18aauedcn,277.832835,51.299946,light curve not like a supernova
-ZTF18aauefot,293.265516,50.179781,weak
+ZTF18aauefot,293.265516,50.179781,"possible torn star, now on its own page (torn_stars)"
 ZTF18aauemtz,281.247016,46.23984,light curve not like a supernova
 ZTF18aauengn,288.400517,44.01478,light curve not like a supernova
 ZTF18aavgpew,272.07681,44.281449,weak
@@ -3288,7 +3190,6 @@ ZTF18abehurw,302.565622,37.607347,light curve not like a supernova
 ZTF18abeshia,329.643936,44.332171,light curve not like a supernova
 ZTF18abesiaj,334.303204,46.214759,Gaia sees a permanent source there (no galaxy data)
 ZTF18abeyfuz,243.189358,61.676918,infrared colour of an active core
-ZTF18abfgtdp,233.074384,30.908881,weak
 ZTF18abficwg,313.509592,39.012699,light curve not like a supernova
 ZTF18abfknfn,338.672945,29.861274,light curve not like a supernova
 ZTF18abfksfb,345.82353,30.660749,light curve not like a supernova
@@ -3692,6 +3593,7 @@ ZTF18abwboad,69.938867,44.347415,weak
 ZTF18abwbtxo,69.38708,40.269232,light curve not like a supernova
 ZTF18abwdksc,316.534803,51.741421,light curve not like a supernova
 ZTF18abwdkuo,306.98665,37.064532,light curve not like a supernova
+ZTF18abwgaek,3.813716,3.391193,"possible torn star, now on its own page (torn_stars)"
 ZTF18abwgyup,354.988015,53.92379,light curve not like a supernova
 ZTF18abwgyus,354.845046,53.777375,light curve not like a supernova
 ZTF18abwobvh,308.95188,44.660416,light curve not like a supernova
@@ -3742,23 +3644,18 @@ ZTF19aadgjvv,199.499712,53.169771,infrared colour of an active core
 ZTF19aailksu,186.582559,28.954382,"possible torn star, now on its own page (torn_stars)"
 ZTF19aajwszd,190.371908,-12.459605,weak
 ZTF19aakvgnc,32.946077,54.203128,Gaia sees a permanent source there (no galaxy data)
-ZTF19aalarng,200.6941,58.824739,weak
 ZTF19aalbwsz,251.296798,71.034536,weak
 ZTF19aalxxmt,120.338872,5.027691,"possible torn star, now on its own page (torn_stars)"
 ZTF19aamqolz,203.232911,64.641641,point source at the place
 ZTF19aamrcxh,270.328908,39.384858,infrared colour of an active core
 ZTF19aamvoyr,253.890245,43.196642,active galaxy core (Milliquas)
-ZTF19aankofd,142.850176,53.739556,weak
 ZTF19aanpafr,218.461898,69.723383,infrared colour of an active core
 ZTF19aanveds,264.12802,23.198622,infrared colour of an active core
 ZTF19aaomzqy,234.674521,39.136715,weak
-ZTF19aaonbxs,246.966513,31.580528,weak
 ZTF19aapgyud,280.198267,56.05528,infrared colour of an active core
-ZTF19aapwqka,271.175414,8.107461,weak
 ZTF19aaqerqp,218.468624,40.945529,active galaxy core (Milliquas)
 ZTF19aarmtaj,121.134053,14.760173,galaxy core that keeps flickering
 ZTF19aarnidu,170.230969,71.242951,infrared colour of an active core
-ZTF19aarnrwi,220.238795,38.034491,weak
 ZTF19aarpwfw,319.904592,51.745526,variable star (VSX)
 ZTF19aasckgw,223.982035,24.606224,weak
 ZTF19aasdczh,232.47514,-0.119576,weak
@@ -3767,15 +3664,12 @@ ZTF19aaslpxa,292.197347,65.266387,point source at the place
 ZTF19aatuexk,294.096034,-8.378284,Gaia sees a permanent source there (no galaxy data)
 ZTF19aatvtex,313.795622,18.620361,Gaia sees a permanent source there (no galaxy data)
 ZTF19aausqxd,308.82381,29.333576,variable star (VSX)
-ZTF19aauzjul,250.513969,67.988566,weak
 ZTF19aavakfv,307.481876,15.643505,Gaia sees a permanent source there (no galaxy data)
-ZTF19aavlfls,208.880473,15.576503,weak
-ZTF19aavpxzy,8.403957,47.865426,weak
 ZTF19aavxwjf,186.176679,70.344033,infrared colour of an active core
 ZTF19aawbmyr,292.622471,73.520042,weak
 ZTF19aawfalm,340.31383,48.353275,weak
 ZTF19aawkejh,282.479122,48.569552,point source at the place
-ZTF19aawmgso,281.107262,38.890914,weak
+ZTF19aawmgso,281.107262,38.890914,"possible torn star, now on its own page (torn_stars)"
 ZTF19aawnajm,285.51182,30.957188,Gaia sees a permanent source there (no galaxy data)
 ZTF19aawqazv,267.815641,55.098551,infrared colour of an active core
 ZTF19aaxdncl,333.412014,43.138194,weak
@@ -3784,24 +3678,18 @@ ZTF19aaygabl,244.992465,51.227414,infrared colour of an active core
 ZTF19aayipen,307.638042,19.409825,weak
 ZTF19aaynmfj,292.783678,78.939127,Gaia sees a permanent source there (no galaxy data)
 ZTF19abamkfs,323.32346,-10.662765,infrared colour of an active core
-ZTF19abamwed,42.663623,43.252396,weak
-ZTF19abamwen,47.351722,39.915244,weak
 ZTF19abbxysu,339.776765,23.524542,weak
 ZTF19abcnvmt,264.939849,76.921683,point source at the place
-ZTF19abcttpk,17.931543,51.930415,weak
 ZTF19abcuelo,329.284103,36.726891,weak
 ZTF19abcvqhg,239.666681,50.738873,galaxy core that keeps flickering
 ZTF19abdcceo,355.156594,31.791951,weak
-ZTF19abdyhfe,11.696704,15.312797,weak
-ZTF19abehtri,28.514612,41.842365,weak
+ZTF19abdyhfe,11.696704,15.312797,"possible torn star, now on its own page (torn_stars)"
 ZTF19abewfxq,236.625097,58.29966,weak
 ZTF19abezwys,6.348887,40.889022,Gaia sees a permanent source there (no galaxy data)
 ZTF19abfivuv,22.069195,-12.071701,infrared colour of an active core
 ZTF19abfqmzu,3.021233,17.531085,galaxy core that keeps flickering
-ZTF19abirmbj,359.810459,8.445028,weak
 ZTF19abiteec,237.767419,59.022844,weak
 ZTF19abitkpj,253.299558,5.916195,weak
-ZTF19abitqfk,281.513796,42.979674,weak
 ZTF19abiweyr,238.283907,77.773574,weak
 ZTF19abkhdnw,98.749459,77.225012,weak
 ZTF19abljzxi,290.168947,46.333294,light curve not like a supernova
@@ -3849,7 +3737,6 @@ ZTF19adcfjox,160.29468,54.831392,galaxy core that keeps flickering
 ZTF19adcfsah,200.498585,8.100481,weak
 ZTF19adcfzcr,195.075108,61.48491,galaxy core that keeps flickering
 ZTF20aaaeeqw,89.756798,77.147644,Gaia sees a permanent source there (no galaxy data)
-ZTF20aaattyc,114.19134,22.595691,weak
 ZTF20aaawrrr,158.861254,70.166314,weak
 ZTF20aaaxogc,134.60579,32.921041,galaxy core that keeps flickering
 ZTF20aacwikd,126.421613,61.301402,weak
