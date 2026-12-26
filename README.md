@@ -16,6 +16,7 @@ Star explosions, most of them of 2013 to 2019, that sit in public survey data an
 | [flared_twice](flared_twice/README.md) | Three quiet galaxies whose centres flared twice, one of them with two glows of warm dust: perhaps stars torn apart bit by bit by a giant black hole, perhaps sleepy active cores. And nine galaxies with two supernova-like explosions each, 14 of the 18 not in the register |
 | [slow_lights](slow_lights/README.md) | Three lights of 2018 that lasted far longer than a normal supernova. One, at the centre of its galaxy, stayed bright for at least nine months with two humps. The other two sit beside the centre |
 | [erupting_star](erupting_star/README.md) | Not an explosion, but found on the way: a probable young star that erupted in 2012, 2016, 2019/20 and 2023, on a clock of about 3.6 years. **If it keeps the beat, the next eruption starts around 22 February 2027** |
+| [moving_stars](moving_stars/README.md) | **New.** Not explosions either, but in the register as new lights: 94 entries that are ordinary nearby stars which had moved. **Wolf 359 is in there three times, Teegarden's Star four times.** With a small program to check your own finds |
 | [gravity_lens](gravity_lens/README.md) | Also found on the way: a star in the Milky Way that grew brighter and fainter again in autumn 2025, probably because something heavy passed in front of it and its gravity worked as a magnifying glass |
 | [nova-scuti-2013-14](nova-scuti-2013-14/README.md) | A probable nova in our own galaxy that went off between September 2013 and April 2014 |
 
