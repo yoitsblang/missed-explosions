@@ -3,9 +3,10 @@ import json,urllib.request,urllib.parse,csv,io,math,time,os,collections,sys,nump
 P='F:/Clusters/nova/unrep/'; J=json.load(open(P+'judged.json')); PS=json.load(open(P+'ps1.json')); LF={x['oid']:x for x in json.load(open(P+'left.json'))}; F=P+'dr.json'; O=json.load(open(F)) if os.path.exists(F) else {}
 KL=json.load(open(P+'klass.json'))
 for k_ in KL.values(): b_=k_['best']; k_['A']=bool(b_ and b_['rise']>=.5 and b_['fall']>=.5 and k_['nights']>=8 and not k_['point'])
+EY=json.load(open(P+'eye.json')); N3={o for o in J if EY.get(o)=='ok' and o not in KL}
 def pri(o):
-    v=J[o]; q=[r for r in PS.get(o,[]) if r[0]<.6]; pt=bool(q) and (lambda r:max([r[i]-r[i+4] for i in(1,2,3) if r[i]>0 and r[i+4]>0] or [0])<.2)(q[0]); return (0 if v['t0']>60850 else 1 if pt else 2 if KL[o]['A'] else 3,v['pk'])
-L=sorted((o for o,v in J.items() if not v['why'] and o not in O),key=pri); L=L[:int(sys.argv[1])] if len(sys.argv)>1 else L; print(len(L),flush=True)
+    v=J[o]; q=[r for r in PS.get(o,[]) if r[0]<.6]; pt=bool(q) and (lambda r:max([r[i]-r[i+4] for i in(1,2,3) if r[i]>0 and r[i+4]>0] or [0])<.2)(q[0]); return (-1 if o in N3 else 0 if v['t0']>60850 else 1 if pt else 2 if KL.get(o,{}).get('A') else 3,v['pk'])
+L=sorted((o for o,v in J.items() if not v['why'] and o not in O and EY.get(o)=='ok'),key=pri); L=L[:int(sys.argv[1])] if len(sys.argv)>1 else L; print(len(L),flush=True)
 def f(o):
     v=J[o]
     for k in range(3):

@@ -2,7 +2,7 @@
 import json,glob,csv,io,zipfile,math,collections,numpy as np
 from scipy.spatial import cKDTree
 P='F:/Clusters/nova/unrep/'; O={}
-for f in glob.glob(P+'obj/*.json'):
+for f in glob.glob(P+'obj*/*.json'):
     for x in json.load(open(f)): O[x['oid']]=x
 z=zipfile.ZipFile('F:/Clusters/nova/sn/tns/full.zip'); t=io.TextIOWrapper(z.open(z.namelist()[0]),'utf8'); l=t.readline()
 if 'objid' in l: t=io.TextIOWrapper(z.open(z.namelist()[0]),'utf8')
@@ -14,7 +14,7 @@ def V(a,d): a,d=np.radians(a),np.radians(d); return np.c_[np.cos(d)*np.cos(a),np
 T=cKDTree(V(np.array([float(r['ra']) for r in R]),np.array([float(r['declination']) for r in R])))
 L=list(O.values()); X=V(np.array([x['meanra'] for x in L]),np.array([x['meandec'] for x in L])); s,i=T.query(X); s=s*206265
 own=[]
-B='./'
+B='../../'
 for f in ('supernovae/list.csv','hidden_2018/list.csv','filed_as_stars/list.csv'):
     rr=list(csv.DictReader(open(B+f,encoding='utf8'))); k=rr[0].keys(); ra=[c for c in k if c.lower().startswith('ra')][0]; de=[c for c in k if c.lower().startswith('dec')][0]
     for r in rr:
