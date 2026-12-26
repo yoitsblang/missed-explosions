@@ -1,8 +1,8 @@
-# 23 flares that may be stars torn apart by black holes
+# 24 flares that may be stars torn apart by black holes
 
 In the middle of almost every big galaxy sits a giant black hole. Most of them are asleep. If a star comes too close, the black hole pulls it to pieces. The gas falls in, heats up and shines for months or years, right at the centre of the galaxy. Then it goes dark again. Astronomers call this a tidal disruption event. A bit [more than a hundred](https://arxiv.org/abs/2611.21731) are known from visible light.
 
-This page lists 23 flares that look like that, found in the public data of the Zwicky Transient Facility (ZTF). None of them is in the Transient Name Server, the official register of new lights in the sky (26 December 2026). Ten of the 23 I could not find on any list. The others stand in published tables of flares, without a class or with a computed guess. Two of them were listed as possible bright supernovae, and one as a black hole that may have switched on. The section "Who was first" says which.
+This page lists 24 flares that look like that, found in the public data of the Zwicky Transient Facility (ZTF). None of them is in the Transient Name Server, the official register of new lights in the sky (26 December 2026). Eleven of the 24 I could not find on any list. The others stand in published tables of flares, without a class or with a computed guess. Two of them were listed as possible bright supernovae, and one as a black hole that may have switched on. The section "Who was first" says which.
 
 Seven more, found the other way round (from their X-rays), are on the page [soft_xrays](../soft_xrays/README.md).
 
@@ -14,7 +14,7 @@ Seven more, found the other way round (from their X-rays), are on the page [soft
 
 ![Visible light](light_curves_2.jpg)
 
-*Five more, visible light only.*
+*Six more, visible light only.*
 
 ## The strongest
 
@@ -72,6 +72,7 @@ Here I have the light curve and the galaxy, and little more. Places and numbers 
 | ZTF22abgnfiy | August 2022 | ~1.7 | stayed blue |
 | ZTF22abroeku | October 2022 | ~1.8 | short, blue |
 | ZTF21aaicbdb | autumn 2020 | ~3.4 | faint, slow |
+| **ZTF19aawmgso** | April 2019 | ~1.6 | added on 26 December; small round galaxy with no sign of a feeding black hole; full light for a month, still blue when it was at a third, gone within a year; modest for a torn star (true brightness about −18.4), so an unusual supernova is possible too |
 | ZTF20aahjpsu | late 2019 | 3.0 | DESI spectrum of 2021 shows no broad lines; the infrared rose a little and stayed up |
 | ZTF21aaekiqw | autumn 2020 | ~5.4 | powerful |
 | ZTF22aacubpe | mid-2021 | ~3.1 | still on in 2024, infrared rising; perhaps a black hole that woke up |
@@ -92,7 +93,7 @@ I tried that rule on flares whose nature is known:
 
 So the rule misses more than half of the torn stars, and it hardly ever lets a supernova through. But one in twenty of the active cores passes, and there are far more of those. **Passing the rule alone proves little.** That is why I then looked at each one by hand: the infrared colour and history of the galaxy, old spectra, X-ray and radio lists, quasar lists. Three that had passed were dropped because public spectra show a quasar (ZTF21aalyjug, ZTF21aamgrrs) or a broad hydrogen line (ZTF21aaoethb).
 
-**A correction.** The first version of this page (26 December 2026) had a 24th flare: ZTF21acdsrxc, with the strongest dust glow of all. It was already explained. [Qian Yang and others](https://arxiv.org/abs/2408.16183) had found it before (they call it J0952+2229) and took a spectrum in January 2024. It shows broad lines of hydrogen that were not there in 2005: a black hole that switched on and keeps feeding. I had missed their paper. It also shows how easily such a black hole passes for a torn star with the data used here.
+**A correction.** The first version of this page (26 December 2026) also had the flare ZTF21acdsrxc, with the strongest dust glow of all. It was already explained. [Qian Yang and others](https://arxiv.org/abs/2408.16183) had found it before (they call it J0952+2229) and took a spectrum in January 2024. It shows broad lines of hydrogen that were not there in 2005: a black hole that switched on and keeps feeding. I had missed their paper. It also shows how easily such a black hole passes for a torn star with the data used here.
 
 ## What is not proven
 
@@ -103,7 +104,7 @@ So the rule misses more than half of the torn stars, and it hardly ever lets a s
 - The galaxy of ZTF19aalxxmt has no measured distance. The Swift telescope happened to have the place at the edge of its view many times until 2025, but only for seconds or a few minutes each. Those short looks show nothing bright, and they are too short to say more.
 - The infrared values come from single pictures of the NEOWISE satellite. For faint galaxies these catch only the lucky, bright moments. So at 4.6 µm, below about 200 microjansky, the values are too high and small changes mean nothing. The strong glows named above are far over that.
 - For ZTF19aaxoxod, two published tables prefer a feeding black hole. The spectrum does not show one, but a weak one could hide in it.
-- On 26 December 2026 I went through the target lists of the Swift, XMM-Newton, Chandra and NICER telescopes for all 23. Only ZTF20abluzvg was a target itself.
+- On 26 December 2026 I went through the target lists of the Swift, XMM-Newton, Chandra and NICER telescopes for all of them. Only ZTF20abluzvg was a target itself.
 - SIMBAD did not answer while I checked. "On no list" means the lists named here.
 
 ## Who was first
@@ -113,7 +114,7 @@ So the rule misses more than half of the torn stars, and it hardly ever lets a s
 - **[van Velzen, Stein and others (2024)](https://arxiv.org/abs/2111.09391)** list ZTF19aarnmmo and ZTF19aalxxmt without a class, and ZTF19aaxoxod as an active core.
 - **[Yang and others (2025)](https://arxiv.org/abs/2408.16183)** list ZTF20acehnvn (their J0053+3411) among 653 galaxies whose black hole may have switched on. They took no spectrum of it.
 - **[Garretson and others (2021)](https://arxiv.org/abs/2112.10766)** list ZTF20abluzvg and ZTF19aavvvza as possible superluminous supernovae.
-- The other ten I found on no list: ZTF21abtykjw, ZTF21aceftwp, ZTF20abolloq, ZTF19aailksu, ZTF22abroeku, ZTF21aaicbdb, ZTF20aahjpsu, ZTF21aaekiqw, ZTF24aaupreu and ZTF24aaqqhno.
+- The other eleven I found on no list: ZTF21abtykjw, ZTF21aceftwp, ZTF20abolloq, ZTF19aailksu, ZTF22abroeku, ZTF21aaicbdb, ZTF20aahjpsu, ZTF21aaekiqw, ZTF24aaupreu, ZTF24aaqqhno and ZTF19aawmgso.
 
 If you know of an earlier report of one of these, please open an issue and I will credit it. The measurements are in [measurements.csv](measurements.csv) and [infrared.csv](infrared.csv).
 
@@ -121,4 +122,4 @@ If you know of an earlier report of one of these, please open an issue and I wil
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
 
-Data: public ZTF light curves and photos (IRSA, and the copy kept by the SNAD team), Swift (NASA HEASARC), light curves of Anilkumar and others 2026 ([Zenodo](https://doi.org/10.5281/zenodo.21628415), CC BY 4.0, averaged over ten days here), ALeRCE, NEOWISE and AllWISE (IRSA), eROSITA-DE DR1 and DR2 (Merloni and others 2024, Ramos-Ceja and others 2026), DESI DR1, SDSS, Pan-STARRS1, Legacy Surveys / D. Lang (Perimeter Institute). Lists checked: Transient Name Server, Milliquas, VSX, 4XMM, Chandra Source Catalog, Swift, ROSAT, eROSITA (first and second catalogue; they cover only half the sky, and four of the 23), FIRST, NVSS, VLASS, RACS, LoTSS.
+Data: public ZTF light curves and photos (IRSA, and the copy kept by the SNAD team), Swift (NASA HEASARC), light curves of Anilkumar and others 2026 ([Zenodo](https://doi.org/10.5281/zenodo.21628415), CC BY 4.0, averaged over ten days here), ALeRCE, NEOWISE and AllWISE (IRSA), eROSITA-DE DR1 and DR2 (Merloni and others 2024, Ramos-Ceja and others 2026), DESI DR1, SDSS, Pan-STARRS1, Legacy Surveys / D. Lang (Perimeter Institute). Lists checked: Transient Name Server, Milliquas, VSX, 4XMM, Chandra Source Catalog, Swift, ROSAT, eROSITA (first and second catalogue; they cover only half the sky, and four of the 24), FIRST, NVSS, VLASS, RACS, LoTSS.
