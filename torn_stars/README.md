@@ -4,7 +4,7 @@ In the middle of almost every big galaxy sits a giant black hole. Most of them a
 
 This page lists 23 flares that look like that, found in the public data of the Zwicky Transient Facility (ZTF). None of them is in the Transient Name Server, the official register of new lights in the sky (26 December 2026). Ten of the 23 I could not find on any list. The others stand in published tables of flares, without a class or with a computed guess. Two of them were listed as possible bright supernovae, and one as a black hole that may have switched on. The section "Who was first" says which.
 
-Six more, found the other way round (from their X-rays), are on the page [soft_xrays](../soft_xrays/README.md).
+Seven more, found the other way round (from their X-rays), are on the page [soft_xrays](../soft_xrays/README.md).
 
 **These are candidates.** To prove a torn star you need a spectrum taken while it shines. Only three of these have one, taken by chance, and those three show a hot glow but cannot settle it alone.
 
