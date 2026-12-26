@@ -25,14 +25,14 @@ Seven more, found the other way round (from their X-rays), are on the page [soft
 | **ZTF19aalxxmt** | 08:01:21.33 +05:01:39.6 | January 2019 | ~3.6 | soft X-rays from spring 2020 on, fading; dust glow |
 | **ZTF21abtykjw** | 02:40:07.07 −11:17:39.4 | between February and July 2021 | ~4.2 | dust glow, four times brighter than before |
 | **ZTF19aarnmmo** | 15:07:29.30 +33:34:51.6 | April 2019 | 1.0 | spectra before and during; weak dust glow |
-| **ZTF22aauudjn** | 19:25:09.99 −07:28:15.3 | July 2022 | ? | dust glow, still growing in 2024; elliptical galaxy |
+| **ZTF22aauudjn** | 19:25:09.99 −07:28:15.3 | July 2022 | ~1.6 | has hardly faded in three years; dust glow, still growing in 2024; elliptical galaxy |
 | **ZTF19aaxoxod** | 01:34:48.20 +30:04:37.3 | spring 2019 | 3.3 | spectrum during the flare |
 | **ZTF21aceftwp** | 16:12:48.50 +24:59:23.2 | September 2021 | 1.5 | spectrum during the flare |
 | **ZTF21abecozv** | 21:30:36.23 −13:11:07.5 | spring 2021 | ~2.5 | dust glow |
 | **ZTF20abolloq** | 01:53:31.28 +06:37:42.9 | between February and July 2020 | ~5.7 | dust glow |
 | **ZTF20acehnvn** | 00:53:32.79 +34:11:12.8 | mid-2020 | 2.0 | dust glow |
 | **ZTF20abaeuwr** | 17:54:58.94 +38:25:45.7 | May 2020 | ~2.8 | the infrared rose with the flare |
-| **ZTF20abluzvg** | 17:28:44.17 +25:32:57.8 | June 2020 | ~7.2 | extremely powerful, red quiet galaxy |
+| **ZTF20abluzvg** | 17:28:44.17 +25:32:57.8 | June 2020 | ~7.2 | extremely powerful, red quiet galaxy; stayed hot in ultraviolet light (Swift) |
 | **ZTF19aailksu** | 12:26:19.82 +28:57:15.8 | January 2019 | ~6.0 | very hot, red quiet galaxy |
 
 **ZTF19aalxxmt** has the most kinds of evidence. The place was dark, then a blue light rose for two to three months in early 2019 and faded for two years. The infrared light of the galaxy at 3.4 µm rose by two thirds in the same year and then sank slowly. And there are X-rays:
@@ -46,9 +46,9 @@ A blue flare, warm dust and soft X-rays that fade are what a torn star should gi
 
 **ZTF21abtykjw** was bright when ZTF looked again in summer 2021 and then faded smoothly for three years. Half a year after the start, the infrared light of the galaxy began to climb. In mid-2022 it was four times as strong as in the years before. The colour of the infrared fits dust that was first heated to about 1,600 K, near the point where dust evaporates, and then cooled to about 1,000 K. (I first wrote 1,900 and 1,150 K; the level before the flare was set too high.) If the distance is right, the dust alone gave off about 1.5 × 10⁵² erg by mid-2024. That is far more than the light of a normal supernova. Nobody seems to have listed this one.
 
-**ZTF19aarnmmo** has spectra from 2004 (Sloan) and from February 2022 (DESI), when the flare was three years old. The second one contains extra smooth blue light, and no lines of glowing gas. By 2025 the blue light was gone. The black hole there has about 100 million times the mass of the Sun, judging by how fast the stars move. That is near the upper limit at which a star like the Sun is still torn apart outside the black hole and not swallowed whole.
+**ZTF19aarnmmo** has spectra from 2004 (Sloan) and from February 2022 (DESI), when the flare was three years old. The second one contains extra smooth blue light, and no lines of glowing gas. The light came in two humps, one in spring 2019 and one around the turn of 2020 to 2021, and by summer 2025 it was gone. The LAMOST telescope has two more spectra from before the flare (May 2014 and 1 March 2019). The Swift telescope happened to look there five times in September and October 2019, for 56 minutes in all, and caught a single X-ray photon. The two humps and the lack of X-rays do not rule out a torn star, but a black hole that feeds in fits fits as well. The black hole there has about 100 million times the mass of the Sun, judging by how fast the stars move. That is near the upper limit at which a star like the Sun is still torn apart outside the black hole and not swallowed whole.
 
-**ZTF22aauudjn** was quiet until mid-2022, jumped up within weeks and stayed bright until at least August 2025. It lies behind a lot of dust of our own Milky Way and I found no distance. **It may still be shining.** The Sun is in the way until spring 2027. A spectrum then could settle what it is.
+**ZTF22aauudjn** was quiet until mid-2022, jumped up within weeks and is on a plateau since: in autumn 2025, after more than three years, it still gave about three quarters of the extra light of autumn 2022. A torn star has usually faded a lot by then. **So a black hole that switched on and kept feeding is at least as likely here.** It lies behind a lot of dust of our own Milky Way. The Sloan survey estimates a redshift of 0.126 ± 0.034 from its colours. It may still be shining. The Sun is in the way until spring 2027. A spectrum then could settle what it is.
 
 **ZTF19aaxoxod** and **ZTF21aceftwp** were caught by the DESI survey during their flares. Both spectra can be explained as an old galaxy plus a smooth glow of 13,000 to 14,000 K. Neither shows the broad gas lines of a black hole that feeds all the time.
 
@@ -57,6 +57,8 @@ A blue flare, warm dust and soft X-rays that fade are what a torn star should gi
 *Public spectra from DESI, taken during the flares. After the light of the galaxy (brown) is taken off, a smooth hot glow is left (blue).*
 
 **ZTF20abluzvg** and **ZTF19aailksu** were the most powerful, if the distances hold: true brightness about −23.6 and −22.7. Both sat in red galaxies that show no sign of a feeding black hole, and both stayed much bluer than a supernova of that age. ZTF19aailksu was hotter than about 25,000 K for about three months. Hot, powerful flares in red galaxies make up a [small group of their own](https://arxiv.org/abs/2602.21624) among the known torn stars.
+
+ZTF20abluzvg has more. Somebody had the Swift telescope look at it nine times between 10 October and 29 November 2020, under its ZTF name. I found no paper about it, so I measured the public pictures myself ([swift_uv.csv](swift_uv.csv)). It was bright in ultraviolet light on all nine days. Its temperature was about 21,000 K when it was brightest, 25,000 ± 2,000 K two weeks later and 26,000 ± 4,000 K after five weeks (simple glowing-body fits, with the estimated distance). A supernova cools in that time. This one did not, and that is typical of a torn star. In six and a half hours in all, Swift saw no X-rays from it.
 
 ## The others
 
@@ -101,6 +103,7 @@ So the rule misses more than half of the torn stars, and it hardly ever lets a s
 - The galaxy of ZTF19aalxxmt has no measured distance. The Swift telescope happened to have the place at the edge of its view many times until 2025, but only for seconds or a few minutes each. Those short looks show nothing bright, and they are too short to say more.
 - The infrared values come from single pictures of the NEOWISE satellite. For faint galaxies these catch only the lucky, bright moments. So at 4.6 µm, below about 200 microjansky, the values are too high and small changes mean nothing. The strong glows named above are far over that.
 - For ZTF19aaxoxod, two published tables prefer a feeding black hole. The spectrum does not show one, but a weak one could hide in it.
+- On 26 December 2026 I went through the target lists of the Swift, XMM-Newton, Chandra and NICER telescopes for all 23. Only ZTF20abluzvg was a target itself.
 - SIMBAD did not answer while I checked. "On no list" means the lists named here.
 
 ## Who was first
@@ -118,4 +121,4 @@ If you know of an earlier report of one of these, please open an issue and I wil
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
 
-Data: public ZTF light curves and photos (IRSA), light curves of Anilkumar and others 2026 ([Zenodo](https://doi.org/10.5281/zenodo.21628415), CC BY 4.0, averaged over ten days here), ALeRCE, NEOWISE and AllWISE (IRSA), eROSITA-DE DR1 and DR2 (Merloni and others 2024, Ramos-Ceja and others 2026), DESI DR1, SDSS, Pan-STARRS1, Legacy Surveys / D. Lang (Perimeter Institute). Lists checked: Transient Name Server, Milliquas, VSX, 4XMM, Chandra Source Catalog, Swift, ROSAT, eROSITA (first and second catalogue; they cover only half the sky, and four of the 23), FIRST, NVSS, VLASS, RACS, LoTSS.
+Data: public ZTF light curves and photos (IRSA, and the copy kept by the SNAD team), Swift (NASA HEASARC), light curves of Anilkumar and others 2026 ([Zenodo](https://doi.org/10.5281/zenodo.21628415), CC BY 4.0, averaged over ten days here), ALeRCE, NEOWISE and AllWISE (IRSA), eROSITA-DE DR1 and DR2 (Merloni and others 2024, Ramos-Ceja and others 2026), DESI DR1, SDSS, Pan-STARRS1, Legacy Surveys / D. Lang (Perimeter Institute). Lists checked: Transient Name Server, Milliquas, VSX, 4XMM, Chandra Source Catalog, Swift, ROSAT, eROSITA (first and second catalogue; they cover only half the sky, and four of the 23), FIRST, NVSS, VLASS, RACS, LoTSS.

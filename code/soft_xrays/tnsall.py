@@ -1,6 +1,6 @@
 # all 65 list places + the flash galaxies against the FULL register (classified ones too), 8 arcsec
 import csv,io,zipfile,numpy as np
-z=zipfile.ZipFile('/Clusters/nova/sn/tns/full.zip'.replace('/Clusters','F:/Clusters')); n=[x for x in z.namelist() if x.endswith('.csv')][0]
+z=zipfile.ZipFile('../../sn/tns/full.zip'); n=[x for x in z.namelist() if x.endswith('.csv')][0]
 f=io.TextIOWrapper(z.open(n),encoding='utf8'); a=f.readline(); print(a.strip()[:60])
 if a.count(',')>5: f.seek(0)
 R=[(r['name_prefix'],r['name'],float(r['ra']),float(r['declination']),r['type'],r['discoverydate'][:10],r['reporting_group'],r['internal_names'],r['discoverymag'],r['redshift']) for r in csv.DictReader(f)]; print(len(R))
