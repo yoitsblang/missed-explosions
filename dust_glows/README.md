@@ -1,0 +1,103 @@
+# The flashes behind the dust glows
+
+When something very bright flares up in the middle of a galaxy, its light warms the dust around it. The dust then glows in infrared light, for years. It is an echo of the flash. Infrared satellites have seen hundreds of such glows, but for most of them nobody ever reported the flash itself. Was it hidden behind the dust, or did it just go unnoticed?
+
+I checked 297 of these glows, from about 2018 on, in the public light curves of the Zwicky Transient Facility (ZTF), a survey telescope in California. **In 101 of them, one in three, the galaxy did flash in visible light. 65 of these flashes are not in the official register.** Thirty-six of the 65 are clean cases, shown below, and for 26 of those I found no earlier report of the flash at all.
+
+## Who was first
+
+- The **glows** are not mine. They come from the catalogue *Flaires* by [Necker and others 2025](https://doi.org/10.1051/0004-6361/202451340), 823 infrared flares found with the NEOWISE satellite.
+- The **question** is not mine either. On 7 December 2026 [Majumdar, Wyrzykowski and Gromadzki](https://arxiv.org/abs/2612.10806) published "Optically dark or optically missed?". They used the new Gaia data, which run from 2014 to early 2020, and found flashes for 19 of 87 glows that had none on record. That is about one in five, and they say it is a lower limit. I had not seen their paper when I did this search. Theirs has better positions, colours and even spectra.
+- **What is new here:** another telescope, later years (the glows I found flashes for began between late 2017 and 2021, plus a few later ones) and more galaxies. One clean flash is on both lists, J153653.09+315115.6. For the unreported glows I get 65 of 255, one in four, which fits their number.
+- Some flashes were in tables of ZTF flares before, without the glow or without a class: [van Velzen and others 2024](https://arxiv.org/abs/2111.09391) and [Anilkumar and others 2026](https://arxiv.org/abs/2607.28510). The table says which.
+
+## Do the flashes belong to the glows?
+
+![Timing](timing.jpg)
+
+My search did not know when each glow began. It took any flash between 2018 and 2025. Still, 64 of the 101 flashes were brightest within half a year of the start of the glow. If the two had nothing to do with each other, 29 would be expected, and in 20,000 random shuffles it was never more than 48. (NEOWISE looked only twice a year, so the start of a glow is known to about half a year.)
+
+Two more tests:
+
+- **Ordinary galaxies.** The same search on 418 quiet galaxies without a glow gave 3 flashes, less than one in a hundred.
+- **Known ones.** Of 42 glows whose galaxy has an entry in the register, the search found a flash in 36.
+
+It does miss things. Four of the flashes in the Gaia paper belong to glows I tested, and my search caught only one of those four. So one in three is a lower limit too.
+
+## The 36 clean ones
+
+![Light curves 1](flashes_1.jpg)
+
+![Light curves 2](flashes_2.jpg)
+
+*Upper half of each panel: extra visible light, green and red (ZTF). Lower half: extra infrared light at 3.4 (orange) and 4.6 (purple) micrometres (NEOWISE, until August 2024). Dotted line: start of the glow in the Flaires catalogue.*
+
+| Galaxy (ZTF alert name) | Place (J2000, degrees) | Redshift | Flash brightest | Magnitude of the flash | Glow began | Infrared 3.4 µm | Known before |
+|---|---|---|---|---|---|---|---|
+| J004647.21+151846.1 (ZTF19abdyhfe) | 11.69672 +15.31287 | ~0.34 | 2019-07 | 20.4 | 2019-07 | ×3.88 | **nothing found** |
+| J005356.67+295011.5 | 13.48622 +29.83651 | ~0.32 | 2019-10 | 21.3 | 2019-12 | ×2.16 | **nothing found** |
+| J010632.13+271928.3 | 16.63389 +27.32456 | ~0.12 | 2018-11 | 20.2 | 2018-12 | ×2.17 | **nothing found** |
+| J020958.46+041216.9 (ZTF20acmpnxp) | 32.49361 +4.20474 | ~0.11 | 2018-07 | 21.1 | 2018-07 | ×1.78 | **nothing found** |
+| J023709.98+093351.7 | 39.29166 +9.56442 | ~0.15 | 2018-08 | 21.3 | 2018-07 | ×3.16 | **nothing found** |
+| J030741.17+391058.7 (ZTF20aapdqlk) | 46.92156 +39.18288 | ? | 2020-06 | 19.5 | 2020-08 | ×4.73 | flash: Anilkumar+ 2026 |
+| J031424.04-143910.7 (ZTF19abpnsbb) | 48.60014 -14.65302 | ~0.29 | 2020-01 | 19.7 | 2019-08 | ×2.58 | flash: van Velzen+ 2024; flash: Anilkumar+ 2026 |
+| J034553.44+084157.6 (ZTF20abxksqh) | 56.47272 +8.69934 | ~0.22 | 2018-07 | 20.2 | 2018-08 | ×2.71 | **nothing found** |
+| J043008.65-152449.0 | 67.53614 -15.41359 | ~0.26 | 2020-01 | 20.6 | 2020-01 | ×4.04 | **nothing found** |
+| J044102.40+055910.5 | 70.26001 +5.98624 | ~0.14 | 2018-11 | 20.4 | 2017-09 | ×1.96 | **nothing found** |
+| J044504.91-213248.4 | 71.27023 -21.54663 | ~0.56 | 2018-11 | 20.7 | 2018-02 | ×2.8 | **nothing found** |
+| J050942.99-105353.1 | 77.42905 -10.89816 | ~0.22 | 2019-09 | 21.0 | 2019-09 | ×1.85 | **nothing found** |
+| J051101.46-144626.3 (ZTF19abuzxdn) | 77.75608 -14.77396 | ~0.18 | 2018-09 | 19.2 | 2018-02 | ? | **nothing found** |
+| J065257.81+564141.7 (ZTF19abqyosy) | 103.24090 +56.69494 | 0.1515 | 2019-09 | 19.9 | 2019-10 | ×3.31 | flash: van Velzen+ 2024; flash: Anilkumar+ 2026 |
+| J070513.59+085011.2 (ZTF18aczwyjm) | 106.30667 +8.83648 | ~0.35 | 2018-04 | 19.3 | 2018-03 | ×2.76 | **nothing found** |
+| J081016.72+490819.5 (ZTF18abtnfnq) | 122.56962 +49.13879 | ~0.12 | 2018-09 | 19.6 | 2018-10 | ×3.56 | flash: Anilkumar+ 2026 |
+| J082358.62+514252.0 (ZTF18acegbez) | 125.99435 +51.71438 | ~0.47 | 2018-11 | 20.5 | 2019-03 | ×1.82 | **nothing found** |
+| J085040.09+254753.6 (ZTF19aahuguh) | 132.66704 +25.79828 | ~0.27 | 2019-11 | 19.6 | 2019-04 | ×1.68 | flash: van Velzen+ 2024; flash: Anilkumar+ 2026 |
+| J094045.52-043910.0 | 145.18965 -4.65278 | ~0.16 | 2018-05 | 20.3 | 2018-04 | ×3.1 | **nothing found** |
+| J102713.78+150533.1 (ZTF20aaostow) | 156.80730 +15.09245 | 0.1839 | 2020-03 | 19.9 | 2020-04 | ×3.11 | flash: Anilkumar+ 2026; listed as an active core |
+| J103116.41+322911.6 (ZTF18acnngra) | 157.81847 +32.48661 | ? | 2018-04 | 19.6 | 2018-04 | ×3.28 | listed as a possible quasar |
+| J104820.88+282106.6 (ZTF20aacxwbj) | 162.08704 +28.35185 | ~0.28 | 2020-02 | 20.4 | 2020-04 | ×2.53 | **nothing found** |
+| J105515.41+694802.1 | 163.81419 +69.80053 | ~0.17 | 2019-07 | 20.8 | 2019-10 | ×3.38 | **nothing found** |
+| J112200.67+484319.6 (ZTF19aazwvzp) | 170.50299 +48.72208 | ~0.17 | 2019-07 | 20.2 | 2019-11 | ×1.83 | **nothing found** |
+| J113912.40+462823.5 (ZTF19aadefsh) | 174.80167 +46.47327 | ? | 2018-06 | 20.9 | 2018-05 | ×2.18 | **nothing found** |
+| J114211.66+174833.9 (ZTF20actllvy) | 175.54860 +17.80947 | ~0.22 | 2021-04 | 19.9 | 2020-12 | ×1.56 | flash: Anilkumar+ 2026 |
+| J115139.11-021249.4 | 177.91299 -2.21365 | ~0.22 | 2019-01 | 20.6 | 2019-05 | ×3.92 | **nothing found** |
+| J122651.90+403710.3 | 186.71632 +40.61955 | ~0.11 | 2019-02 | 20.6 | 2019-05 | ×9.74 | **nothing found** |
+| J141537.79+374406.4 (ZTF18aahkkjm) | 213.90749 +37.73516 | ? | 2018-07 | 20.0 | 2018-06 | ×1.89 | listed as a possible quasar |
+| J153653.09+315115.6 (ZTF18absdbcj) | 234.22124 +31.85440 | ~0.10 | 2019-01 | 20.7 | 2019-01 | ×2.73 | flash: Majumdar+ 2026 |
+| J162343.77+321006.6 | 245.93239 +32.16852 | ~0.23 | 2019-02 | 20.5 | 2019-02 | ×1.79 | **nothing found** |
+| J164442.04+012912.4 | 251.17508 +1.48677 | ~0.11 | 2018-05 | 20.5 | 2018-02 | ×2.05 | **nothing found** |
+| J170859.29+315215.0 (ZTF20abcdmnj) | 257.24710 +31.87084 | ~0.27 | 2020-06 | 20.4 | 2020-02 | ×2.09 | **nothing found** |
+| J224300.62-125800.5 (ZTF20abmryrr) | 340.75259 -12.96680 | ~0.30 | 2018-09 | 19.7 | 2018-11 | ×4.03 | **nothing found** |
+| J231703.06+261401.2 (ZTF19abatgyh) | 349.26276 +26.23373 | ~0.18 | 2019-06 | 20.2 | 2019-06 | ×5.8 | flash: van Velzen+ 2024 |
+| J235410.21+162837.0 (ZTF20abjcjxw) | 358.54248 +16.47694 | ~0.10 | 2020-11 | 19.9 | 2020-12 | ×1.45 | flash: Anilkumar+ 2026 |
+
+"~" means that the redshift is only estimated from the colours of the galaxy. "Glow began" is the first NEOWISE visit that saw it. "Infrared" is the highest level compared with the normal one. "Flash brightest" is what ZTF saw. Where the flash was already fading when ZTF started in spring 2018, the true peak was earlier.
+
+**Worth a second look**
+
+- **J081016.72+490819.5**: bright (magnitude 19.6), quiet before, fades smoothly over a year, in a galaxy with the infrared colour of a normal, quiet one.
+- **J231703.06+261401.2**: the strongest glow in the set, almost six times the normal infrared light. The flash took more than three years to fade.
+- **J122651.90+403710.3**: the infrared light rose almost tenfold, and since 2022 it has been climbing a little again.
+- **J104820.88+282106.6**: slow rise, slow fall, the same in green and red.
+- **J065257.81+564141.7** flared twice and glowed twice. It has [its own page](../flared_twice/README.md).
+
+## What they are
+
+I can't tell for each one. A star torn apart by a giant black hole does this. So does a sleepy black hole that starts to feed. A supernova in a dusty centre can do it as well, but it rarely makes a glow this strong and long. If the estimated distances are right, the flashes had true brightnesses between about −17.5 and −22, which covers all three.
+
+The other 29 unregistered ones are in the csv file: 15 weak cases, where the flash rests on few or noisy measurements, and 14 galaxies whose cores look active all the time.
+
+## What is not proven
+
+- The light curves used here measure the whole galaxy, so they don't show where in it the flash was. I measured three of the 36 on the original ZTF photos (J105515, J122651 and J162343). There the flash is real and lies within half an arcsecond of the centre.
+- None of these flashes has a spectrum from the time it shone, as far as I know.
+- "Nothing found" means: not in the Transient Name Server within 3″, not in the papers named above, and no paper found in a web and arXiv search (26 December 2026). Many of these galaxies did send ZTF alerts, whose names are given. Nobody seems to have followed them up.
+- I sorted the flashes into clean, weak and active by eye.
+
+If you know of an earlier report, please open an issue and I will credit it.
+
+---
+
+*Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
+
+Data: ZTF public data releases (SNAD light curve service and IRSA), NEOWISE, Flaires (Necker and others 2025, through VizieR), ALeRCE broker, Transient Name Server, Milliquas, DESI DR1.

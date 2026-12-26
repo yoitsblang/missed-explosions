@@ -1,0 +1,102 @@
+name,ra_deg,dec_deg,group,redshift,redshift_kind,infrared_glow_began,flash_brightest,band,flash_microjansky,error,flash_magnitude,infrared_3.4um_times_normal,wise_w1_minus_w2_before,register,van_velzen_2024,anilkumar_2026,majumdar_2026,ztf_alert_names
+J082358.62+514252.0,125.99435,51.71438,clean,0.4653,estimated from colours,2019-03,2018-11,g,22.6,0.8,20.5,1.82,0.53,,,,,ZTF18acegbez ZTF18adonzbg
+J030741.17+391058.7,46.92156,39.18288,clean,,,2020-08,2020-06,r,56.3,1.2,19.5,4.73,0.74,,,ZTF20aapdqlk,,ZTF20aapdqlk
+J070513.59+085011.2,106.30667,8.83648,clean,0.3535,estimated from colours,2018-03,2018-04,r,68.0,2.1,19.3,2.76,0.73,,,,,ZTF18aczwyjm ZTF18abzdikx
+J081016.72+490819.5,122.56962,49.13879,clean,0.1168,estimated from colours,2018-10,2018-09,g,53.6,1.2,19.6,3.56,0.21,,,ZTF18abtnfnq,,ZTF18abtnfnq
+J031424.04-143910.7,48.60014,-14.65302,clean,0.2894,estimated from colours,2019-08,2020-01,g,49.3,2.3,19.7,2.58,0.31,,ZTF19abpnsbb,ZTF19abpnsbb,,ZTF19abpnsbb
+J085040.09+254753.6,132.66704,25.79828,clean,0.2715,estimated from colours,2019-04,2019-11,g,51.9,1.1,19.6,1.68,0.71,,ZTF19aahuguh,ZTF19aahuguh,,ZTF19aahuguh
+J235410.21+162837.0,358.54248,16.47694,clean,0.1001,estimated from colours,2020-12,2020-11,g,40.0,1.8,19.9,1.45,0.2,,,ZTF20abjcjxw,,ZTF20abjcjxw
+J162343.77+321006.6,245.93239,32.16852,clean,0.2329,estimated from colours,2019-02,2019-02,g,22.1,0.8,20.5,1.79,0.56,,,,,
+J113912.40+462823.5,174.80167,46.47327,clean,,,2018-05,2018-06,r,16.1,1.1,20.9,2.18,0.66,,,,,ZTF19aadefsh
+J170859.29+315215.0,257.2471,31.87084,clean,0.2717,estimated from colours,2020-02,2020-06,r,26.0,0.8,20.4,2.09,0.73,,,,,ZTF20abcdmnj
+J051101.46-144626.3,77.75608,-14.77396,clean,0.1814,estimated from colours,2018-02,2018-09,r,73.5,2.4,19.2,,0.49,,,,,ZTF19abuzxdn
+J224300.62-125800.5,340.75259,-12.9668,clean,0.3050,estimated from colours,2018-11,2018-09,r,46.5,2.0,19.7,4.03,1.01,,,,,ZTF20abmryrr
+J153653.09+315115.6,234.22124,31.8544,clean,0.0995,estimated from colours,2019-01,2019-01,g,19.2,1.5,20.7,2.73,0.07,,,,J1536+3151,ZTF18absdbcj
+J112200.67+484319.6,170.50299,48.72208,clean,0.1727,estimated from colours,2019-11,2019-07,g,31.0,2.2,20.2,1.83,0.52,,,,,ZTF19aazwvzp
+J103116.41+322911.6,157.81847,32.48661,clean,,,2018-04,2018-04,r,51.4,1.3,19.6,3.28,1.09,,,,,ZTF18acnngra
+J141537.79+374406.4,213.90749,37.73516,clean,,,2018-06,2018-07,r,35.4,1.0,20.0,1.89,0.78,,,,,ZTF18aahkkjm
+J004647.21+151846.1,11.69672,15.31287,clean,0.3360,estimated from colours,2019-07,2019-07,r,24.7,0.9,20.4,3.88,0.67,,,,,ZTF19abdyhfe
+J034553.44+084157.6,56.47272,8.69934,clean,0.2158,estimated from colours,2018-08,2018-07,r,29.9,1.4,20.2,2.71,0.54,,,,,ZTF20abxksqh
+J231703.06+261401.2,349.26276,26.23373,clean,0.1786,estimated from colours,2019-06,2019-06,r,29.6,2.2,20.2,5.8,0.6,,ZTF19abatgyh,,,ZTF19abatgyh
+J104820.88+282106.6,162.08704,28.35185,clean,0.2801,estimated from colours,2020-04,2020-02,r,24.9,0.8,20.4,2.53,0.65,,,,,ZTF20aacxwbj
+J094045.52-043910.0,145.18965,-4.65278,clean,0.1636,estimated from colours,2018-04,2018-05,r,28.8,3.1,20.3,3.1,0.29,,,,,
+J164442.04+012912.4,251.17508,1.48677,clean,0.1116,estimated from colours,2018-02,2018-05,r,23.7,1.7,20.5,2.05,0.16,,,,,
+J122651.90+403710.3,186.71632,40.61955,clean,0.1082,estimated from colours,2019-05,2019-02,g,20.5,1.3,20.6,9.74,-0.16,,,,,
+J102713.78+150533.1,156.8073,15.09245,clean,0.1839,measured,2020-04,2020-03,g,40.2,1.9,19.9,3.11,0.62,,,ZTF20aaostow,,ZTF20aaostow
+J023709.98+093351.7,39.29166,9.56442,clean,0.1451,estimated from colours,2018-07,2018-08,g,10.9,0.6,21.3,3.16,0.34,,,,,
+J115139.11-021249.4,177.91299,-2.21365,clean,0.2215,estimated from colours,2019-05,2019-01,g,21.1,2.8,20.6,3.92,0.46,,,,,
+J044102.40+055910.5,70.26001,5.98624,clean,0.1407,estimated from colours,2017-09,2018-11,r,26.0,2.0,20.4,1.96,0.39,,,,,
+J005356.67+295011.5,13.48622,29.83651,clean,0.3186,estimated from colours,2019-12,2019-10,r,10.5,0.7,21.3,2.16,0.64,,,,,
+J105515.41+694802.1,163.81419,69.80053,clean,0.1708,estimated from colours,2019-10,2019-07,r,17.3,1.6,20.8,3.38,0.3,,,,,
+J043008.65-152449.0,67.53614,-15.41359,clean,0.2607,estimated from colours,2020-01,2020-01,g,21.1,1.9,20.6,4.04,0.76,,,,,
+J010632.13+271928.3,16.63389,27.32456,clean,0.1162,estimated from colours,2018-12,2018-11,r,30.2,3.3,20.2,2.17,0.46,,,,,
+J044504.91-213248.4,71.27023,-21.54663,clean,0.5566,estimated from colours,2018-02,2018-11,r,19.3,1.1,20.7,2.8,0.34,,,,,
+J020958.46+041216.9,32.49361,4.20474,clean,0.1120,estimated from colours,2018-07,2018-07,g,13.4,1.3,21.1,1.78,0.2,,,,,ZTF20acmpnxp
+J114211.66+174833.9,175.5486,17.80947,clean,0.2182,estimated from colours,2020-12,2021-04,g,40.6,1.4,19.9,1.56,0.56,,,ZTF20actllvy,,ZTF20actllvy
+J065257.81+564141.7,103.2409,56.69494,clean,0.1515,measured (DESI DR1),2019-10,2019-09,g,39.1,1.5,19.9,3.31,0.22,,ZTF19abqyosy,ZTF19abqyosy,,ZTF19abqyosy
+J050942.99-105353.1,77.42905,-10.89816,clean,0.2234,estimated from colours,2019-09,2019-09,g,14.2,1.6,21.0,1.85,0.62,,,,,
+J015610.73+103709.0,29.04478,10.6192,weak,,,2019-07,2020-01,g,28.8,1.1,20.3,1.98,0.86,,,,,ZTF20aahiufm
+J134821.39+024914.9,207.08916,2.82081,weak,0.0855,measured,2021-01,2019-11,r,136.2,5.6,18.6,2.03,0.24,,,,,ZTF20abkdyjr
+J164938.78+262515.4,252.41154,26.42104,weak,0.0588,measured,2020-02,2019-01,g,29.9,2.2,20.2,3.68,0.09,,,,,
+J034743.31-145010.4,56.93036,-14.83621,weak,0.1988,estimated from colours,2019-01,2019-01,r,37.2,2.1,20.0,1.54,0.65,,,,,
+J184216.24+213705.5,280.56781,21.61801,weak,,,2019-04,2019-01,r,12.7,1.2,21.1,1.48,0.2,,,,,
+J133801.79-085910.7,204.50754,-8.98641,weak,0.3583,estimated from colours,2020-01,2020-04,r,13.3,0.9,21.1,2.05,0.74,,,,,
+J033949.02+135506.0,54.95393,13.9183,weak,,,2021-01,2021-04,r,15.5,1.9,20.9,1.66,0.46,,,,,
+J080829.67+212423.6,122.12366,21.40658,weak,0.2636,estimated from colours,2017-10,2018-04,r,13.1,2.6,21.1,2.28,0.64,,,,,
+J063652.22+693033.6,99.21774,69.50938,weak,,,2018-03,2018-08,g,25.9,1.1,20.4,3.76,0.95,,,,,ZTF18abuynez
+J175530.97+712404.4,268.87903,71.40131,weak,0.1369,estimated from colours,2018-03,2018-04,r,26.1,2.0,20.4,1.8,0.38,,,,,ZTF18abfnvaq
+J082556.17+402000.0,126.48418,40.33339,weak,0.3150,estimated from colours,2020-10,2020-12,g,22.6,1.1,20.5,2.06,0.76,,,,,ZTF20abxaxah
+J230206.50+121911.6,345.52707,12.31984,weak,0.2703,estimated from colours,2020-11,2020-10,r,14.8,1.3,21.0,1.6,0.57,,,,,
+J155929.31+275404.6,239.87227,27.90144,weak,0.2161,estimated from colours,2021-02,2020-07,g,3.6,0.6,22.5,4.02,0.32,,,,,
+J070309.40+505944.8,105.78919,50.99583,weak,0.1255,estimated from colours,2018-03,2018-04,g,15.9,1.5,20.9,4.01,0.63,,,,,
+J030441.42+144044.4,46.17259,14.67927,weak,,,2020-01,2020-01,r,17.3,2.0,20.8,1.54,0.33,,,,,ZTF23abotfws
+1010+350,153.45674,34.76414,active core,0.0303,estimated from colours,2018-04,2019-03,r,370.3,8.0,17.5,7.52,1.13,,,,,ZTF18aabweyl
+J165047.14+734349.0,252.69626,73.73029,active core,,,2019-10,2020-04,r,54.5,0.9,19.6,2.1,1.18,,ZTF19aawxisy,,,ZTF19aawxisy
+J155343.01+183537.7,238.42924,18.59389,active core,0.2142,estimated from colours,2019-07,2019-07,g,27.3,1.6,20.3,2.29,0.78,,,,,ZTF22aaihvpq
+J084843.08+412431.0,132.17967,41.40871,active core,,,2018-10,2019-06,r,27.7,1.9,20.3,2.37,1.13,,,,,ZTF19ackjkip
+J085055.50-121005.9,132.73122,-12.16829,active core,0.3029,estimated from colours,2019-11,2020-01,g,29.7,1.9,20.2,1.55,0.81,,,,,ZTF20aaizcms
+J163641.60+092458.9,249.17336,9.41648,active core,1.1550,estimated from colours,2019-02,2019-08,g,44.4,2.9,19.8,6.6,1.16,,,,,ZTF19aaqfgvm
+J180006.19+313633.4,270.02609,31.60924,active core,,,2019-09,2019-07,r,16.6,0.7,20.8,1.68,0.32,,ZTF18aaxuqbe,ZTF18aaxuqbe,,ZTF18aaxuqbe
+J075501.95+262830.2,118.75835,26.47474,active core,0.3014,estimated from colours,2019-03,2019-10,r,25.0,0.9,20.4,1.87,0.84,,,,,ZTF19aannqaz
+J003739.26+253906.7,9.41358,25.65186,active core,0.2193,estimated from colours,2018-12,2019-07,r,39.8,2.4,19.9,1.91,0.51,,ZTF19abaszwa,ZTF19abaszwa,,ZTF19abaszwa
+J081930.03-152630.3,124.87518,-15.44186,active core,,,2020-04,2019-04,r,57.1,2.4,19.5,1.58,1.03,,,,,ZTF19accdejc
+J142737.61-111311.0,216.90669,-11.21977,active core,0.2372,estimated from colours,2020-07,2020-12,r,30.2,1.8,20.2,1.96,0.64,,,,,ZTF20aazyrbb
+J094024.60+435906.0,145.10254,43.98502,active core,0.2235,estimated from colours,2018-11,2019-01,r,24.4,2.5,20.4,1.51,0.56,,,,,ZTF18aceqvjx
+J164312.30+323745.4,250.80127,32.62929,active core,0.1963,measured,2018-02,2018-03,g,27.8,1.3,20.3,1.44,0.73,,,,,ZTF18aartloa
+J175918.34+482759.3,269.82626,48.46655,active core,0.2692,estimated from colours,2019-08,2020-03,r,13.2,1.2,21.1,1.48,0.61,,,,,ZTF20aarwqyh
+J131613.68-223330.0,199.05702,-22.55836,already registered,0.1600,measured,2020-06,2020-05,g,795.3,8.0,16.6,3.43,0.74,AT 2014gy SN 2020edi,,ZTF20aasuiks,,ZTF20aasuiks
+J102435.39-200030.8,156.14751,-20.00859,already registered,,,2020-12,2021-02,r,379.4,4.0,17.5,5.13,0.81,AT 2020ygg,,,,ZTF20acqhbma
+J021744.74+390101.4,34.43642,39.01701,already registered,0.2562,estimated from colours,2018-08,2018-06,r,154.7,3.2,18.4,4.65,0.77,AT 2018ffr,,,,ZTF18abtmjhk ZTF18adnliyd
+J045819.11-074604.7,74.57969,-7.76794,already registered,,,2019-02,2018-12,g,198.8,3.3,18.2,2.34,0.89,AT 2018iql,,ZTF18acgqweq,,ZTF18acgqweq
+J064917.63+623048.2,102.32346,62.51345,already registered,,,2020-03,2020-03,r,102.7,2.0,18.9,5.42,0.78,AT 2020atq,ZTF20aaetsrw,ZTF20aaetsrw,,ZTF20aaetsrw
+J203219.91-220425.4,308.08307,-22.07366,already registered,,,2019-04,2019-07,r,107.3,1.6,18.8,4.8,0.73,AT 2019hem,ZTF19aaynmvm,ZTF19aaynmvm,,ZTF19aaynmvm
+J205702.96+141216.2,314.26233,14.20457,already registered,0.0526,see Flaires,2019-05,2018-12,g,256.4,5.0,17.9,2.17,0.02,TDE 2019dsg,ZTF19aapreis,ZTF19aapreis,,ZTF19aapreis
+J025519.72-112448.6,43.8322,-11.41348,already registered,0.1258,estimated from colours,2020-01,2020-01,g,103.7,2.2,18.9,2.61,0.36,SN 2020iq,ZTF20aabcemq,ZTF20aabcemq,,ZTF20aabcemq
+J225448.71+772110.7,343.70328,77.35305,already registered,,,2019-08,2019-05,r,71.2,2.1,19.3,3.09,0.72,AT 2019gur,ZTF19aasnaqa,ZTF19aasnaqa,,ZTF19aasnaqa
+J235441.73-163348.4,358.67395,-16.56337,already registered,,,2019-06,2019-07,g,90.3,1.6,19.0,3.08,0.8,AT 2019afm,ZTF19abcejfe,ZTF19abcejfe,,ZTF19abcejfe
+J183319.42+344102.5,278.33093,34.68428,already registered,0.1879,estimated from colours,2019-09,2019-06,g,39.7,0.5,19.9,,0.32,AT 2019hbh,ZTF19aavihif,ZTF19aavihif,,ZTF19aavihif
+J142746.39+293038.1,216.94334,29.51067,already registered,0.3736,estimated from colours,2019-06,2019-07,g,196.3,1.7,18.2,2.55,0.98,AT 2019brs,ZTF19aailpwl,ZTF19aailpwl,,ZTF19aailpwl ZTF19adgizkh
+J180257.83+330647.6,270.74097,33.11329,already registered,0.1009,estimated from colours,2019-03,2018-09,g,30.8,0.3,20.2,4.08,0.26,AT 2019abav,ZTF18abnwufa,ZTF18abnwufa,,ZTF18abnwufa
+J134824.57+083143.2,207.10237,8.52873,already registered,,,2020-01,2020-01,g,74.2,1.7,19.2,2.18,0.73,AT 2019mss,ZTF19abhendr,ZTF19abhendr,,ZTF19abhendr
+J124406.83+472642.4,191.02852,47.44516,already registered,0.2848,estimated from colours,2019-05,2019-03,r,34.9,1.1,20.0,2.43,0.59,AT 2021aeuf,ZTF19aakrnwh,ZTF19aakrnwh,,ZTF19aakrnwh
+J215055.73-010654.1,327.73221,-1.11502,already registered,0.0879,measured,2018-10,2018-11,r,60.9,1.7,19.4,5.4,0.67,AT 2021aetz,,,,ZTF18abtizze
+J130524.88+215715.9,196.35367,21.95447,already registered,0.0746,estimated from colours,2019-06,2019-01,r,83.5,1.8,19.1,2.91,0.19,AT 2018lhv,ZTF18adbifqw,ZTF18adbifqw,,ZTF18adbifqw
+J004514.88-211515.0,11.31204,-21.25417,already registered,0.2457,estimated from colours,2019-11,2019-09,g,63.7,1.9,19.4,1.73,0.64,AT 2019mbp,ZTF19abkflgh,ZTF19abkflgh,,ZTF19abkflgh
+J135840.88+244242.8,209.67027,24.71201,already registered,,,2020-01,2019-07,r,53.6,1.4,19.6,2.07,0.78,AT 2020afaa,ZTF19aasejul,ZTF19aasejul,,ZTF19aasejul
+J175101.13+145506.6,267.75473,14.91856,already registered,0.0932,estimated from colours,2019-08,2019-03,g,47.2,1.3,19.7,2.15,0.08,AT 2019cle,,ZTF19aamrekf,,ZTF19aamrekf
+J075433.12+092939.3,118.63803,9.49419,already registered,0.1802,estimated from colours,2018-10,2018-11,g,66.3,1.2,19.3,3.38,0.19,AT 2018ige,ZTF18acbztng,ZTF18acbztng,,ZTF18acbztng
+J234838.48+191545.9,357.1604,19.26278,already registered,0.2331,estimated from colours,2019-12,2019-08,r,59.8,1.2,19.5,2.0,0.51,AT 2019nna,ZTF19abiptrq,ZTF19abiptrq,,ZTF19abiptrq
+J222758.44+181918.5,336.99359,18.32205,already registered,0.0506,see Flaires,2019-11,2020-01,r,121.7,3.6,18.7,2.93,0.13,AT 2019thh,ZTF19accdntg,ZTF19accdntg,,ZTF19accdntg ZTF21aawlhnk
+J140313.20+123959.3,210.80505,12.66647,already registered,0.2386,estimated from colours,2020-06,2020-06,g,37.6,1.5,20.0,1.6,0.66,SN 2020iae,,,,ZTF20aavrulv
+J095606.06+193256.5,149.02527,19.54907,already registered,0.2617,estimated from colours,2019-04,2019-05,r,81.4,2.4,19.1,3.53,0.6,AT 2019cyq,ZTF19aamsgro,ZTF19aamsgro,,ZTF19aamsgro
+J180812.93+504712.6,272.05389,50.78676,already registered,,,2019-03,2019-03,r,32.0,0.8,20.1,1.58,0.78,AT 2019aamg,ZTF19aakjfcm,ZTF19aakjfcm,,ZTF19aakjfcm
+249-030,233.28343,44.53571,already registered,0.0367,measured,2018-06,2018-08,g,139.8,4.5,18.5,1.44,0.02,AT 2018dyk,ZTF18aajupnt,ZTF18aajupnt,,ZTF18aajupnt
+J082336.76+042302.4,125.90319,4.38402,already registered,0.0307,estimated from colours,2019-04,2019-03,r,274.8,34.3,17.8,3.45,0.05,AT 2019avd,ZTF19aaiqmgl,ZTF19aaiqmgl,,ZTF19aaiqmgl
+J120242.63+195145.9,180.67763,19.86288,already registered,,,2020-05,2020-04,r,38.3,1.5,19.9,3.64,0.78,AT 2020ima,,ZTF20aaoxtxi,,ZTF20aaoxtxi
+J064446.55+564530.5,101.19403,56.75852,already registered,0.2436,estimated from colours,2018-09,2018-11,r,37.3,1.7,20.0,2.9,0.46,AT 2018btw,,,,
+J135246.87+202443.9,208.1953,20.41225,already registered,0.0544,measured,2020-01,2019-06,g,45.7,2.5,19.8,1.89,0.06,AT 2019idm,ZTF19aaujlpo,ZTF19aaujlpo,,ZTF19aaujlpo
+J14593309+1527410,224.88797,15.46144,already registered,0.0744,measured,2021-07,2021-12,r,220.6,4.9,18.0,1.73,0.38,AT 2021lau,,ZTF18aawdoyf,,ZTF22aabbdjv ZTF18aawdoyf
+J163203.83+393631.7,248.01585,39.60895,already registered,0.0281,measured,2019-02,2019-03,r,76.8,13.3,19.2,1.53,0.16,SN 2018ktv,,,,ZTF18acwyvet
+J120355.27+581945.3,180.98056,58.32935,already registered,,,2018-04,2018-12,g,144.3,3.8,18.5,2.45,0.78,AT 2020bzn,ZTF18aalzaii,,,ZTF18aalzaii
+J004354.28+404634.9,10.97655,40.7761,already registered,,,2020-12,2021-02,r,51.5,2.2,19.6,3.05,0.38,AT 2023qhf,,ZTF20abpehlo,,ZTF20abpehlo
+J154642.26-290901.8,236.6761,-29.15043,already registered,,,2019-07,,,,,,2.11,0.6,AT 2019sga,,,,
