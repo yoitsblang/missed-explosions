@@ -6,6 +6,8 @@ The German-built eROSITA telescope scanned the sky for X-rays again and again fr
 
 **One galaxy, J0648, did both: soft X-rays switched on, and its centre flashed blue and went back to normal. I found it in no paper and on no list.** Six more flashes at galaxy centres turn out to have soft X-rays too. Two of these six, J0930 and J0727, were on no list either.
 
+**New, added on 26 December in the evening: two torn-star candidates of the eROSITA team, J0820+19 and J1401+08, had a flash of visible light months before the X-rays came.** The team had reported no visible flash for either of them. A third galaxy, J0838+19, flashed in X-rays and in light at the same time. I found it on no list. [More below.](#x-ray-flares-with-a-flash-of-light-that-was-missed)
+
 ![J0648](j0648.jpg)
 
 *J0648 in green light, photographed by the Dark Energy Camera in Chile. The two pictures on the right show what is left when the 2019 photo is taken away.*
@@ -45,6 +47,29 @@ The German-built eROSITA telescope scanned the sky for X-rays again and again fr
 
 One more case, 3eRASS J133901.9+183701, is unclear. A flash of 2020 there (ZTF20acpilkt) looks like a normal supernova 1.1″ beside the centre, and the soft X-rays (0 → 40 counts) may have nothing to do with it.
 
+## X-ray flares with a flash of light that was missed
+
+The eROSITA team has published [31 torn-star candidates](https://arxiv.org/abs/2504.08424). They also looked for visible flashes, and counted those that at least doubled the light of the galaxy. Six had one. For the others they give only upper limits from the shallower ATLAS telescopes. I looked again in the ZTF photos of nine of these others, for much fainter flashes: I added up photos of the same weeks and took away the quiet years.
+
+![Three late flashes](light_first.jpg)
+
+*Left: the light that remains when the quiet years are taken away. Violet: when eROSITA looked. Right: the same, as pictures, 41″ wide. The yellow marks point at the centre of the galaxy.*
+
+| Object | Place (J2000) | Flash of light | X-rays | Redshift |
+|---|---|---|---|---|
+| **J0820+19** = eRASSU J082055.8+192538 | 08:20:55.77 +19:25:37.1 | January to April 2020, brightest around 19 February, green 20.6 | none on 25 April 2020, strongest on 28 October 2020, 17 times weaker half a year later | 0.124 (measured by the eROSITA team) |
+| **J1401+08** = eRASSU J140158.1+081402 | 14:01:58.09 +08:14:01.3 | mid-February to May 2020, brightest in March and April, green 21.1 | none on 8 January 2020, seen on 8 July 2020, at most half as strong after that | 0.26 (estimated) |
+| **J0838+19** = 3eRASS J083804.6+193149 | 08:38:04.52 +19:31:50.0 | before 15 October 2020 to March 2021, brightest around 15 December, green 20.7 | none on 28 April 2020, 12 photons in the next two scans together | 0.5 (estimated) |
+
+- **J0820+19: the light came first, the X-rays months later.** On 25 April 2020 the flash still had two thirds of its full strength, and eROSITA saw no X-rays. Half a year later the flash was all but gone and the X-rays were at least 7 times brighter than that limit. Such a delay is known from other torn stars ([Guolo and others 2024](https://arxiv.org/abs/2308.13019)). One explanation is that the debris needs months to settle into a hot disk. Another is that a cloud hides the disk at first. The flash is about −18 in true brightness, faint for a torn star. It is there in two separately calibrated ZTF fields too, in green and in red light.
+- **J1401+08:** the flash rose in February 2020 and was gone when eROSITA saw the X-rays on 8 July. So the X-rays came two to four months after the light. True brightness about −19.5.
+- **J0838+19 is in none of the papers I checked.** Light and X-rays came in the same months. The flash was blue and, if the estimated distance is right, about −21 in true brightness, brighter than most torn stars. But the XMM-Newton telescope happened to photograph the place in October 2024, and a weak and harder X-ray source is still there. Below 1 keV it is about ten times fainter than in 2020 and 2021. So this black hole probably always feeds a little. Whether it got a star or just more gas, I can't say.
+- ZTF sent no alert for any of the three, and none is in the register of the Transient Name Server.
+- **Why I trust it:** in all three the new light is a sharp dot on the centre of the galaxy (to within 0.6″), at 16 to 20 times the noise for J0820 and J0838. J1401 is weaker: 5 to 12 times the noise on each of four separate dates in March and April 2020, 7 times in the sum of eight photos. In the years before nothing is there. Afterwards J0820 may have kept a weak remainder through the winter (6 ± 1 µJy). The others were gone.
+- **The rest of the nine:** J1436−17 had a flash too, in the summer of 2018, a year and a half before the X-rays were seen. That is not new: [Eyles-Ferris and others 2025](https://arxiv.org/abs/2508.08389) found it in ZTF and ATLAS data. The photos agree: green 19.9 on 8 August 2018, on the centre of the galaxy. J0916+06 has a hint of extra light in early 2020 (magnitude 22), too weak to count. J1305+01 has none. J1421−29, J1456−28, J1459−26 and J1534−09 can't be judged with these photos.
+
+The measurements are in [light_first.csv](light_first.csv).
+
 ## Galaxies that switched on in X-rays alone
 
 For most galaxies there is no photo from the right months. These switched on so clearly that a steady source is very unlikely:
@@ -81,12 +106,12 @@ A new look with an X-ray telescope would settle much: after six years a torn sta
 2. The softest of these with at least 15 counts, 1,907 in all, I looked up in the eROSITA team's own table of matching stars and galaxies.
 3. I took out stars, points, jets and everything with the infrared colour of an active core. 94 quiet galaxies stayed.
 4. 17 of the 94 were already known, among them the torn stars AT 2019qiz and AT 2019azh, the well-known AT 2019avd, and J0936. So the filter finds what it should. After taking out 15 more where a wrong galaxy is too likely, 62 are left.
-5. For all 3,854 of the 8,735 that ZTF can see, I looked for short flashes in the ZTF alerts. That gave AT 2019swl, J0415 and J0930. For the quiet galaxies of the list I went through the full ZTF light curves, season by season. That gave J0727. I also compared the 12,251 core flares in the table of Anilkumar and others with the X-ray lists. That gave AT 2019gvt and AT 2020yaf. For the galaxies I also went through the public photos of the Dark Energy Camera.
+5. For all 3,854 of the 8,735 that ZTF can see, I looked for short flashes in the ZTF alerts. That gave AT 2019swl, J0415 and J0930. Then I went through the full ZTF light curves of the same 3,854, season by season. 1,517 have enough data. 159 of these had a season with extra light in green and red, and 136 of the 159 are known active cores or have the infrared colour of one. Among the other 23 are a few stars, the flashes named above, and the two known cases AT 2018hyz and AT 2019avd, so the test works. New were J0727, J0820+19 and J0838+19. The same test on 99 changing X-ray sources of the [eROSITA team's list](https://arxiv.org/abs/2501.04208) gave J1401+08. I also compared the 12,251 core flares in the table of Anilkumar and others with the X-ray lists. That gave AT 2019gvt and AT 2020yaf. For the galaxies I also went through the public photos of the Dark Energy Camera.
 
 ## Who was first
 
 - The X-rays: the eROSITA team in Germany ([Ramos-Ceja and others 2026](https://arxiv.org/abs/2607.27772), [Merloni and others 2024](https://arxiv.org/abs/2401.17274)). They also matched the X-ray sources with galaxies. What I add is the search for this pattern and the checks.
-- Torn stars in eROSITA data: [Grotova and others 2025](https://arxiv.org/abs/2504.08424) and [their list of changing sources](https://arxiv.org/abs/2501.04208), [Eyles-Ferris and others 2025](https://arxiv.org/abs/2508.08389). None of the objects I name here is in their tables. They used the first scan or the first two.
+- Torn stars in eROSITA data: [Grotova and others 2025](https://arxiv.org/abs/2504.08424) and [their list of changing sources](https://arxiv.org/abs/2501.04208), [Eyles-Ferris and others 2025](https://arxiv.org/abs/2508.08389). J0820+19 and J1401+08 are their finds: what I add is the flash of light. None of the other objects I name here is in their tables. They used the first scan or the first two.
 - The flash AT 2019gvt as a possible torn star: [Anilkumar, van Velzen and others 2026](https://arxiv.org/abs/2607.28510).
 - The registered flashes: the Pan-STARRS, ZTF and ATLAS teams, as named in the table.
 - J0936, J0515 and the X-rays of J0415: the eROSITA team in 2021. The names stand in the target lists of the Swift telescope.
@@ -99,10 +124,11 @@ If you know one of these, please open an issue and I will credit you.
 
 - [list.csv](list.csv): all 62 galaxies, the most clearly changed first
 - [flashes.csv](flashes.csv): the ZTF measurements of the six flashes in 8-day steps
+- [light_first.csv](light_first.csv): the light of J0820+19, J1401+08 and J0838+19, measured on ZTF photos after taking away the quiet years
 - [j0648_photos.csv](j0648_photos.csv): the measurements of J0648, photo by photo
 
 ---
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
 
-Data: eROSITA-DE DR1 and DR2 (MPE), ZTF alerts through the ALeRCE broker, ZTF light curves through the SNAD team, SkyMapper DR4, Swift (NASA HEASARC), Dark Energy Camera photos from the NOIRLab Astro Data Archive, NEOWISE, Gaia DR3, SDSS. Colour pictures: Legacy Surveys / D. Lang (Perimeter Institute).
+Data: eROSITA-DE DR1 and DR2 (MPE), ZTF alerts through the ALeRCE broker, ZTF light curves through the SNAD team, SkyMapper DR4, Swift and XMM-Newton (NASA HEASARC), ZTF photos (IRSA), Dark Energy Camera photos from the NOIRLab Astro Data Archive, NEOWISE, Gaia DR3, SDSS. Colour pictures: Legacy Surveys / D. Lang (Perimeter Institute).
