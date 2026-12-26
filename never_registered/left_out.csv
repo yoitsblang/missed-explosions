@@ -45,7 +45,7 @@ ZTF19aauerdz,274.619326,-15.926204,Gaia sees a permanent source there (no galaxy
 ZTF19aavakhx,328.754308,15.560026,weak
 ZTF19aavndrc,281.83695,-4.338098,variable star (VSX)
 ZTF19aavneaw,307.260999,15.084496,outburst of a star of our own galaxy (dwarf nova)
-ZTF19aavvvza,15.05762,23.766313,slow blue flare at a galaxy core (own page: torn_stars)
+ZTF19aavvvza,15.05762,23.766313,"possible torn star, now on its own page (torn_stars)"
 ZTF19aawbthw,262.569744,-8.637365,weak
 ZTF19aaxrnxw,242.608005,-16.189474,weak
 ZTF19aaxsdqz,283.497174,-1.15228,Gaia sees a permanent source there (no galaxy data)
@@ -414,12 +414,12 @@ ZTF22abfeabr,332.364665,25.689868,weak
 ZTF22abfyset,8.126201,-4.742431,weak
 ZTF22abggray,32.374735,23.208488,weak
 ZTF22abgiypf,330.453806,30.868439,weak
-ZTF22abgnfiy,16.540595,35.101164,Gaia sees a permanent source there (no galaxy data)
+ZTF22abgnfiy,16.540595,35.101164,"possible torn star, now on its own page (torn_stars)"
 ZTF22abgxsrw,324.642816,-11.259618,point source at the place
 ZTF22abidhof,97.417717,12.048409,outburst of a star of our own galaxy (dwarf nova)
 ZTF22abjpsgj,64.322923,55.976667,variable star (VSX)
 ZTF22abkjman,18.767076,11.320063,infrared colour of an active core
-ZTF22abroeku,96.415584,62.613573,weak
+ZTF22abroeku,96.415584,62.613573,"possible torn star, now on its own page (torn_stars)"
 ZTF22absrxfx,85.158053,43.106262,point source at the place in Pan-STARRS
 ZTF22abuditi,24.976927,63.23142,Gaia sees a permanent source there (no galaxy data)
 ZTF22abugres,270.55081,-13.22462,variable star (VSX)
@@ -1134,7 +1134,7 @@ ZTF24aaqnuew,266.579431,64.139469,point source at the place
 ZTF24aaqnvog,259.189874,70.721227,galaxy core that keeps flickering
 ZTF24aaqnynv,259.512493,59.667548,point source at the place
 ZTF24aaqojmp,254.647706,62.701293,galaxy core that keeps flickering
-ZTF24aaqqhno,249.781259,66.510663,galaxy core that keeps flickering
+ZTF24aaqqhno,249.781259,66.510663,"possible torn star, now on its own page (torn_stars)"
 ZTF24aaqqscm,257.333601,71.4164,point source at the place
 ZTF24aaqtiyj,224.225025,7.417947,weak
 ZTF24aarbsvp,220.158929,18.065761,galaxy core that keeps flickering
@@ -1162,7 +1162,7 @@ ZTF24aaupfsc,340.916851,40.173529,Gaia sees a permanent source there (no galaxy 
 ZTF24aauphzi,334.814487,6.324353,weak
 ZTF24aaupjds,321.137641,50.564513,weak
 ZTF24aauppun,13.788417,2.370671,infrared colour of an active core
-ZTF24aaupreu,359.585624,30.185191,galaxy core that keeps flickering
+ZTF24aaupreu,359.585624,30.185191,"possible torn star, now on its own page (torn_stars)"
 ZTF24aauusss,288.748101,41.980146,weak
 ZTF24aavrcgi,331.165031,10.403471,galaxy core that keeps flickering
 ZTF24aavwuxg,4.072475,13.034228,point source at the place
@@ -2544,7 +2544,7 @@ ZTF20aaglvjo,135.649433,44.005216,weak
 ZTF20aagmdyn,196.202513,61.409165,galaxy core that keeps flickering
 ZTF20aagwxkq,153.965777,58.321129,infrared colour of an active core
 ZTF20aahhvpm,26.3801,2.013297,infrared colour of an active core
-ZTF20aahjpsu,102.585129,66.108767,weak
+ZTF20aahjpsu,102.585129,66.108767,"possible torn star, now on its own page (torn_stars)"
 ZTF20aahtnfx,81.044181,48.891293,weak
 ZTF20aaicnju,193.570113,60.716237,weak
 ZTF20aaiqetb,181.491924,55.227869,weak
@@ -2650,7 +2650,7 @@ ZTF20aaztnfq,243.865292,29.680193,active galaxy core (Milliquas)
 ZTF20aazvoxy,284.277782,70.102392,weak
 ZTF20aazyrjq,209.499641,-3.821597,infrared colour of an active core
 ZTF20abaaonm,156.504323,78.101279,galaxy core that keeps flickering
-ZTF20abaeuwr,268.745589,38.429376,slow blue flare at a galaxy core (own page: torn_stars)
+ZTF20abaeuwr,268.745589,38.429376,"possible torn star, now on its own page (torn_stars)"
 ZTF20abagweg,312.279612,10.720244,weak
 ZTF20abakkyc,239.2361,16.287877,galaxy core that keeps flickering
 ZTF20abanwye,229.970712,63.928624,galaxy core that keeps flickering
@@ -2729,7 +2729,7 @@ ZTF20ablndhk,13.026075,39.633293,weak
 ZTF20ablnepl,18.711941,43.54106,Gaia sees a permanent source there (no galaxy data)
 ZTF20ablrgns,16.372019,13.21246,weak
 ZTF20ablrikr,10.995817,38.064363,weak
-ZTF20abluzvg,262.184022,25.549388,slow blue flare at a galaxy core (own page: torn_stars)
+ZTF20abluzvg,262.184022,25.549388,"possible torn star, now on its own page (torn_stars)"
 ZTF20ablwdnj,344.881516,15.306935,weak
 ZTF20ablwfso,9.947083,41.46815,weak
 ZTF20ablwlkm,351.092998,67.748155,light curve not like a supernova
@@ -2764,7 +2764,7 @@ ZTF20abocmaw,319.368418,23.274877,weak
 ZTF20abocxhq,358.910015,38.944694,Gaia sees a permanent source there (no galaxy data)
 ZTF20abodhzb,22.554184,39.684876,active galaxy core (Milliquas)
 ZTF20aboejyb,359.532368,-2.264132,point source at the place
-ZTF20abolloq,28.380337,6.62858,galaxy core that keeps flickering
+ZTF20abolloq,28.380337,6.62858,"possible torn star, now on its own page (torn_stars)"
 ZTF20abolnog,51.531701,41.338388,Gaia sees a permanent source there (no galaxy data)
 ZTF20aboqwts,3.526742,50.473753,Gaia sees a permanent source there (no galaxy data)
 ZTF20abortwv,10.838211,40.857247,light curve not like a supernova
@@ -2815,7 +2815,7 @@ ZTF21aaaxzrq,118.78118,40.834325,active galaxy core (Milliquas)
 ZTF21aachnjz,129.947743,85.030611,Gaia sees a permanent source there (no galaxy data)
 ZTF21aacoytq,64.036167,26.96308,Gaia sees a permanent source there (no galaxy data)
 ZTF21aacyysu,128.864482,-2.311241,galaxy core that keeps flickering
-ZTF21aaekiqw,247.526561,69.587533,galaxy core that keeps flickering
+ZTF21aaekiqw,247.526561,69.587533,"possible torn star, now on its own page (torn_stars)"
 ZTF21aaemcbe,134.380699,55.556095,galaxy core that keeps flickering
 ZTF21aaeokpv,183.000486,35.416826,weak
 ZTF21aaeomnb,158.408006,57.71086,active galaxy core (Milliquas)
@@ -2835,7 +2835,7 @@ ZTF21aahutwd,119.272557,6.266806,infrared colour of an active core
 ZTF21aahvxzi,145.847691,61.085949,infrared colour of an active core
 ZTF21aahyfyn,125.992831,-11.85489,weak
 ZTF21aaibphc,156.329429,64.787787,point source at the place
-ZTF21aaicbdb,175.51563,49.022199,weak
+ZTF21aaicbdb,175.51563,49.022199,"possible torn star, now on its own page (torn_stars)"
 ZTF21aaifxwi,199.500107,27.431103,infrared colour of an active core
 ZTF21aaigvbu,212.468463,-2.354577,active galaxy core (Milliquas)
 ZTF21aaihbzc,212.990342,-0.147735,active galaxy core (Milliquas)
@@ -2851,7 +2851,7 @@ ZTF21aakkdkt,47.303069,46.884581,Gaia sees a permanent source there (no galaxy d
 ZTF21aalimzf,226.731796,75.200476,galaxy core that keeps flickering
 ZTF21aalksbv,301.086789,14.279585,outburst of a star of our own galaxy (dwarf nova)
 ZTF21aalqhje,98.39198,48.047232,active galaxy core (class used by Anilkumar and others 2026)
-ZTF21aalvbfs,167.189727,49.266098,slow blue flare at a galaxy core (own page: torn_stars)
+ZTF21aalvbfs,167.189727,49.266098,"possible torn star, now on its own page (torn_stars)"
 ZTF21aalvdkn,177.829555,17.721721,weak
 ZTF21aalwuej,179.622085,3.009084,point source at the place
 ZTF21aalxwmq,209.053766,34.641692,active galaxy core (Milliquas)
@@ -2979,7 +2979,7 @@ ZTF21absjhpf,33.016824,3.725435,infrared colour of an active core
 ZTF21abtxpus,36.982666,7.57684,point source at the place
 ZTF21abtxrff,42.429753,21.198367,weak
 ZTF21abtyegx,18.582287,-26.554047,weak
-ZTF21abtykjw,40.029464,-11.294255,galaxy core that keeps flickering
+ZTF21abtykjw,40.029464,-11.294255,"possible torn star, now on its own page (torn_stars)"
 ZTF21abwhmbb,325.816292,23.535932,point source at the place
 ZTF21abwhomw,337.070022,39.385898,weak
 ZTF21abwritt,352.166636,9.167168,weak
@@ -3002,7 +3002,7 @@ ZTF21accvzra,54.248813,-13.472586,weak
 ZTF21acdvvyk,246.990753,20.430556,weak
 ZTF21acdwpmt,275.288013,44.108518,weak
 ZTF21acdyckr,310.127875,-8.0849,infrared colour of an active core
-ZTF21aceftwp,243.202101,24.989791,slow blue flare at a galaxy core (own page: torn_stars)
+ZTF21aceftwp,243.202101,24.989791,"possible torn star, now on its own page (torn_stars)"
 ZTF21acemdxy,269.189585,27.337695,weak
 ZTF21acffujc,47.148807,-27.521902,infrared colour of an active core
 ZTF21acfqqjf,269.080084,38.808946,infrared colour of an active core

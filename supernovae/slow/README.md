@@ -57,7 +57,7 @@ A separate checker was set on this one to break it. It gave 97 % for a real supe
 
 ## Gaia itself calls it a possible quasar
 
-The spot is not new to every catalogue. Gaia's own computer put it on its lists of quasar candidates, in 2022 with a wrong distance and in December 2026 with a redshift of 0.038. A quasar does not appear from nothing and vanish again, and this one sits off the centre of a small galaxy. 42 of the 183 other events in this collection are on the same list, and so is iPTF14hls, a proven supernova. So the label only says "not an ordinary star". I found no report of it as an explosion.
+The spot is not new to every catalogue. Gaia's own computer put it on its lists of quasar candidates, in 2022 with a wrong distance and in December 2026 with a redshift of 0.038. A quasar does not appear from nothing and vanish again, and this one sits off the centre of a small galaxy. When I checked, 42 of the 183 other events then in this collection were on the same list (it has grown since), and so is iPTF14hls, a proven supernova. So the label only says "not an ordinary star". I found no report of it as an explosion.
 
 ## How it was done
 

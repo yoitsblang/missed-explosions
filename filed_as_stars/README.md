@@ -34,7 +34,7 @@ A supernova this bright is normally reported within days. I found no report of i
 - **The new light is a point.** In the subtracted photos a sharp dot is left. The same test finds 22 of 22 known supernovae. In the same galaxies one year after the flare it finds a dot in 0 of 20.
 - **The survey itself noticed them.** For 28 of the 82 ZTF's own system sent out alerts of new light at that very spot during the flare, up to 23 for one event. The names of these alerts are in the list. As far as I can see nobody reported them to the official register.
 - **The galaxies are quiet ones.** 47 of them have good infrared colours from the WISE satellite. None has the colour of an active core.
-- **It is usually beside the centre.** For half of them the dot is more than 0.79″ from the centre of the galaxy (known ones: 1.0″). A flaring galaxy core would sit exactly on it.
+- **It is usually beside the centre.** For half of them the dot is 0.79″ or more from the centre of the galaxy (known ones: 1.0″). A flaring galaxy core would sit exactly on it.
 - **Many left a hole behind.** ZTF's master pictures were made in 2018, some with the explosion still in them. For 49 of the 82 the survey later reported *missing* light at the spot, and for none of them new light again, up to December 2026.
 - **They are as bright as supernovae.** For 63 the distance of the galaxy is known or can be estimated from its colours. The true brightness is −19.4 in the middle, and half of them lie at −19.8 to −18.8. Only 2 of these distances are measured, so single values can be well off. For F10, F33, F37, F42, F51, F52, F66 and F81 the estimated distance would give a brightness that does not fit, so I left the value out. The galaxy at the spot may lie far behind the explosion, or it was something rarer.
 
@@ -43,7 +43,7 @@ Most of them went off in the first months of the survey. The archive of public Z
 ## What is not proven
 
 - As far as I know there is no spectrum of any of them, and now nobody can take one. They stay *probable*.
-- Close to the centre a flare of the galaxy core, or a star torn apart by its black hole, is also possible. This applies to F1, F26, F28, F44, F45, F49, F51, F56, F57, F58, F63 and F72.
+- Close to the centre a flare of the galaxy core, or a star torn apart by its black hole, is also possible. This applies to the twelve within 0.25″ of it: F1, F26, F28, F44, F45, F49, F51, F56, F57, F58, F63 and F72.
 - "Not in the lists" means: Transient Name Server (full public list of 25 December 2026), Open Supernova Catalog, the two public type Ia samples of the ZTF team (4,389 events), the ZTF Bright Transient Survey, the catalogue of Garretson and others (12,993 light curves), the SNAD catalogue, the Catalina survey's lists, MASTER, the CBAT list, all objects with a ZTF name in SIMBAD, and Milliquas for active galaxies. The ZTF team may well have some of them in its own files.
 - A few could be an outburst of a faint star of our own galaxy that happens to lie in front of another one.
 - The place of a star in the old list is often that of the galaxy. The places here are those of the new dot, good to a few tenths of an arcsecond.

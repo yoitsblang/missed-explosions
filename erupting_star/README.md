@@ -22,7 +22,7 @@ This star sits in a cold dust clump of the kind in which stars are born. In old 
 | 2023 | between 7 and 10 July 2023 | ZTF: from fainter than about 20 to 17.7 in red light within five days, brightest on 26 July at 17.15; WISE in September (about 5.4) |
 
 - **In red light it is a big jump.** When quiet, the star is fainter than about magnitude 21 on ZTF's photos. So the eruption of 2023 made it at least 30 times brighter.
-- **Nothing in between.** I measured 185 ZTF photos from April 2018 to 1 September 2026. Apart from 2019/20 and 2023 the place stays dark.
+- **Nothing in between.** I measured 164 ZTF photos from April 2018 to 1 September 2026. Apart from 2019/20 and 2023 the place stays dark.
 - **A smaller swell halfway.** In infrared the star also brightens slowly, by one to two magnitudes, and is brightest about 780 days after a start. That happened in 2014 and again in 2018.
 
 ## What it may be

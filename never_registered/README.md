@@ -44,8 +44,8 @@ Four to look at:
 ![ZTF26acjfgyc](ZTF26acjfgyc.jpg)
 
 - **What:** a probable supernova on the edge of a tilted disc galaxy, LEDA 1858647 (WISEA J061951.28+291138.2), 3.5″ from its centre.
-- **When:** ZTF saw nothing there in the first weeks of November 2026, and new light from 29 November on. It was brightest around 8 December, at about magnitude 19.3 in red light. On 20 December it was at 19.8 and fading.
-- **How sure:** ZTF measured it 24 times on 12 nights, in green, red and infrared light. The difference pictures show one sharp dot. ALeRCE's classifiers call it a transient (0.98), one of them a type Ia supernova (0.86). Two others, which look only at the first picture, call it "bogus". I think they are wrong, because the dot is there night after night.
+- **When:** ZTF saw nothing there in the first weeks of November 2026, and new light from 29 November on. It was brightest around 8 December, at about magnitude 19.3 in red light. On 20 December it was at 19.7 and fading.
+- **How sure:** ZTF measured it 24 times on 11 nights, in green, red and infrared light. The difference pictures show one sharp dot. ALeRCE's classifiers call it a transient (0.98), one of them a type Ia supernova (0.86). Two others, which look only at the first picture, call it "bogus". I think they are wrong, because the dot is there night after night.
 - **How far:** NED gives the galaxy a redshift of 0.085, estimated and not measured from a spectrum. That is about 1.1 billion light-years. With the dust of our own galaxy taken off, the explosion then has a true brightness of about −19.4, which is usual for type Ia.
 - **Not in the register:** no entry within 60″ in the full list of 26 December 2026, 0:00 UT, nor in the hourly additions up to 01:00 UT.
 
@@ -57,7 +57,7 @@ If you can take a spectrum: it is fading, so soon is better. The measurements ar
 
 ![ZTF18abivoni](ZTF18abivoni.jpg)
 
-- **What:** by its light curve a type Ia supernova. It reached magnitude 17.35 in red light around 30 July 2018. ZTF followed it from 19 July to 15 September on 38 nights. The red light has the second hump some 25 days after the maximum that is typical of this type.
+- **What:** by its light curve a type Ia supernova. It reached magnitude 17.35 in red light around 28 July 2018. ZTF followed it from 19 July to 15 September on 38 nights. The red light has the second hump some 25 days after the maximum that is typical of this type.
 - **A second telescope saw it.** The Gaia satellite passed the place five times: at magnitude 17.97 on 22 July, 18.6 on 31 August and 19.4 on 16 September 2018. The satellite's catalogue has no light there on any other pass. The source is Gaia DR4 2004442377867965312, 0.05″ from ZTF's place.
 - **How far:** nobody measured it. Dust of the Milky Way dims this direction by about 1.4 magnitudes in red light. A normal type Ia of this brightness is then about 300 to 350 million light-years away. Pan-STARRS shows a faint smudge beside the spot that may be its galaxy, between four bright stars. Those stars and the dust may be why nobody took notice.
 - **Not in the register:** nothing within 60″ in TNS, the Open Supernova Catalog, the Gaia alerts or the ZTF Bright Transient Survey, and it is not in SIMBAD nor in the catalogue of [Garretson and others 2021](https://arxiv.org/abs/2112.10766).
@@ -77,7 +77,7 @@ I tested it on objects from the same alert list whose nature is known from a spe
 - **Supernovae get through.** 366 of 400 random ones passed the light curve test. I mixed 60 of those with 42 other things, hid the names, and sorted them by eye. 57 of the 60 were kept.
 - **Outbursts of stars in our own galaxy do not.** None of 70 dwarf novae ended up in the "supernova" pile.
 - **Some other things do.** Of 128 things that are neither supernovae nor stars torn apart by black holes, 13 were kept: five eruptions of very massive stars, three merging-star or similar red outbursts, three active galaxy cores, one nova in the Andromeda galaxy and one whose spectrum showed only the galaxy. There are few of these compared with supernovae (199 against 8,736 in the register's part of the list), but some will be in my list, and I cannot say which.
-- **Stars torn apart by a black hole** (tidal disruption events) pass almost always. 183 of the 684 events with a measured distance to a galaxy core are within 0.4″ of it, so any of those could be such a flare or an active core. Some that stayed blue and faded slowly look so much like it that I took them out of this list. They get their own page.
+- **Stars torn apart by a black hole** (tidal disruption events) pass almost always. 183 of the 684 events with a measured distance to a galaxy core are less than 0.4″ from it, so any of those could be such a flare or an active core. Some that stayed blue and faded slowly look so much like it that I took them out of this list. They get their own page.
 
 620 have a galaxy whose distance is known or can be estimated. Their true brightness is −19.3 in the middle, and two thirds lie between −20.3 and −18.2. That is what supernovae have. Most of these distances are estimated from the galaxy's colours, so single values can be well off.
 
