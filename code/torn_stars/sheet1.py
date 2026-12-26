@@ -15,13 +15,15 @@ for k,(x,w) in enumerate(rows):
             v=R[f]; lim=max(3,np.percentile(v[:,2],75)*1.5); v=v[v[:,2]<lim]; a.errorbar(yr(v[:,0]),v[:,1],v[:,2],fmt='o',ms=3,lw=.8,color=c,alpha=.9,label=nm); mx=max(mx,np.percentile(v[:,1],99.7))
         a.set_ylim(-.2*mx,1.2*mx); a.set_ylabel('visible\n(µJy)'); a.set_title(f"{o}   {x['cap']}",loc='left',fontsize=11,fontweight='bold')
         if first: a.legend(frameon=False,fontsize=10,loc='upper left',ncol=2); first=False
-        if x.get('xr'): a.axvline(yr(x['xr']),color='#3b5bdb',lw=1.2,ls='--'); a.text(yr(x['xr'])+.06,1.02*mx,'X-rays seen',color='#3b5bdb',fontsize=10)
+        X=x.get('xr') or []; X=X if isinstance(X,list) else [X]
+        for q in X: a.axvline(yr(q),color='#3b5bdb',lw=1.2,ls='--')
+        if X: a.text(yr(X[-1])+.06,1.02*mx,x.get('xl','X-rays seen'),color='#3b5bdb',fontsize=10)
         b=F.add_subplot(G[k,1]); b.axis('off'); p=ser.P+f'pic/{o}.jpg'
         if os.path.exists(p): im=Image.open(p); s=im.size[0]; im=im.crop((s//4,s//4,3*s//4,3*s//4)).resize((300,300)); b.imshow(im); b.plot([105,135],[150,150],'w-',lw=1.3); b.plot([150,150],[105,135],'w-',lw=1.3)
         else: print('no picture',o)
     else:
         v=ir(o); q=v[:,0]<x.get('pre',58300)
-        for j,c,nm in((1,'#e0913a','infrared 3.4 µm'),(3,'#7b3f9e','infrared 4.6 µm')): a.errorbar(yr(v[:,0]),(v[:,j]-np.median(v[q,j]))/1000,v[:,j+1]/1000,fmt='o-',ms=4.5,lw=1,color=c,label=nm)
+        for j,c,nm in((1,'#e0913a','infrared 3.4 µm'),(3,'#7b3f9e','infrared 4.6 µm')): a.errorbar(yr(v[:,0]),(v[:,j]-(x['base'][j//2] if x.get('base') else np.median(v[q,j])))/1000,v[:,j+1]/1000,fmt='o-',ms=4.5,lw=1,color=c,label=nm)
         a.set_ylabel('infrared\n(mJy)')
         if fi: a.legend(frameon=False,fontsize=10,loc='upper left',ncol=2); fi=False
 plt.savefig(sys.argv[1],dpi=88,bbox_inches='tight',pil_kwargs=dict(quality=87))
