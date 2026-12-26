@@ -81,6 +81,23 @@ It does miss things. Four of the flashes in the Gaia paper belong to glows I tes
 - **J104820.88+282106.6**: slow rise, slow fall, the same in green and red.
 - **J065257.81+564141.7** flared twice and glowed twice. It has [its own page](../flared_twice/README.md).
 
+## Six glows that nobody has listed
+
+The Flaires catalogue uses infrared data until early 2022. NEOWISE went on until August 2024. So I also looked the other way round: I took about 4,800 flares at galaxy centres that ZTF had seen, and checked whether the dust glowed afterwards. Besides many flickering cores this gave six flares with a glow that began in 2022 or 2023. None of them is in the register, and I found the glow on no list. Two of the galaxies, ZTF22acaigpl and ZTF22aaylobi, are in the table of active cores of Anilkumar and others.
+
+![Late glows](late_glows.jpg)
+
+| ZTF name | Place (J2000, degrees) | Redshift | Flash | Colour (green/red) | Infrared at 3.4 and 4.6 µm | Note |
+|---|---|---|---|---|---|---|
+| **ZTF23aabljkg** | 227.67222 +4.90731 | ~0.22 | spring 2023, magnitude 20.1 | 1.0 to 1.3 for more than a year | ×1.5 and ×1.9 | infrared colour of a quiet galaxy; a smaller second hump in 2024, a little light left in 2025 |
+| **ZTF23abkgkae** | 119.42786 +51.33364 | ~0.5 | slow, late 2023, magnitude 20.6 | 1.1 to 1.3 | ×1.6 and ×1.5, still rising in March 2024 | gone in 2025 |
+| ZTF23aacuzmi | 275.29144 +45.05924 | ~0.28 | January 2023, magnitude 20.0, and again in early 2024 | 0.9 to 1.0 | ×2.0 and ×2.0 | infrared colour of a weak active core; now a little fainter than before the flare |
+| ZTF23aaxsejp | 355.21724 +14.04125 | ~0.24 | second half of 2023, magnitude 20.4 | 0.9 to 1.1 | ×1.6 and ×1.6, still rising | infrared colour of an active core |
+| ZTF22acaigpl | 212.30310 +38.07065 | ~0.23 | early 2023, magnitude 19.4 | 0.8 to 0.9 | ×2.2 and ×2.7 | the infrared was already restless from 2019 on |
+| ZTF22aaylobi | 259.10668 +26.34232 | ~0.29 | late 2022, magnitude 19.7 | 0.6, later 0.4 | ×1.7 and ×1.6 | red: a supernova, or much dust |
+
+The first two are the best cases for a torn star.
+
 ## Most of them stayed blue
 
 An ordinary supernova turns red fast. A month after its peak a type Ia gives only about a third as much green light as red light. I measured the colour of the clean flashes between 25 and 320 days after their brightest point, with the dust of our own galaxy taken out. That worked for 33 of the 36. **24 of the 33 were still blue** (at least 0.8 times as much green as red light), three were in between, and six were red. So most of these are not ordinary supernovae. The numbers are in the csv file.
@@ -91,7 +108,7 @@ Red ones are not out of the race. Dust in the galaxy itself makes any flash look
 
 I can't tell for each one. A star torn apart by a giant black hole makes a blue flash that stays blue, and a glow. So does a sleepy black hole that starts to feed. And some rare kinds of supernova do it too. The registered flashes that my search found again are a warning here. Only seven of the 36 have a known class: one torn star, two active cores and **four supernovae**, of rare kinds that shine on their gas for a long time or are extremely bright (two SLSN-II, one IIn, one IIL). If the estimated distances are right, the flashes had true brightnesses between about −17.5 and −22, which covers all three.
 
-The other 29 unregistered ones are in the csv file: 15 weak cases, where the flash rests on few or noisy measurements, and 14 galaxies whose cores look active all the time.
+The other 29 unregistered ones of the 65 are in the csv file: 15 weak cases, where the flash rests on few or noisy measurements, and 14 galaxies whose cores look active all the time.
 
 ## What is not proven
 

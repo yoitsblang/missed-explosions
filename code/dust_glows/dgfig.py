@@ -9,7 +9,7 @@ def best(d):  # significance of the flash: weighted peak over the scatter of the
 def sheet(L,out,nc=4):
     nr=-(-len(L)//nc); H=2.55*nr+.35; F=plt.figure(figsize=(4.1*nc,H))
     for i,d in enumerate(L):
-        r,c=divmod(i,nc); x0=.038+c*.2425; w0=.212; y0=1-(r+1)*2.55/H+.32/H; h1,h2=1.18/H,.80/H
+        r,c=divmod(i,nc); x0=.038*4/nc+c*.97/nc; w0=.848/nc; y0=1-(r+1)*2.55/H+.32/H; h1,h2=1.18/H,.80/H
         B=F.add_axes([x0,y0,w0,h2]); A=F.add_axes([x0,y0+h2+.02/H,w0,h1],sharex=B); n=d['n']; q=lambda t,i0=d['ir']:(yr(t)>i0+2.2)|(yr(t)<i0-1.3); Z=P.ztf(n,15,q)
         for b,col in(('r',Rr),('g',G)):
             if b not in Z: continue
