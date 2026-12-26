@@ -30,7 +30,7 @@ It does miss things. Four of the flashes in the Gaia paper belong to glows I tes
 
 ![Light curves 2](flashes_2.jpg)
 
-*Upper half of each panel: extra visible light, green and red (ZTF). Lower half: extra infrared light at 3.4 (orange) and 4.6 (purple) micrometres (NEOWISE, until August 2024). Dotted line: start of the glow in the Flaires catalogue.*
+*Upper half of each panel: extra visible light, green and red (ZTF). Lower half: extra infrared light at 3.4 (orange) and 4.6 (purple) micrometres (NEOWISE, until August 2024). Dotted line: start of the glow in the Flaires catalogue. Zero is the usual level of the whole galaxy over all quiet years. J030741 has a steady rest that never went out after the flash ([torn_stars](../torn_stars/README.md)); it counts as "quiet" here, so this picture does not show it.*
 
 | Galaxy (ZTF alert name) | Place (J2000, degrees) | Redshift | Flash brightest | Magnitude of the flash | Glow began | Infrared 3.4 µm | Known before |
 |---|---|---|---|---|---|---|---|
@@ -112,7 +112,7 @@ The other 29 unregistered ones of the 65 are in the csv file: 15 weak cases, whe
 
 ## What is not proven
 
-- The light curves used here measure the whole galaxy, so they don't show where in it the flash was. I measured three of the 36 on the original ZTF photos (J105515, J122651 and J162343). There the flash is real and lies within half an arcsecond of the centre.
+- The light curves used here measure the whole galaxy, so they don't show where in it the flash was. I measured four of the 36 on the original ZTF photos (J104820, J105515, J122651 and J162343). There the flash is real and lies within half an arcsecond of the centre.
 - None of these flashes has a spectrum from the time it shone, as far as I know.
 - "Nothing found" means: not in the Transient Name Server within 3″, not in the papers named above, and no paper found in a web and arXiv search (26 December 2026). Many of these galaxies did send ZTF alerts, whose names are given. Nobody seems to have followed them up.
 - I sorted the flashes into clean, weak and active by eye.
