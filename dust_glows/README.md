@@ -81,9 +81,15 @@ It does miss things. Four of the flashes in the Gaia paper belong to glows I tes
 - **J104820.88+282106.6**: slow rise, slow fall, the same in green and red.
 - **J065257.81+564141.7** flared twice and glowed twice. It has [its own page](../flared_twice/README.md).
 
+## Most of them stayed blue
+
+An ordinary supernova turns red fast. A month after its peak a type Ia gives only about a third as much green light as red light. I measured the colour of the clean flashes between 25 and 320 days after their brightest point, with the dust of our own galaxy taken out. That worked for 33 of the 36. **24 of the 33 were still blue** (at least 0.8 times as much green as red light), three were in between, and six were red. So most of these are not ordinary supernovae. The numbers are in the csv file.
+
+Red ones are not out of the race. Dust in the galaxy itself makes any flash look redder, and these galaxies have dust, or there would be no glow.
+
 ## What they are
 
-I can't tell for each one. A star torn apart by a giant black hole does this. So does a sleepy black hole that starts to feed. A supernova in a dusty centre can do it as well, but it rarely makes a glow this strong and long. If the estimated distances are right, the flashes had true brightnesses between about −17.5 and −22, which covers all three.
+I can't tell for each one. A star torn apart by a giant black hole makes a blue flash that stays blue, and a glow. So does a sleepy black hole that starts to feed. And some rare kinds of supernova do it too. The registered flashes that my search found again are a warning here. Only seven of the 36 have a known class: one torn star, two active cores and **four supernovae**, of rare kinds that shine on their gas for a long time or are extremely bright (two SLSN-II, one IIn, one IIL). If the estimated distances are right, the flashes had true brightnesses between about −17.5 and −22, which covers all three.
 
 The other 29 unregistered ones are in the csv file: 15 weak cases, where the flash rests on few or noisy measurements, and 14 galaxies whose cores look active all the time.
 
