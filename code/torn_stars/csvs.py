@@ -1,11 +1,11 @@
 # candidates.csv measurements.csv infrared.csv for the page
 import json,csv,numpy as np,ser; from irs import ir; from cand import sx
 O=json.load(open('off.json')); Z=json.load(open('zlist.json')); T=json.load(open('table.json')); NEW='ZTF21abtykjw ZTF21aceftwp ZTF20abolloq ZTF19aailksu ZTF22abroeku ZTF21aaicbdb ZTF20aahjpsu ZTF21aaekiqw ZTF24aaupreu ZTF24aaqqhno'.split()
-AN='ZTF21acdsrxc ZTF19aarnmmo ZTF22aauudjn ZTF19aaxoxod ZTF21abecozv ZTF20acehnvn ZTF20abaeuwr ZTF21aalvbfs ZTF20acpmkls ZTF22abgnfiy ZTF22aacubpe'.split(); VV='ZTF19aarnmmo ZTF19aalxxmt ZTF19aaxoxod'.split(); GA='ZTF20abluzvg ZTF19aavvvza'.split()
-ORD='ZTF21abtykjw ZTF21acdsrxc ZTF19aarnmmo ZTF22aauudjn ZTF19aaxoxod ZTF21aceftwp ZTF21abecozv ZTF20abolloq ZTF20acehnvn ZTF20abluzvg ZTF19aailksu ZTF20abaeuwr ZTF19aalxxmt'.split(); ORD+=[o for o in Z if o not in ORD]; assert len(ORD)==24==len(set(ORD))
+AN='ZTF19aarnmmo ZTF22aauudjn ZTF19aaxoxod ZTF21abecozv ZTF20acehnvn ZTF20abaeuwr ZTF21aalvbfs ZTF20acpmkls ZTF22abgnfiy ZTF22aacubpe'.split(); VV='ZTF19aarnmmo ZTF19aalxxmt ZTF19aaxoxod'.split(); GA='ZTF20abluzvg ZTF19aavvvza'.split(); YA=['ZTF20acehnvn']
+ORD='ZTF21abtykjw ZTF19aarnmmo ZTF22aauudjn ZTF19aaxoxod ZTF21aceftwp ZTF21abecozv ZTF20abolloq ZTF20acehnvn ZTF20abluzvg ZTF19aailksu ZTF20abaeuwr ZTF19aalxxmt'.split(); ORD+=[o for o in Z if o not in ORD and o!='ZTF21acdsrxc']; assert len(ORD)==23==len(set(ORD))
 D='out/'; w=csv.writer(open(D+'candidates.csv','w',newline='',encoding='utf8')); w.writerow('ztf_object ra_deg dec_deg place_j2000 distance_from_galaxy_centre_arcsec brightest_date_year brightest_green_mag brightest_green_microjansky green_to_red_ratio_at_brightest redshift redshift_kind absolute_mag_green days_above_half_brightness share_left_after_1_year in_earlier_tables'.split())
 for o in ORD:
-    t=T[o]; z=Z[o]; pr='; '.join(n for n,l in(('Anilkumar and others 2026',AN),('van Velzen and others 2024',VV),('Garretson and others 2021',GA)) if o in l) or 'none found'; assert (pr=='none found')==(o in NEW)
+    t=T[o]; z=Z[o]; pr='; '.join(n for n,l in(('Anilkumar and others 2026',AN),('van Velzen and others 2024',VV),('Garretson and others 2021',GA),('Yang and others 2025',YA)) if o in l) or 'none found'; assert (pr=='none found')==(o in NEW)
     w.writerow([o,f"{O[o]['ra']:.6f}",f"{O[o]['dec']:.6f}",sx(O[o]['ra'],O[o]['dec']),O[o]['ps1'][0],t['year'],t['mag'],t['peak'],t.get('T peak g/r',''),z.get('z',''),{'m':'measured','e':'estimated from colours'}.get(z.get('k'),''),t.get('M',''),t['half'] or '',t.get('+1y',''),pr])
 w=csv.writer(open(D+'measurements.csv','w',newline='')); w.writerow(('ztf_object','mjd','filter','extra_light_microjansky','error_microjansky','source')); n=0
 S=dict(anil='Anilkumar and others 2026, averaged',irsa='ZTF public light curves, averaged',fp='own fit to ZTF photos')

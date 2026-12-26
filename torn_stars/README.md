@@ -1,8 +1,8 @@
-# 24 flares that may be stars torn apart by black holes
+# 23 flares that may be stars torn apart by black holes
 
 In the middle of almost every big galaxy sits a giant black hole. Most of them are asleep. If a star comes too close, the black hole pulls it to pieces. The gas falls in, heats up and shines for months or years, right at the centre of the galaxy. Then it goes dark again. Astronomers call this a tidal disruption event. A bit [more than a hundred](https://arxiv.org/abs/2611.21731) are known from visible light.
 
-This page lists 24 flares that look like that, found in the public data of the Zwicky Transient Facility (ZTF). None of them is in the Transient Name Server, the official register of new lights in the sky (26 December 2026). Ten of the 24 I could not find on any list. The others stand in published tables of flares, without a class or with a computed guess. Two of them were listed as possible bright supernovae. The section "Who was first" says which.
+This page lists 23 flares that look like that, found in the public data of the Zwicky Transient Facility (ZTF). None of them is in the Transient Name Server, the official register of new lights in the sky (26 December 2026). Ten of the 23 I could not find on any list. The others stand in published tables of flares, without a class or with a computed guess. Two of them were listed as possible bright supernovae, and one as a black hole that may have switched on. The section "Who was first" says which.
 
 **These are candidates.** To prove a torn star you need a spectrum taken while it shines. Only three of these have one, taken by chance, and those three show a hot glow but cannot settle it alone.
 
@@ -22,7 +22,6 @@ This page lists 24 flares that look like that, found in the public data of the Z
 |---|---|---|---|---|
 | **ZTF19aalxxmt** | 08:01:21.33 +05:01:39.6 | January 2019 | ~3.6 | soft X-rays from spring 2020 on, fading; dust glow |
 | **ZTF21abtykjw** | 02:40:07.07 −11:17:39.4 | between February and July 2021 | ~4.2 | dust glow, four times brighter than before |
-| **ZTF21acdsrxc** | 09:52:17.40 +22:29:25.8 | summer 2021 | 1.1 | dust glow, five times brighter; old quiet galaxy in 2005 |
 | **ZTF19aarnmmo** | 15:07:29.30 +33:34:51.6 | April 2019 | 1.0 | spectra before and during; weak dust glow |
 | **ZTF22aauudjn** | 19:25:09.99 −07:28:15.3 | July 2022 | ? | dust glow, still growing in 2024; elliptical galaxy |
 | **ZTF19aaxoxod** | 01:34:48.20 +30:04:37.3 | spring 2019 | 3.3 | spectrum during the flare |
@@ -44,8 +43,6 @@ This page lists 24 flares that look like that, found in the public data of the Z
 A blue flare, warm dust and soft X-rays that fade are what a torn star should give. Still, 20 photons are few, and there is no spectrum. A star of magnitude 19 stands 5″ from the flare, but stars like that do not give off so many X-rays. The flare is in one published table without a class, and the X-ray source is in eROSITA's public lists. But it is in none of the papers on torn stars from eROSITA that I checked ([1](https://arxiv.org/abs/2508.08389), [2](https://arxiv.org/abs/2504.08424), [3](https://arxiv.org/abs/2501.04208), [4](https://arxiv.org/abs/2512.12480)), nor in the full catalogue of the third. As far as I know, nobody has put the two together before.
 
 **ZTF21abtykjw** was bright when ZTF looked again in summer 2021 and then faded smoothly for three years. Half a year after the start, the infrared light of the galaxy began to climb. In mid-2022 it was four times as strong as in the years before. The colour of the infrared fits dust that was first heated to about 1,900 K, close to the point where dust evaporates, and then cooled to 1,150 K. If the distance is right, the dust alone gave off 1.4 × 10⁵² erg by mid-2024. That is far more than the light of a normal supernova. Nobody seems to have listed this one.
-
-**ZTF21acdsrxc** has the strongest dust glow of all, compared with its galaxy. The infrared light at 4.6 µm rose to five times the old level by spring 2023. The Sloan survey took a spectrum in 2005: an old galaxy with only weak gas lines. The flare was as strong in green as in red light at first. Then the green faded and the red stayed for two years. That could be the red line of hydrogen, but it needs a spectrum. The black hole may also have simply switched on, and a supernova in thick gas is not fully ruled out.
 
 **ZTF19aarnmmo** has spectra from 2004 (Sloan) and from February 2022 (DESI), when the flare was three years old. The second one contains extra smooth blue light, and no lines of glowing gas. By 2025 the blue light was gone. The black hole there has about 100 million times the mass of the Sun, judging by how fast the stars move. That is near the upper limit at which a star like the Sun is still torn apart outside the black hole and not swallowed whole.
 
@@ -91,6 +88,8 @@ I tried that rule on flares whose nature is known:
 
 So the rule misses more than half of the torn stars, and it hardly ever lets a supernova through. But one in twenty of the active cores passes, and there are far more of those. **Passing the rule alone proves little.** That is why I then looked at each one by hand: the infrared colour and history of the galaxy, old spectra, X-ray and radio lists, quasar lists. Three that had passed were dropped because public spectra show a quasar (ZTF21aalyjug, ZTF21aamgrrs) or a broad hydrogen line (ZTF21aaoethb).
 
+**A correction.** The first version of this page (26 December 2026) had a 24th flare: ZTF21acdsrxc, with the strongest dust glow of all. It was already explained. [Qian Yang and others](https://arxiv.org/abs/2408.16183) had found it before (they call it J0952+2229) and took a spectrum in January 2024. It shows broad lines of hydrogen that were not there in 2005: a black hole that switched on and keeps feeding. I had missed their paper. It also shows how easily such a black hole passes for a torn star with the data used here.
+
 ## What is not proven
 
 - No candidate here has a spectrum that names it. Each could also be a black hole that is usually faint and flared up once, and a few could be rare, very bright supernovae.
@@ -104,8 +103,9 @@ So the rule misses more than half of the torn stars, and it hardly ever lets a s
 ## Who was first
 
 - **ZTF** took the pictures and sent the alerts, and the **ALeRCE** broker sorted them. All of these were seen by software on the first night.
-- **[Anilkumar, van Velzen and others (2026)](https://arxiv.org/abs/2607.28510)** list ZTF21acdsrxc, ZTF19aarnmmo, ZTF22aauudjn, ZTF19aaxoxod, ZTF21abecozv, ZTF20acehnvn, ZTF20abaeuwr, ZTF21aalvbfs, ZTF20acpmkls, ZTF22abgnfiy and ZTF22aacubpe among 12,251 flares in galaxy centres. Their program gives a high chance of a torn star to ZTF22aauudjn, ZTF21abecozv, ZTF20abaeuwr, ZTF21aalvbfs, ZTF20acpmkls, ZTF22aacubpe and, less so, ZTF22abgnfiy. They name other flares as their best candidates; those are theirs and are not repeated here.
+- **[Anilkumar, van Velzen and others (2026)](https://arxiv.org/abs/2607.28510)** list ZTF19aarnmmo, ZTF22aauudjn, ZTF19aaxoxod, ZTF21abecozv, ZTF20acehnvn, ZTF20abaeuwr, ZTF21aalvbfs, ZTF20acpmkls, ZTF22abgnfiy and ZTF22aacubpe among 12,251 flares in galaxy centres. Their program gives a high chance of a torn star to ZTF22aauudjn, ZTF21abecozv, ZTF20abaeuwr, ZTF21aalvbfs, ZTF20acpmkls, ZTF22aacubpe and, less so, ZTF22abgnfiy. They name other flares as their best candidates; those are theirs and are not repeated here.
 - **[van Velzen, Stein and others (2024)](https://arxiv.org/abs/2111.09391)** list ZTF19aarnmmo and ZTF19aalxxmt without a class, and ZTF19aaxoxod as an active core.
+- **[Yang and others (2025)](https://arxiv.org/abs/2408.16183)** list ZTF20acehnvn (their J0053+3411) among 653 galaxies whose black hole may have switched on. They took no spectrum of it.
 - **[Garretson and others (2021)](https://arxiv.org/abs/2112.10766)** list ZTF20abluzvg and ZTF19aavvvza as possible superluminous supernovae.
 - The other ten I found on no list: ZTF21abtykjw, ZTF21aceftwp, ZTF20abolloq, ZTF19aailksu, ZTF22abroeku, ZTF21aaicbdb, ZTF20aahjpsu, ZTF21aaekiqw, ZTF24aaupreu and ZTF24aaqqhno.
 
@@ -115,4 +115,4 @@ If you know of an earlier report of one of these, please open an issue and I wil
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
 
-Data: public ZTF light curves and photos (IRSA), light curves of Anilkumar and others 2026 ([Zenodo](https://doi.org/10.5281/zenodo.21628415), CC BY 4.0, averaged over ten days here), ALeRCE, NEOWISE and AllWISE (IRSA), eROSITA-DE DR1 and DR2 (Merloni and others 2024, Ramos-Ceja and others 2026), DESI DR1, SDSS, Pan-STARRS1, Legacy Surveys / D. Lang (Perimeter Institute). Lists checked: Transient Name Server, Milliquas, VSX, 4XMM, Chandra Source Catalog, Swift, ROSAT, eROSITA (first and second catalogue; they cover only half the sky, and four of the 24), FIRST, NVSS, VLASS, RACS, LoTSS.
+Data: public ZTF light curves and photos (IRSA), light curves of Anilkumar and others 2026 ([Zenodo](https://doi.org/10.5281/zenodo.21628415), CC BY 4.0, averaged over ten days here), ALeRCE, NEOWISE and AllWISE (IRSA), eROSITA-DE DR1 and DR2 (Merloni and others 2024, Ramos-Ceja and others 2026), DESI DR1, SDSS, Pan-STARRS1, Legacy Surveys / D. Lang (Perimeter Institute). Lists checked: Transient Name Server, Milliquas, VSX, 4XMM, Chandra Source Catalog, Swift, ROSAT, eROSITA (first and second catalogue; they cover only half the sky, and four of the 23), FIRST, NVSS, VLASS, RACS, LoTSS.
