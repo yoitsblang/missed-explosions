@@ -1,32 +1,180 @@
-ztf_object,ra_deg,dec_deg,missing_light_mag,behaviour,why_not_in_the_list
-ZTF18aaxtcai,231.357456,2.259526,18.37,gone,no galaxy in the picture
-ZTF18aaltdmh,243.698101,66.331562,19.09,fades,"not clear which galaxy, if any"
-ZTF18abaaobw,322.749549,27.405994,19.2,fades,no galaxy in the picture
-ZTF18abcxjgf,338.157817,16.840935,19.21,fades,"SIMBAD lists it as a candidate long-period variable (ZTF J223237.87+165027.2), probably because a program took the fading for a slow period"
-ZTF18aaymjak,280.305673,30.498509,19.45,gone,no galaxy of sufficient size at the spot in the catalogue
-ZTF18abpenwu,15.278699,-3.351698,19.95,gone,galaxy fainter than magnitude 21
-ZTF18acwvxug,122.657892,-5.757591,19.97,fades,picture in one colour only
-ZTF19aaaphdz,191.789308,-12.103067,19.97,gone,galaxy fainter than magnitude 21
-ZTF18ablqkla,250.333171,8.90622,20.09,fades,a red star at the spot
-ZTF18abolmti,12.7404,37.650929,20.12,fades,galaxy too faint to be sure
-ZTF18abwybkq,11.585424,-20.547431,20.16,gone,galaxy fainter than magnitude 21
-ZTF20aageuxj,137.487109,-17.623739,20.17,gone,no galaxy in the picture
-ZTF18aarpjji,251.846294,41.820508,20.18,gone,no galaxy in the picture
-ZTF18acclacc,71.421285,-11.516471,20.2,gone,outside the nearest galaxy
-ZTF18aaqkwnq,191.594485,56.62849,20.2,fades,galaxy fainter than magnitude 21
-ZTF18abycjpk,27.517234,43.732825,20.23,fades,no clear galaxy
-ZTF18acaqmqu,309.811113,13.555201,20.28,gone,outside the nearest galaxy
-ZTF18aasbpnn,228.811769,56.51461,20.29,fades,galaxy fainter than magnitude 21
-ZTF20acbqmet,7.627534,-20.438354,20.29,fades,no galaxy of sufficient size at the spot in the catalogue
-ZTF18acaxfoj,288.404802,42.727629,20.32,fades,"crowded, galaxy not clear"
-ZTF19aaakdtw,72.200799,-3.350355,20.32,gone,"a blue star-like point at the spot, no galaxy"
-ZTF19aaagmqe,26.287798,30.76749,20.34,gone,a star-like point at the spot
-ZTF18acvryra,77.459758,8.616808,20.39,gone,galaxy too faint to be sure
-ZTF18aahjfau,203.157531,51.375733,20.4,fades,the neighbour may be a star
-ZTF18aaqdqdq,175.711431,31.914333,20.45,gone,galaxy fainter than magnitude 21
-ZTF18abtjaqq,325.583951,14.166913,20.52,fades,galaxy fainter than magnitude 21
-ZTF18abtujff,273.295391,35.407919,20.6,fades,galaxy fainter than magnitude 21
-ZTF19acmshsn,58.988667,26.881785,20.68,gone,no galaxy of sufficient size at the spot in the catalogue
-ZTF18accmpao,103.655576,61.084876,20.68,fades,galaxy fainter than magnitude 21
-ZTF19abpfogr,17.451033,-6.022568,20.71,gone,no galaxy of sufficient size at the spot in the catalogue
-ZTF18abmoipq,22.462436,35.580045,20.71,fades,galaxy too faint to be sure
+ztf_object,ra_deg,dec_deg,missing_light_mag,behaviour,photo_test,why_not_in_the_list
+ZTF18acussdv,222.114219,0.201326,18.18,fades,dot,already published as F1 (filed_as_stars)
+ZTF18aaxtcai,231.357456,2.259526,18.37,gone,dot,no galaxy in the picture
+ZTF18aaqiogf,290.779539,48.371596,18.69,fades,dot,dwarf nova (VSX)
+ZTF18aaltdmh,243.698101,66.331562,19.09,fades,weak,"not clear which galaxy, if any"
+ZTF18acvwaie,180.205029,-1.250341,19.11,gaia,no pictures,no photos to compare
+ZTF18abmwpyk,354.87621,20.17955,19.16,depth,dot,two star-like objects beside the spot
+ZTF18abaaobw,322.749549,27.405994,19.2,fades,dot,no galaxy in the picture
+ZTF18abcxjgf,338.157817,16.840935,19.21,fades,dot,"SIMBAD lists it as a candidate long-period variable (ZTF J223237.87+165027.2), probably because a program took the fading for a slow period"
+ZTF18aavrkzx,105.685811,47.96241,19.21,gaia,not done,no photos to compare
+ZTF18acwxurk,146.131113,-18.054882,19.39,gaia,weak,the dot on the photos is weak
+ZTF18accnpns,156.903995,69.647033,19.42,gaia,not done,no photos to compare
+ZTF19aaagxyw,23.258665,-12.780689,19.45,gaia,not done,no photos to compare
+ZTF18aaymjak,280.305673,30.498509,19.45,gone,dot,"no galaxy seen, close to the Milky Way"
+ZTF18abflhtt,320.223598,13.288003,19.46,gaia,dot,lit up again in autumn 2020
+ZTF18aaxmnps,234.481344,27.825401,19.62,gaia,weak,the dot on the photos is weak
+ZTF20aaxyrey,305.575835,1.26051,19.71,depth,odd,ghost of a bright star
+ZTF18abcpojr,239.758411,13.906656,19.72,depth,weak,the dot on the photos is weak
+ZTF19aadaeqs,254.964424,-3.937568,19.74,fades,odd,the difference of the photos is not clean
+ZTF19aanymsx,286.915538,67.753673,19.77,fades,dot,keeps varying: active core
+ZTF18aaozcto,253.902387,44.847498,19.77,fades,dot,active core (Milliquas)
+ZTF19abbxssj,325.338457,-25.587398,19.77,depth,dot,glare of a very bright object
+ZTF18aambods,201.299018,57.678334,19.81,fades,dot,already published as F40 (filed_as_stars)
+ZTF19abfqmek,349.228173,22.683284,19.84,depth,odd,ghost of a bright star
+ZTF18abtwngb,343.707783,20.645869,19.87,fades,dot,already published as F8 (filed_as_stars)
+ZTF18aaybzsm,254.891677,40.725353,19.87,fades,dot,infrared colour of an active core
+ZTF19aaaopno,151.002729,0.574107,19.89,depth,weak,the dot on the photos is weak
+ZTF18abtyrdn,3.870336,15.588119,19.91,gaia,not done,no photos to compare
+ZTF19abdcamt,7.485771,39.917317,19.93,gaia,dot,"stayed bright for more than a year: very slow supernova, torn star or active core"
+ZTF18aajtfqc,258.908326,69.24083,19.94,depth,dot,"compact bright core, perhaps active"
+ZTF19aavykrl,191.268625,-7.807588,19.94,depth,odd,the difference of the photos is not clean
+ZTF18abpenwu,15.278699,-3.351698,19.95,gone,dot,galaxy fainter than magnitude 21
+ZTF20aapmbht,183.768828,-9.309007,19.95,gaia,no pictures,no photos to compare
+ZTF18aasgvdh,223.713238,47.451065,19.96,fades,weak,the dot on the photos is weak
+ZTF18aazhqrh,198.573693,70.736447,19.96,fades,weak,the dot on the photos is weak
+ZTF20aahufsn,77.978959,-12.56039,19.96,depth,odd,ghost of a bright star
+ZTF18acwvxug,122.657892,-5.757591,19.97,fades,dot,picture in one colour only
+ZTF19aaaphdz,191.789308,-12.103067,19.97,gone,dot,galaxy fainter than magnitude 21
+ZTF18aamgitn,221.400941,61.425683,19.98,gaia,not done,no photos to compare
+ZTF19acekhgu,95.524244,-18.365395,19.98,fades,dot,no galaxy of sufficient size at the spot in the catalogue
+ZTF18abtpmjw,334.112502,16.029467,19.99,depth,weak,the dot on the photos is weak
+ZTF19abgfvrk,13.438904,36.97755,20.0,depth,odd,ghost of a bright star
+ZTF19abndguh,347.239409,22.728444,20.0,depth,odd,ghost of a bright star
+ZTF18aaxrxcp,247.162865,45.351709,20.02,fades,dot,active core (Milliquas)
+ZTF18aauoxde,237.57181,41.650647,20.02,fades,dot,infrared colour of an active core
+ZTF19abyfbzv,260.295186,1.479807,20.02,depth,odd,ghost of a bright star
+ZTF18acwvdbg,63.588277,-18.194945,20.02,depth,odd,the difference of the photos is not clean
+ZTF19ablobgl,3.185218,44.318186,20.03,depth,odd,ghost of a bright star
+ZTF18abxhfqy,43.519176,11.005823,20.04,depth,dot,later measurements scatter too much
+ZTF19acpjnlq,95.259619,-19.568929,20.05,gaia,dot,no galaxy of sufficient size at the spot in the catalogue
+ZTF18acbzvyb,178.816312,65.185991,20.08,depth,dot,point-like object at the spot
+ZTF19abdzbmo,4.963927,44.017429,20.08,depth,dot elsewhere,ghost of a bright star
+ZTF18ablqkla,250.333171,8.90622,20.09,fades,dot,a red star at the spot
+ZTF20abhtimo,295.704285,-24.64585,20.09,gaia,no pictures,no photos to compare
+ZTF20aapoefp,194.922432,-9.629378,20.1,depth,weak,the dot on the photos is weak
+ZTF19aabidyr,81.413904,80.23475,20.11,gaia,dot,no galaxy of sufficient size at the spot in the catalogue
+ZTF18abolmti,12.7404,37.650929,20.12,fades,dot,galaxy too faint to be sure
+ZTF18aaxrwnu,223.853109,38.090813,20.12,fades,dot,infrared colour of an active core
+ZTF18aazhdtd,173.234811,65.831635,20.14,depth,dot,already published as F34 (filed_as_stars)
+ZTF18aamnwol,257.610061,27.769936,20.15,fades,weak,the dot on the photos is weak
+ZTF19aaokmux,219.364335,45.923632,20.15,fades,dot,active core (Milliquas)
+ZTF19ablvjhd,310.691589,22.938105,20.15,depth,odd,ghost of a bright star
+ZTF18abjhzyc,4.361746,44.09796,20.16,fades,dot,infrared colour of an active core
+ZTF19adakgcw,231.167365,67.175311,20.16,fades,odd,the difference of the photos is not clean
+ZTF18abwybkq,11.585424,-20.547431,20.16,gone,dot,galaxy fainter than magnitude 21
+ZTF18aahjmat,229.717006,51.166198,20.17,fades,weak,the dot on the photos is weak
+ZTF20aageuxj,137.487109,-17.623739,20.17,gone,dot,no galaxy in the picture
+ZTF18aarpjji,251.846294,41.820508,20.18,gone,dot,no galaxy in the picture
+ZTF18abtvsdj,324.439417,25.265287,20.18,depth,odd,the difference of the photos is not clean
+ZTF18acujxbm,81.561391,8.273718,20.18,depth,dot,"bright stars near by, faint galaxy"
+ZTF18abvkssi,28.429016,51.357277,20.19,depth,dot elsewhere,ghost of a bright star
+ZTF18acclacc,71.421285,-11.516471,20.2,gone,dot,outside the nearest galaxy
+ZTF18abfnvaq,268.878989,71.40129,20.2,gaia,not done,no photos to compare
+ZTF18aaqkwnq,191.594485,56.62849,20.2,fades,dot,already published as F66 (filed_as_stars)
+ZTF18aavnnus,235.444429,55.151636,20.21,fades,weak,the dot on the photos is weak
+ZTF18abvhtwu,291.775209,59.230885,20.22,fades,dot,infrared colour of an active core
+ZTF18abycjpk,27.517234,43.732825,20.23,fades,dot,no clear galaxy
+ZTF19abpkhln,16.032585,37.572104,20.23,depth,odd,ghost of a bright star
+ZTF18aavicme,232.812687,32.566362,20.25,fades,weak,the dot on the photos is weak
+ZTF19aainurr,31.656645,23.616949,20.25,gaia,dot elsewhere,the dot on the photos is not at the spot
+ZTF18acnnzny,168.645123,58.734271,20.25,gaia,dot,lit up again later: probably an active core
+ZTF18aanoala,266.807831,24.887458,20.26,fades,dot,already published as F64 (filed_as_stars)
+ZTF18acxfuyd,217.035801,8.049743,20.26,depth,dot,very faint object at the spot
+ZTF19abttccx,53.6866,10.210697,20.27,gaia,dot,no galaxy of sufficient size at the spot in the catalogue
+ZTF19aapwfmi,265.457696,49.095612,20.27,fades,weak,the dot on the photos is weak
+ZTF18aaltwwe,242.622089,48.054132,20.27,fades,odd,the difference of the photos is not clean
+ZTF19aboclaq,15.690557,37.724034,20.27,depth,odd,ghost of a bright star
+ZTF19abixywb,303.253699,-17.611805,20.27,depth,weak,the dot on the photos is weak
+ZTF19aavjlho,241.273228,22.713151,20.27,depth,odd,ghost of a bright star
+ZTF18acaqmqu,309.811113,13.555201,20.28,gone,dot,outside the nearest galaxy
+ZTF18aczuxew,74.591674,5.97769,20.28,depth,dot,point-like object at the spot
+ZTF18aasjqnx,279.052071,37.662237,20.29,fades,dot,already published as F49 (filed_as_stars)
+ZTF18aasbpnn,228.811769,56.51461,20.29,fades,dot,galaxy fainter than magnitude 21
+ZTF20acbqmet,7.627534,-20.438354,20.29,fades,not done,no photos to compare
+ZTF18aavsufl,212.581309,61.175126,20.29,depth,weak,the dot on the photos is weak
+ZTF19abtskiy,49.761785,1.827351,20.29,depth,dot,"compact object, star or galaxy unclear"
+ZTF19aasckyb,249.51221,42.904457,20.3,gaia,dot,infrared colour of an active core
+ZTF19abriruo,4.292161,44.363564,20.3,depth,odd,ghost of a bright star
+ZTF19abpnkri,338.221192,23.686116,20.3,depth,odd,ghost of a bright star
+ZTF19abeczlj,311.804289,5.475487,20.31,gaia,dot,infrared colour of an active core
+ZTF19abajtqn,339.971786,22.474899,20.31,depth,weak,ghost of a bright star
+ZTF18acaxfoj,288.404802,42.727629,20.32,fades,dot,"crowded, galaxy not clear"
+ZTF19aaakdtw,72.200799,-3.350355,20.32,gone,dot,"a blue star-like point at the spot, no galaxy"
+ZTF19aacrnug,65.575352,7.01607,20.33,depth,dot,galaxy fainter than magnitude 21
+ZTF19aawtdzn,17.462377,45.105152,20.33,depth,dot,no galaxy of sufficient size at the spot in the catalogue
+ZTF18abdinhc,217.516765,24.507009,20.33,depth,dot,very faint object at the spot
+ZTF19actbdhs,26.631837,51.307043,20.33,depth,odd,ghost of a bright star
+ZTF19aaptdwo,261.180162,8.379203,20.33,depth,odd,ghost of a bright star
+ZTF19aaagmqe,26.287798,30.76749,20.34,gone,dot,a star-like point at the spot
+ZTF19abydehy,43.499631,25.376087,20.34,depth,dot,very faint object at the spot
+ZTF18aamijuk,275.695656,49.220478,20.34,depth,dot,already published as F6 (filed_as_stars)
+ZTF19acazpxc,31.461123,-1.854198,20.34,depth,dot,infrared colour of an active core
+ZTF18aajdimg,242.680296,44.178857,20.35,fades,dot,active core (Milliquas)
+ZTF18aayhlaf,289.708907,44.124172,20.36,depth,odd,ghost of a bright star
+ZTF19abirbhy,9.096092,36.506896,20.37,fades,dot,no galaxy of sufficient size at the spot in the catalogue
+ZTF19abbyafi,24.440393,44.077188,20.38,depth,odd,ghost of a bright star
+ZTF19aashwys,256.340214,15.222574,20.39,gaia,not done,no photos to compare
+ZTF20abobpdo,279.038373,76.097291,20.39,gaia,dot,no galaxy of sufficient size at the spot in the catalogue
+ZTF18acvryra,77.459758,8.616808,20.39,gone,dot,galaxy too faint to be sure
+ZTF18aahjfau,203.157531,51.375733,20.4,fades,dot,the neighbour may be a star
+ZTF19abbwzqm,317.522472,22.491778,20.4,depth,odd,ghost of a bright star
+ZTF18abtjaku,325.490766,9.332881,20.41,gaia,dot,already published as F58 (filed_as_stars)
+ZTF18abklqti,253.958932,50.113072,20.41,fades,weak,the dot on the photos is weak
+ZTF19aaajsbb,86.470625,64.545857,20.42,gaia,dot,no galaxy of sufficient size at the spot in the catalogue
+ZTF19abxsrsp,3.703449,29.691791,20.42,depth,odd,ghost of a bright star
+ZTF19acttpum,12.745017,37.004141,20.42,depth,odd,ghost of a bright star
+ZTF19aaxicvc,3.568216,44.707655,20.42,depth,odd,ghost of a bright star
+ZTF20aabjmze,124.935134,-2.877129,20.43,gaia,dot,infrared colour of an active core
+ZTF20aadzcdu,197.406247,34.549185,20.43,gaia,dot,infrared colour of an active core
+ZTF19abfifrh,34.901558,23.568085,20.43,depth,dot,"compact object, star or galaxy unclear"
+ZTF18abmnard,344.697315,25.427417,20.43,depth,dot,"compact object, star or galaxy unclear"
+ZTF20aajcpyk,204.465347,31.732055,20.44,gaia,weak,the dot on the photos is weak
+ZTF18aaqdqdq,175.711431,31.914333,20.45,gone,dot,galaxy fainter than magnitude 21
+ZTF18acaxbsp,270.196481,23.935952,20.46,gaia,odd,the difference of the photos is not clean
+ZTF18aatbvlg,232.854031,34.688988,20.46,fades,weak,the dot on the photos is weak
+ZTF20aboekxt,358.256514,-3.568844,20.46,depth,dot,"compact object, star or galaxy unclear"
+ZTF19ablqyuc,65.006037,75.99541,20.46,depth,odd,star-like object beside the spot
+ZTF19aanxots,244.995547,29.982439,20.47,gaia,weak,the dot on the photos is weak
+ZTF19aavaqtv,269.766071,32.608765,20.48,fades,dot,infrared colour of an active core
+ZTF19abpasss,57.542371,-2.456603,20.48,depth,weak,the dot on the photos is weak
+ZTF19aavsada,251.678756,1.000159,20.48,depth,odd,ghost of a bright star
+ZTF18abuzbyo,266.668781,43.65377,20.5,fades,weak,the dot on the photos is weak
+ZTF19aanpany,209.631644,64.874689,20.5,gone,weak,the dot on the photos is weak
+ZTF18abtjaqq,325.583951,14.166913,20.52,fades,dot,galaxy fainter than magnitude 21
+ZTF18acnogiy,158.640786,39.585625,20.54,gaia,no pictures,no photos to compare
+ZTF19aasdgzz,255.596727,32.525023,20.54,fades,dot,active core (Milliquas)
+ZTF18aceaurd,30.763341,-9.012514,20.54,depth,dot,galaxy fainter than magnitude 21
+ZTF19accouvv,3.950264,45.535104,20.55,depth,odd,ghost of a bright star
+ZTF18aazcggj,259.132003,33.033663,20.56,fades,weak,the dot on the photos is weak
+ZTF18abvayhp,288.416801,43.217804,20.56,depth,weak,faint object next to a star
+ZTF18abtqiuk,15.259773,23.362456,20.56,depth,dot,"very faint object at the spot, no clear galaxy"
+ZTF18abbwgtu,260.954995,20.2702,20.56,depth,odd,"compact object, star or galaxy unclear"
+ZTF18abbmrjm,284.817366,58.816936,20.59,fades,dot,galaxy fainter than magnitude 21
+ZTF20aclxoia,339.465977,5.344092,20.59,depth,weak,point-like object at the spot
+ZTF18abguszj,236.155191,30.481204,20.59,depth,weak,the dot on the photos is weak
+ZTF18abtujff,273.295391,35.407919,20.6,fades,dot,galaxy fainter than magnitude 21
+ZTF19abbxxto,337.481901,2.242135,20.6,depth,weak,the dot on the photos is weak
+ZTF18aaqqntj,188.807859,40.65136,20.62,depth,weak,glare of a very bright star
+ZTF19aagwuep,25.276241,40.901153,20.63,depth,dot,very faint object at the spot
+ZTF19abrrldc,327.182194,22.880588,20.63,depth,odd,ghost of a bright star
+ZTF19ablqpjw,24.048717,8.005066,20.64,gaia,dot elsewhere,the dot on the photos is not at the spot
+ZTF18acatzfx,329.589454,24.578673,20.65,depth,weak,the dot on the photos is weak
+ZTF19abfzgds,13.647804,37.361683,20.66,depth,odd,ghost of a bright star
+ZTF19acmshsn,58.988667,26.881785,20.68,gone,dot,no galaxy of sufficient size at the spot in the catalogue
+ZTF18accmpao,103.655576,61.084876,20.68,fades,dot,galaxy fainter than magnitude 21
+ZTF19aagwcsl,51.348929,17.858152,20.68,depth,dot,very faint object beside the spot
+ZTF20aboseip,32.880343,23.431324,20.7,gaia,weak,the dot on the photos is weak
+ZTF20aaowqbn,180.161914,22.078,20.7,gaia,no pictures,no photos to compare
+ZTF19aaefiib,46.658851,15.773602,20.7,depth,dot,very faint object at the spot
+ZTF19abpfogr,17.451033,-6.022568,20.71,gone,dot,no galaxy of sufficient size at the spot in the catalogue
+ZTF18abmoipq,22.462436,35.580045,20.71,fades,dot,galaxy too faint to be sure
+ZTF19aasbmjf,216.520114,46.023224,20.74,gaia,no pictures,no photos to compare
+ZTF20aczfshz,132.426894,3.174273,20.74,gaia,weak,the dot on the photos is weak
+ZTF19aboztlf,343.183012,20.02571,20.74,depth,dot,very faint object beside the spot
+ZTF20accqrsi,11.076627,-4.271103,20.79,gaia,dot,infrared colour of an active core
+ZTF19aalesrg,233.679724,73.675427,20.83,depth,dot,point-like object at the spot
+ZTF19aadehiz,180.122224,35.043527,20.85,gaia,no pictures,no photos to compare
+ZTF20abntsyj,337.047705,12.107789,20.85,gaia,dot,infrared colour of an active core
+ZTF20abwtqbv,30.85315,39.85707,20.95,gaia,weak,the dot on the photos is weak
+ZTF20aboktzd,13.663107,5.679471,21.01,depth,weak,very faint object at the spot
