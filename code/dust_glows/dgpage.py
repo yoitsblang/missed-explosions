@@ -27,7 +27,7 @@ I checked 297 of these glows, from about 2018 on, in the public light curves of 
 
 - The **glows** are not mine. They come from the catalogue *Flaires* by [Necker and others 2025](https://doi.org/10.1051/0004-6361/202451340), 823 infrared flares found with the NEOWISE satellite.
 - The **question** is not mine either. On 7 December 2026 [Majumdar, Wyrzykowski and Gromadzki](https://arxiv.org/abs/2612.10806) published "Optically dark or optically missed?". They used the new Gaia data, which run from 2014 to early 2020, and found flashes for 19 of 87 glows that had none on record. That is about one in five, and they say it is a lower limit. I had not seen their paper when I did this search. Theirs has better positions, colours and even spectra.
-- **What is new here:** another telescope, later years (the glows I found flashes for began between late 2017 and 2021, plus a few later ones) and more galaxies. One clean flash is on both lists, J153653.09+315115.6. For the unreported glows I get 65 of 255, one in four, which fits their number.
+- **What is new here:** another telescope, later years (the glows with a flash began between late 2017 and mid-2021) and more galaxies. One clean flash is on both lists, J153653.09+315115.6. For the unreported glows I get 65 of 255, one in four, which fits their number.
 - Some flashes were in tables of ZTF flares before, without the glow or without a class: [van Velzen and others 2024](https://arxiv.org/abs/2111.09391) and [Anilkumar and others 2026](https://arxiv.org/abs/2607.28510). The table says which.
 
 ## Do the flashes belong to the glows?
