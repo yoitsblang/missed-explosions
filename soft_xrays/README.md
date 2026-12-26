@@ -52,7 +52,7 @@ For most galaxies there is no photo from the right months. These switched on so 
 | Galaxy | Place (degrees) | Counts, first scan → next two | Chance if steady | Redshift | Remark |
 |---|---|---|---|---|---|
 | J0515 | 78.8746 −62.0413 | 0 → 96 | below 1 in a million | 0.12 (est.) | flagged by the eROSITA team in March 2021 (eRASSt J051530−620230). Swift looked on 13 March 2021 for 31 minutes and saw no soft X-rays, so they had faded or flicker. 8° from the Large Magellanic Cloud: a white dwarf there is possible too |
-| J0501 | 75.4736 −29.7901 | 0 → 69 | 1 in 800 | 0.21 (est.) | |
+| **J0501** | 75.4736 −29.7901 | 0 → 69 | 1 in 800 | 0.21 (est.) | **dark in 2005:** Swift happened to look here for 2.7 hours in August 2005 and caught 2 photons, about what the background gives. With the brightness of 2020 and 2021 it would have been about 50 |
 | J2049 | 312.4507 −45.2154 | 0 → 65 | 1 in 250 | 0.095 (est.) | normal light in June 2020 and June 2021 (SkyMapper); the X-rays come from 2.4″ beside the centre, so something else is possible |
 
 Among 62 steady galaxies, chance alone would give less than one such case.
