@@ -58,6 +58,8 @@ Quasars are so far away that they do not move. In ZTF's alerts they do: a little
 
 Why? ZTF finds its way by the stars. Its [handbook](https://irsa.ipac.caltech.edu/data/ZTF/docs/ztf_explanatory_supplement.pdf) (section 6.5.1) and the [paper on its data](https://arxiv.org/abs/1902.01872) (section 3.5.1) say which star list it uses: the first one from Gaia, published in 2016, in fixed tables, one for each quarter of each field. That list has the places of the stars in the year 2015, but for almost all of them no motion. The real stars move on, mostly because the Sun itself travels through the Milky Way. ZTF lays the old map over the new picture, and things that stand still seem to slide backwards.
 
+**A second witness: asteroids.** ZTF also reports positions of asteroids, and their orbits are known to a few thousandths of an arcsecond. In an [earlier project](https://github.com/yoitsblang/asteroid-finds/tree/main/atlas-star-motion) about the ATLAS telescopes, which make the same mistake, I had measured how old the star places of many telescopes are. For ZTF it came out as 5.4 ± 0.6 years in 2019, 7.0 ± 0.2 in 2021, 7.3 ± 0.4 in 2022 and 10.4 ± 1.1 in 2025. That fits a map of 2015, with nothing in common between the two tests except the camera.
+
 The cure is simple: use a newer Gaia list and move each star to the day of the picture.
 
 It is little: about 0.05″ by now. But it grows every year, and next to a bright core it is multiplied, just like the pull, because the old comparison picture no longer fits exactly on the new one. The numbers are in [drift.csv](drift.csv).
@@ -71,7 +73,7 @@ It is little: about 0.05″ by now. But it grows every year, and next to a brigh
 ## What I did not check
 
 - I have not asked the ZTF team. They may know both effects. The handbook, the data paper and the notes for users of ZTF's photometry do not mention them for alert positions.
-- If the map is from 2015, the slide should have started in 2015. My numbers say 2018.0 ± 0.7, the start of ZTF. I cannot explain that. Perhaps the tables were renewed once: the paper mentions such a plan.
+- If the map is from 2015, the slide should have started in 2015. The asteroids say so, but the quasars say 2018.0 ± 0.7, the start of ZTF. I cannot explain that. The speed of the slide does not depend on it.
 - The part of the slide that is multiplied next to bright cores seems to start later still, around 2021. I cannot explain that either.
 - I did not test whether the brightness of faint flares on bright cores is also changed. Lacroix and others say that it is.
 
