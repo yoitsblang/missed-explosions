@@ -2,7 +2,7 @@
 
 The Vera C. Rubin Observatory in Chile sends out public alerts about everything that changes in its pictures. On 27 December 2026 I went through them for new lights that nobody had reported, and Brandon Lang reported 37 to the official register (the Transient Name Server). **36 of them got a new name through these reports.** One, AT 2026arqw, had been named through someone else's report shortly before.
 
-They are **probable supernovae**. None has a spectrum, so the type of every one is unknown.
+All 37 were in the public files of the register the same evening. They are **probable supernovae**. None has a spectrum, so the type of every one is unknown.
 
 ![Six of them, before and now](before_and_now.png)
 
