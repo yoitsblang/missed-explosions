@@ -29,6 +29,12 @@ The first line of the table on the main page (TIC 462580814, 1 January) can hard
 
 [score.py](score.py) stays and its result will be shown, but the count that matters will come from [score2.py](../calculated_eclipses/score2.py). The reasons and the rules are in the [corrections to the calculated eclipses](../calculated_eclipses/CORRECTIONS.md). In invented skies the old program says "failure" in 12 of 12 cases when all dates are right but the eclipses are a third shallower than listed; the new one in 7 of 40. With wrong nights or no eclipses the new one says "failure" in 40 of 40.
 
+## Lists I had not named (added 27 December 2026, 10:38 ET)
+
+- **19 of the 31 stars are in the unvetted list of about 900,000 TESS stars** in which a neural network saw something like an eclipse (Kostov and others, [2025](https://arxiv.org/abs/2506.05631)). It gives no dates and no periods, so it does not report a second eclipse. But it was there before Snowstar38 and me. Of 44 random stars of similar brightness 4 are in it.
+- **TIC 273934002 is a known variable star:** ASASSN-V J054631.49+465315.8 in VSX (semiregular, 25.3 days) and an RS CVn star with 25.5 days in the ZTF list of Chen and others (2020). I had marked it as doubtful because it is restless; this is the reason. Its forecast deserves little trust.
+- **TIC 462580814** is in VSX as a variable of unknown type with 0.024 days.
+
 ## Smaller mistakes
 
 - Gemini's collection has 7,740 rows (7,698 stars), not 7,762.

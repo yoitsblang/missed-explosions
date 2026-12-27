@@ -1,3 +1,4 @@
+# WARNING: takes a database fault of the server (STDB_ERR) for "not listed". Use viz.py instead. Kept as it was used.
 import sys,urllib.request,time,re,json
 from geo import *
 def vs(ra,dec,r=10,src='B/vsx/vsx',out='Name,Type,Period,max,min,_r'):

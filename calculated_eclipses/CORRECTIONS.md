@@ -34,7 +34,7 @@ The forecast begins on 1 January 2027, so it skipped two eclipses in the last da
 - **KIC 6422170 (2104506319750392576) was known.** It is in the Kepler catalogue of eclipsing pairs (Kirk and others 2016, period 624.312 days; here 624.321). I had only seen its entry in VSX.
 - **510272901092460416** has no entry in VSX. The one I gave belongs to a neighbour 7.5 arcseconds away.
 - **2971999106910486144** and **1634945894691822208** are in VSX as rotating stars (the second is Snowstar38's find anyway). I had not looked up 13 of the 90 stars there; now all are done.
-- So the count is: 29 stars reported before as eclipsing, 3 in VSX as something else, and still 58 for which I found no earlier report.
+- So the count is: 29 stars reported before as eclipsing, 3 in VSX as something else, and still 58 for which I found no earlier report. *(Later the same day: 47, see the next section.)*
 - **Grades:** 50 stars have grade A, 35 B and 5 C, not 48 and 37.
 - **"Gaia's dates are honest"** was too kind. I had made Gaia's errors 1.25 times larger beforehand and did not say so. Without that the spread is 1.4 times the error, so Gaia's errors are about 40 % too small for these dates. Also, only stars near Gaia's date could be found at all, so the real spread may be larger still.
 - **The control group:** at tilts of 70 to 80 degrees an eclipse is very unlikely, not impossible (a giant star on a very stretched orbit could still be touched). None was seen.
@@ -42,6 +42,18 @@ The forecast begins on 1 January 2027, so it skipped two eclipses in the last da
 - The positions are for the middle of 2017, not 2016.
 - **Two stars are on both pages:** TIC 267572770 (2133995737002385024; in both forecasts) and TIC 306012617 (1746995441051126528).
 - Five stars have two kinds of eclipse, each with its own fitted period. The two periods agree within their errors but should be one and the same.
+
+## A list I had not asked (added 27 December 2026, 10:38 ET)
+
+Kostov and others ([2025, TESS Ten Thousand Catalog](https://arxiv.org/abs/2506.05631)) published, besides 10,001 checked eclipsing pairs, a list of about 900,000 stars in which a neural network saw something like an eclipse in the TESS data. They call it unvetted; it gives no dates and no periods. None of my stars is among the 10,001. But **30 of my 90 stars are in the long list, and for 11 of them I had written that I found no earlier report.** That sentence was wrong for them.
+
+What does the list mean? I asked it for 44 other stars of the same brightness, half a degree away: 4 are in it, 9 %. Of mine it is 33 %. So for most of these stars the network probably did notice an eclipse in TESS. What it does not have is the date of the next one. The 11 stars, with their TESS numbers:
+
+1305071584358298112 (TIC 219747128), 1664028870598967424 (TIC 142413710), 1928636857906030080 (TIC 346337838), 2007978785210583680 (TIC 415741147), 2009653959883451392 (TIC 427164030), 2059362777514523520 (TIC 87675065), 2084097562880779648 (TIC 416966938), 2169984676734118272 (TIC 365214925), 383736571777485312 (TIC 440049306), 4569302941851898880 (TIC 43330575), 918795969651067136 (TIC 39021156).
+
+**The count is now:** 29 stars reported before as eclipsing, 3 in VSX as something else, 11 in this unvetted list only, and 47 for which I found no earlier report.
+
+**How I missed it, and a fault in my check.** I had not asked this list for these stars at all. And when I did, I found that the catalogue server (the VizieR copy at Harvard) sometimes sends an empty answer because its database is down, and my program [vsx.py](../code/calculated_eclipses/vsx.py) took that for "not listed". So I asked again for all 90 stars, in VSX (two servers), Kostov's two tables, the ZTF list of Chen and others (2020) and Gaia's list of eclipsing pairs, with a program that repeats faulty answers ([viz.py](../code/calculated_eclipses/viz.py)) and with a star that must be found each time. VSX brought nothing new. The table stars.csv stays as it was published.
 
 ## Be careful with these
 
