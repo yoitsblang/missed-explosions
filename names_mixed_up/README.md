@@ -2,6 +2,8 @@
 
 Every new light in the sky gets a name from the Transient Name Server. The name carries the year, and the first explosion at a place keeps the place. That works nearly always. Here are cases where it did not: 9 names that hide two explosions, 50 explosions with the wrong birth year, and 91 explosions with two names. And a simple way to avoid the most common mistake.
 
+**Credit first.** Danielius Stasiulis published a note on 24 December 2026, two days before this page, that already lists 37 typed supernovae with too early a year and 20 names that mix two events ([Zenodo 25592126](https://doi.org/10.5281/zenodo.25592126)). I found it only on the evening of the 26th. 28 of my 50 wrong years and 9 of my 13 double names are on those lists; the finds were made independently. The tables here now have a column that says which. Nine more wrong years and eleven more mixed names stand only there, so read both.
+
 ![Three ways to get it wrong](three_ways.png)
 
 ## 1. One name, two explosions
@@ -97,6 +99,6 @@ Not a mix-up, but found on the way: in January 2020 seven entries lie on one str
 
 ## Has this been done before?
 
-Single cases were noticed (see above, and SN 2013ld by [Terwel and others, 2025](https://arxiv.org/abs/2503.19558)). I did not find a list, a count or the cause anywhere (search of 26 December 2026). If you know of one, please open an issue and I will credit it.
+Yes, in part: the note by Danielius Stasiulis named at the top came two days earlier and has the wrong years, the double names and eight explosions counted twice. Single cases were noticed before (see above, and SN 2013ld by [Terwel and others, 2025](https://arxiv.org/abs/2503.19558)). What I did not find elsewhere: the cause (the date of the first alert ever is sent, often a spot of missing light), the count of all explosions with two names, the cure and the program. If you know of one, please open an issue and I will credit it. (Changed 26 December 2026, evening. The first version said that I had found no list.)
 
 *Register: public table of 26 December 2026. Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed. ZTF alerts through the ALeRCE broker. Spectral types: Transient Name Server. Sample lists: ZTF Bright Transient Survey.*
