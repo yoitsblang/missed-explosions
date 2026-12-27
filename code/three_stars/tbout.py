@@ -1,3 +1,4 @@
+# NOTE 27 December 2026: the depths printed here are for the TESS band, not for red light. Right depths for each colour: tbcor.py
 # numbers for the page: passages 2027-2029 from both solutions, slow tipping of the pair's orbit, arrays for the picture
 from tb import *
 import csv
