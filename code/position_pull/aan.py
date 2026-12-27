@@ -18,7 +18,7 @@ for o,D in R.items():
     c=np.cos(np.radians(g[1]))
     for t,f,q,ra,de,m,s,rb,dn in D:
         x,y=(ra-g[0])*c*3600,(de-g[1])*3600
-        if q is not None and abs(x)<4 and abs(y)<4 and t>58818: B[q].append((t,f,x,y,m-g[2],s,rb,o))
+        if q is not None and abs(x)<4 and abs(y)<4 and t>58781: B[q].append((t,f,x,y,m-g[2],s,rb,o))
 json.dump(B,open('abins.json','w')); print('cores',len(R),'with Gaia',sum(1 for o in R if G.get(o)),'detections',sum(map(len,B.values())))
 Q=json.load(open('qmap.json'))
 for q in(20,21,22,23,29,32,33,34,35,48,49,50,0,7,2,4,43,52,59,27,36,19,56,15):

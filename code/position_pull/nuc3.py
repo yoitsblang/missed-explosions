@@ -6,7 +6,7 @@ for f in('list','possible'):
 out=[]
 for x in O:
     if x[4] is None or x[8]<.6: continue
-    o,q,E,N,_,r,n,_,rt,sl=x; b=[v for v in B[str(q)] if v[0]>58818 and v[5]>0 and rt/1.7<10**(.4*v[4])<rt*1.7]
+    o,q,E,N,_,r,n,_,rt,sl=x; b=[v for v in B[str(q)] if v[0]>58781 and v[5]>0 and rt/1.7<10**(.4*v[4])<rt*1.7]
     if len(b)<25: continue
     e=np.array([v[2] for v in b]); m=np.array([v[3] for v in b]); 
     if np.hypot(E,N)<.35: continue

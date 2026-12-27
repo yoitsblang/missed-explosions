@@ -11,11 +11,11 @@ The Zwicky Transient Facility (ZTF) photographs the northern sky every few night
 
 I found that these positions are off in two ways. Both are small, both follow a fixed pattern, and both can be corrected.
 
-**1. The pull.** Since November 2019, a light that appears on top of something brighter is placed too far east or too far west. How far depends on which of the 64 quarters of the camera took the picture. On the worst half of the worst chip it is typically half an arcsecond.
+**1. The pull.** Since a change to the camera on 23 October 2019, a light that appears on top of something brighter is placed too far east or too far west. How far depends on which of the 64 quarters of the camera took the picture. On the worst half of the worst chip it is typically half an arcsecond.
 
-**2. The slide.** All positions drift slowly across the sky, by 4 to 10 thousandths of an arcsecond a year. The drift is the average motion of the stars, turned around.
+**2. The slide.** All positions drift slowly across the sky, by 4 to 10 thousandths of an arcsecond a year. The drift is the average motion of the stars, turned around. On top of a bright core it is several times larger, and by 2026 it has grown to about a sixth of an arcsecond, in some parts of the sky a quarter.
 
-*The cause of the pull was not found by me.* L. Lacroix, N. Regnault and others described it in [2025](https://arxiv.org/abs/2509.04073) (section 6.1): since a change of the readout, some electric charge is left behind and arrives late, so stars look shifted along the readout direction, depending on how bright they are. They looked at the brightness and shape of stars. What I add is what it does to the positions in the public alerts, quarter by quarter. I found no earlier description of that, nor of the slide.
+*The cause of the pull was not found by me.* L. Lacroix, N. Regnault and others described it in [2025](https://arxiv.org/abs/2509.04073) (section 6.1): since the readout of the camera was changed, some electric charge is left behind and arrives late, so stars look shifted along the readout direction, depending on how bright they are. They looked at the brightness and shape of stars. What I add is what it does to the positions in the public alerts, quarter by quarter. I found no earlier description of that, nor of the slide in the alerts.
 
 ## The pull
 
@@ -33,7 +33,7 @@ The worst quarters, for a new light that is 1.5 to 6 times fainter than the core
 |---|---|---|---|---|---|---|
 {T}
 
-- On {weak} of the 64 quarters the pull is under 0.1″. Before November 2019 it was weak nearly everywhere.
+- On {weak} of the 64 quarters the pull is under 0.1″. Before 23 October 2019 it was there too, but three to four times weaker on the worst quarters.
 - The two kinds of core agree: quasars, which are points, and active cores in nearby galaxies.
 - The fainter the new light is compared with the core, the stronger the pull. A new light far from anything bright is not pulled.
 - On the chips with a strong pull it points towards the middle of the chip.
@@ -56,7 +56,16 @@ Why? ZTF finds its way by the stars. Its [handbook](https://irsa.ipac.caltech.ed
 
 The cure is simple: use a newer Gaia list and move each star to the day of the picture.
 
-It is little: about 0.05″ by now. But it grows every year, and next to a bright core it is multiplied, just like the pull, because the old comparison picture no longer fits exactly on the new one. The numbers are in [drift.csv](drift.csv).
+For a new light alone in the sky this is little, less than a tenth of an arcsecond by now. **Next to a bright core it is multiplied**, just like the pull. ZTF finds new light by subtracting an old picture from a new one, and the two are laid on top of each other with the same old star map. The older the comparison picture, the worse the fit. So cores that brighten, by an amount 1.5 to 6 times fainter than the core itself, are placed farther north every year:
+
+| Year | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|
+| Brighter than usual | −0.01″ | +0.02″ | +0.07″ | +0.11″ | +0.12″ | +0.16″ | +0.16″ |
+| Fainter than usual | +0.07″ | +0.05″ | +0.01″ | −0.02″ | −0.03″ | −0.06″ | −0.08″ |
+
+Where the stars move fastest to the east (autumn sky) the brightenings sit 0.25″ too far west in 2026, where they move fastest to the west (spring sky) 0.30″ too far east. Part of the second number is the pull, which is towards the east on most quarters. The numbers per slice of sky are in [drift.csv](drift.csv).
+
+In one formula: a light that is *r* times fainter than the core below it is shifted by −(motion of the stars) × [(years since 2015) + *r* × (years since the comparison picture)].
 
 ## What it changes
 
@@ -64,11 +73,15 @@ It is little: about 0.05″ by now. But it grows every year, and next to a brigh
 - **Quasars that jump are not double.** 49 quasars whose flicker seemed to jump between two places looked like double quasars or gravitational lenses. Nearly all of the jumps are east-west and on the bad quarters. It is the camera.
 - **My own lists.** {len(O)} lights on the page [never_registered](../never_registered/README.md) sit 0.4″ to 0.7″ beside a galaxy core, but the camera alone could have done that. They may be flares of the core instead of supernovae. They are in [our_own.csv](our_own.csv).
 
+## Checked by a second program
+
+Before this page got its final form, I gave the raw data to another AI model (Gemini) with the order to prove me wrong, without showing it my programs. With its own code it found the same pattern: 12 of the 14 quarters in my table are among its 15 worst, most sizes agree within a fifth, and the slide is the same. It also corrected me in three points, and they are built in above: the exact date of the camera change (I had written November), the weaker pull that existed before, and the reversed slide of cores that get fainter. It took out the bending of light in the air as well, which I had not done, and then the star map comes out as one of 2014.5 ± 0.3, and the comparison pictures as from about 2019, just as they should.
+
+The bending of light in the air, wrong positions of quasars, double quasars and doubtful alerts were tested as other explanations. None of them can do it.
+
 ## What I did not check
 
 - I have not asked the ZTF team. They may know both effects. The handbook, the data paper and the notes for users of ZTF's photometry do not mention them for alert positions.
-- If the map is from 2015, the slide should have started in 2015. The asteroids say so, but the quasars say 2018.0 ± 0.7, the start of ZTF. I cannot explain that. The speed of the slide does not depend on it.
-- The part of the slide that is multiplied next to bright cores seems to start later still, around 2021. I cannot explain that either.
 - I did not test whether the brightness of faint flares on bright cores is also changed. Lacroix and others say that it is.
 
 ## Data

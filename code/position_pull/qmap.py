@@ -7,7 +7,7 @@ def med(b,i):                                 # median over quasars of each quas
     m=np.array([np.median(z) for z in d.values()]); w=np.array([min(len(z),15) for z in d.values()],float)
     def wm(m,w): o=np.argsort(m); c=np.cumsum(w[o]); return m[o][np.searchsorted(c,c[-1]/2)]
     bs=[wm(m[j],w[j]) for j in(rng.integers(0,len(m),len(m)) for _ in range(300))]; return float(wm(m,w)),float(np.std(bs)),len(m)
-for ep,(t0,t1) in dict(before=(0,58788),after=(58818,99999)).items():
+for ep,(t0,t1) in dict(before=(0,58779),after=(58781,99999)).items():
     for q in range(64):
         for s,l in((1,'up'),(-1,'down')):
             b=[v for v in B.get(str(q),[]) if t0<v[0]<t1 and v[5]==s and 1.5<=10**(.4*v[4])<6]
@@ -20,6 +20,6 @@ if __name__=='__main__':
         for ep in('before','after'):
             for l in('up','down'):
                 m=M.get(f'{ep}{q}{l}'); 
-                if m: f.writerow([q,q//4+1,q%4+1,'before Nov 2019' if ep=='before' else 'after Nov 2019','brighter' if l=='up' else 'fainter',m['quasars'],m['alerts'],m['e'],m['ee'],m['n'],m['ne'],m['farE'],m['farN']])
+                if m: f.writerow([q,q//4+1,q%4+1,'before 23 Oct 2019' if ep=='before' else 'after 23 Oct 2019','brighter' if l=='up' else 'fainter',m['quasars'],m['alerts'],m['e'],m['ee'],m['n'],m['ne'],m['farE'],m['farN']])
     a=[(M[f'after{q}up'],q) for q in range(64) if f'after{q}up' in M]
     for m,q in sorted(a,key=lambda x:-abs(x[0]['e'])): print(q,'chip',q//4+1,'q',q%4+1,m, 'down',M.get(f'after{q}down',{}).get('e'),'before',M.get(f'before{q}up',{}).get('e'))

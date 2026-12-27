@@ -2,7 +2,7 @@ import json,csv,math,numpy as np,matplotlib; matplotlib.use('Agg'); import matpl
 B=json.load(open('qbins.json')); K=json.load(open('qmap.json')); C=json.load(open('abins.json')); R=list(csv.DictReader(open('quadmap.csv'))); r0=np.mean([float(r['ra']) for r in R]); P={(int(r['ccdid'])-1)*4+int(r['qid'])-1:((float(r['ra'])-r0)*math.cos(math.radians(float(r['dec']))),float(r['dec'])-26.15) for r in R}
 import sys; O=sys.argv[1]
 F,ax=plt.subplots(1,2,figsize=(13.6,6.9)); 
-for a,ep,t in zip(ax,('before','after'),('Before the camera change (2018 to Nov 2019)','After it (Nov 2019 until today)')):
+for a,ep,t in zip(ax,('before','after'),('Before the camera change (2018 to 23 Oct 2019)','After it (until today)')):
     for q,(x,y) in P.items():
         k=K.get(f'{ep}{q}up'); v=k['e'] if k else 0; ok=k and k['quasars']>=6
         a.add_patch(Rectangle((x-.43,y-.43),.86,.86,fc=plt.cm.RdBu(.5+.5*np.clip(v/.6,-1,1)) if ok else '#dddddd',ec='#888',lw=.6))
@@ -17,7 +17,7 @@ plt.subplots_adjust(left=.01,right=.99,top=.94,bottom=.09,wspace=.02); plt.savef
 W=[21,22]; G=[q for q in range(64) if abs(K.get(f'after{q}up',{}).get('e',1))<.08]
 F,ax=plt.subplots(1,3,figsize=(13.6,4.8),sharex=True,sharey=True)
 for a,Q,t in zip(ax,([21,22],[20,23],G),('Chip 6, west half','Chip 6, east half',f'{len(G)} good quarters')):
-    b=[v for q in Q for v in B.get(str(q),[]) if v[0]>58818 and 1<v[4]<4]; 
+    b=[v for q in Q for v in B.get(str(q),[]) if v[0]>58781 and 1<v[4]<4]; 
     if len(b)>2500: b=[b[i] for i in np.random.default_rng(1).choice(len(b),2500,replace=False)]
     for s,c,l in((1,'#d1495b','brighter than usual'),(-1,'#2b6cb0','fainter than usual')): z=[v for v in b if v[5]==s]; a.plot([v[2] for v in z],[v[3] for v in z],'.',color=c,ms=3,alpha=.45,label=l)
     a.set_title(t,fontsize=11); a.axhline(0,color='#999',lw=.6); a.axvline(0,color='#999',lw=.6); a.set_aspect('equal'); a.set_xlim(2.2,-2.2); a.set_ylim(-2.2,2.2); a.set_xlabel('east  ←   arcseconds   →  west')

@@ -2,7 +2,7 @@
 import json,csv,sys,numpy as np
 B=json.load(open('qbins.json')); C=json.load(open('abins.json')); W=csv.writer(open(sys.argv[1]+'/pull_table.csv','w',newline='',encoding='utf8')); W.writerow('rcid core_over_extra_from core_over_extra_to cores alerts east_middle east_5pct east_95pct north_middle north_5pct north_95pct'.split())
 for q in range(64):
-    b=[v for v in B.get(str(q),[])+C.get(str(q),[]) if v[0]>58818 and v[5]>0]
+    b=[v for v in B.get(str(q),[])+C.get(str(q),[]) if v[0]>58781 and v[5]>0]
     for a,c in((.5,1.5),(1.5,3),(3,6),(6,15)):
         z=[v for v in b if a<=10**(.4*v[4])<c]; n={}
         for v in z: n.setdefault(v[7],[]).append(v)
