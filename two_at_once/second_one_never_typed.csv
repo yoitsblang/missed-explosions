@@ -1,0 +1,27 @@
+name_1,type_1,name_2,type_2,days_between_discoveries,arcsec,galaxy,remark
+SN 2026lba,Ia,AT 2026pqx,,59.90,3.02,WISEA J124510.69+034930.3,light curve like a type Ia
+SN 2025kk,Ia,AT 2025din,,49.00,3.47,WISEA J075841.30+020009.8,42-day plateau: looks like type II-P
+SN 2021kye,Ia,AT 2021quz,,48.85,4.92,SDSS J154354.03+261450.9,"red light only, 0.6 arcsec from the core"
+SN 2019lsk,II,AT 2019svq,,86.72,5.84,WISEA J023013.81-041700.9,Graham+ 2022
+AT 2022red,,AT 2022aceh,,98.65,3.17,LS J31.8630-23.1351,both well measured
+AT 2024stv,,SN 2024uea,SLSN-II,29.00,3.20,WISEA J014352.23+283123.5,both well measured
+AT 2022ppp,,AT 2022wia,,68.96,4.13,LS J10.7320+1.8963,both well measured
+AT 2026lsv,,AT 2026sdf,,42.03,5.62,LS J329.3594+7.4919,both well measured
+AT 2025acvb,,SN 2026bhe,Ia,78.61,7.43,LS J182.6977+23.5313,both well measured
+SN 2020ufp,II,AT 2020zyf,,49.93,7.73,LS J278.9273+48.9018,both well measured
+AT 2023rak,,AT 2023twd,,27.96,14.12,LS J259.0636+37.1113,both well measured
+AT 2022joh,,AT 2022kzd,,26.96,17.37,,both well measured
+SN 2018bho,IIb,AT 2018ehb,,80.77,18.62,SDSS r=22.79,both well measured
+AT 2025yum,,AT 2025ahtc,,79.43,3.31,WISEA J050359.86-030042.0,few points
+AT 2026bya,,AT 2026fkm,,40.71,3.36,WISEA J115622.71-005904.2,few points
+AT 2025aky,,AT 2025hfs,,32.00,4.42,WISEA J094044.50-134613.5,few points
+AT 2021aduy,,AT 2021afnf,,44.05,4.94,LS J164.4150+57.9864,few points
+AT 2023vod,,AT 2024pq,,74.24,5.15,,few points
+AT 2023nyo,,AT 2023pbr,,17.96,6.06,LS J14.4966+22.6291,few points
+AT 2022nwz,,AT 2022rac,,40.96,7.65,LS J30.5681+21.7226,few points
+AT 2023pmp,,AT 2023ylp,,96.00,8.55,,few points
+AT 2019vkk,,AT 2020doz,,85.02,9.62,,few points
+AT 2024dvv,,AT 2024etc,,14.74,13.23,LS J237.7508+81.7765,few points
+AT 2018cfh,,SN 2018erx,Icn,71.90,17.82,See Rochester,few points
+AT 2019ovo,,AT 2019qzb,,27.03,18.42,,few points
+SN 2021qta,Ia,AT 2021wzx,,64.93,4.26,Anon compact host @ 23:11:36.4-10:25:19,few points
