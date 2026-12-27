@@ -10,7 +10,7 @@ The Transient Name Server is the official register of new lights in the sky: sup
 
 Stars move. For most of them it takes centuries to notice, but a few near ones cross the sky by several arcseconds a year. A survey finds new lights by comparing tonight's photo with an old one. A fast star has left its old place in the meantime. So at the new place there is a light that was not there before, and the computer says: new. ZTF gives a new name to everything more than about 1.5″ from the last place, so Wolf 359 has collected 20 ZTF names along its path, Teegarden's Star 19. For 42 of the fast stars I found 234 such names. Nearly all of them never reached the register. A few slipped through.
 
-It is a known trap, and the surveys filter for it. 94 among 218,000 entries is very little. Still, somebody may point a telescope at one, or count them among the unsolved cases: all 94 stand there without a type.
+It is a known trap, and the surveys filter for it. 94 among 218,000 entries is very little. Still, somebody may point a telescope at one, or count them among the unsolved cases: all 94 stand there without a type. (A slower one does have a type, a wrong one, see below.)
 
 ## The best-known ones
 
@@ -40,11 +40,22 @@ All of them, with the slower ones, are in [list.csv](list.csv).
 
 - **Three are different.** AT 2020fx, AT 2021cub and AT 2023rbs were 2 to 6 magnitudes brighter than the star. Those are probably real: small red stars do flare up like that. The register already calls AT 2020fx a variable star. They are not counted among the 94.
 - **A few reddest ones** look up to 1.5 magnitudes fainter than I expect, because I estimate their red brightness from Gaia's colours and that gets rough there. The several entries of one star agree with each other. In a few others the star had moved only a little, so just part of its light counted as new.
-- Another 41 entries lie on stars that move between 0.2 and 0.5″ a year. There I cannot say without a closer look whether the star moved or flared. They are in the list as "not decided".
+- **Slower stars** (0.12 to 0.5″ a year) needed a closer look, because they stay near their old place. A second check with ZTF's own history of each star settled 72 such entries: 21 more are the star itself, 36 are fainter than the star and up to 2″ beside it, most likely the leftover that remains when a star that has moved is subtracted from its old picture, 11 are real flares, and 4 stay undecided. All are in the list with that remark.
+- **One of them has a type, and it is wrong:** [AT 2025kwj](https://www.wis-tns.org/object/2025kwj) stands in the register as a cataclysmic variable, a star that erupts. It is 0.13″ from a known, quiet white dwarf that moves 0.38″ a year, as bright as always (15.9 against 15.7 in red light). The old picture was from 2016; by 2025 the star had moved 3.6″.
 
 Who sent them in: ZTF 54, MASTER 18, Pan-STARRS 11, ATLAS 5, others 6. This is not meant as blame. It takes a list of fast stars, wound to the right day, to see it.
 
 **My own lists** went through the same check: none of the roughly 2,000 candidates on the other pages sits on a fast star.
+
+## The same mistake elsewhere
+
+The second check also wound the fast stars to the dates of other public lists. A few examples (all in [other_catalogues.csv](other_catalogues.csv)):
+
+- **Quasars that are neighbours.** 12 X-ray or radio sources in the quasar list Milliquas 7.2 are nearby red dwarfs that have since moved up to 30″ away, among them UV Ceti (9 light-years) and EQ Pegasi (20 light-years). The list gave them a 62 to 95 % chance of being a quasar. Version 8 has already dropped them.
+- **A dwarf nova that is not one.** AT 2021kzb, one of the 94 above, went on into the variable-star index VSX as an erupting star ("UG"). It is an ordinary star that moves 2.2″ a year.
+- **A star at 190,000 light-years that is at 500.** PS1 J133459.2+484310 is in the Pan-STARRS list of RR Lyrae candidates (Sesar and others 2017) with a score of 0.77 out of 1. Gaia measures its distance directly: about 150 parsecs. It is a cool white dwarf. Halo studies that use the list with a loose cut should drop it, and four more with low scores.
+- **Two "supernova" candidates** of the Catalina survey (MLS160603:130317+260315, MLS160706:011517+313005) are stars passing by.
+- **11 stars in the ATLAS list of variables** have long "periods" (5 to 400 days) that may only be the star slowly walking out of the measuring spot. Not proven, but worth a check before anyone uses those periods.
 
 ## Check your own
 
@@ -58,4 +69,4 @@ python check.py 164.0938 6.9961 2024-10-10
 
 That moving stars fool this kind of search is well known, see for example [Springer and others 2024](https://arxiv.org/abs/2403.09771), who built a method to tell moving from changing. I did not find a list of the ones in the register (search of 26 December 2026). The page of a single entry may carry a remark that I have not seen. If you know of an earlier list, please open an issue and I will credit it.
 
-*Register: state of 26 December 2026. Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed. This work has made use of data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC). Also ZTF through the ALeRCE broker, Pan-STARRS1, the Fifth Catalogue of Nearby Stars (CNS5), the LHS catalogue, the 10 parsec sample.*
+*Register: state of 26 December 2026. Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang; second check of the slow stars and the other catalogues by Gemini, an AI model made by Google. Not peer reviewed. This work has made use of data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC). Also ZTF through the ALeRCE broker, Pan-STARRS1, the Fifth Catalogue of Nearby Stars (CNS5), the LHS catalogue, the 10 parsec sample.*
