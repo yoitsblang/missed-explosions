@@ -1,12 +1,12 @@
 # Asteroids in the register of exploding stars
 
-The Transient Name Server is the official register of new lights in the sky. I worked out where the known asteroids stood at the minute of each of its 217,846 entries since 2013. **1,782 entries turned out to be asteroids that happened to pass by.** Seven of them are the dwarf planet Eris. In 56 cases it took two different asteroids to make one "supernova". And three real supernovae carry the wrong year in their name, because an asteroid was taken for their first light.
+The Transient Name Server is the official register of new lights in the sky. I worked out where the known asteroids stood at the minute of each of its 217,846 entries since 2013. **1,782 entries turned out to be asteroids that happened to pass by.** Seven of them are the dwarf planet Eris. In 49 cases it took two different asteroids to make one "supernova". And three real supernovae carry the wrong year in their name, because an asteroid was taken for their first light.
 
 ![Eris and its seven entries](eris.png)
 
 ## Some well-known visitors
 
-| Object | What it is | Distance (Earth-Sun = 1) | In the register as |
+| Object | What it is | Distance from the Earth (Earth-Sun = 1) | In the register as |
 |---|---|---|---|
 | (136199) Eris | dwarf planet, almost as big as Pluto | 95 | [AT 2018ghn](https://www.wis-tns.org/object/2018ghn), [AT 2018gkv](https://www.wis-tns.org/object/2018gkv), [AT 2018gtd](https://www.wis-tns.org/object/2018gtd), [AT 2018gxg](https://www.wis-tns.org/object/2018gxg), [AT 2018ikz](https://www.wis-tns.org/object/2018ikz), [AT 2018imz](https://www.wis-tns.org/object/2018imz), [AT 2018kio](https://www.wis-tns.org/object/2018kio) |
 | (136108) Haumea | dwarf planet shaped like an egg | 50 | [AT 2019bae](https://www.wis-tns.org/object/2019bae) |
@@ -26,7 +26,7 @@ A survey knows that asteroids move. So it usually waits until it has seen a new 
 
 1. **It hardly moves.** Seen from the moving Earth, every asteroid stands still for a few days now and then, and the far ones like Eris always crawl. 558 of the 1,782 moved less than 3″ an hour. Two pictures half an hour apart show them at the same place.
 2. **It was seen only once.** 476 entries rest on a single ZTF picture. Most of them came from ALeRCE, whose program judges a new light from its very first picture, to catch supernovae young.
-3. **Two different asteroids.** This one surprised me. On 7 August 2026 the asteroid Fitzsimmons crossed a certain spot, and one night later asteroid 1998 SC61 crossed the same spot, to within a tenth of an arcsecond. Seen twice, same place: [AT 2026zhk](https://www.wis-tns.org/object/2026zhk). It happened at least 56 times. All of them, night by night, are in [two_asteroids.csv](two_asteroids.csv).
+3. **Two different asteroids.** This one surprised me. On 7 August 2026 the asteroid Fitzsimmons crossed a certain spot, and one night later asteroid 1998 SC61 crossed the same spot, to within a tenth of an arcsecond. Seen twice, same place: [AT 2026zhk](https://www.wis-tns.org/object/2026zhk). It happened at least 49 times. At 7 more places the second asteroid came by a year or more after the entry was filed. All 56, night by night, are in [two_asteroids.csv](two_asteroids.csv).
 
 ![Two asteroids, one entry](two.png)
 
@@ -56,9 +56,21 @@ Sometimes a star really does explode, years later, at a spot an asteroid once cr
 | [AT 2019aavy](https://www.wis-tns.org/object/2019aavy) | none | (117696) 2005 EU282 | 2019-11-09 | 2024-11-02 to 2024-12-04 | 19.63 |
 | [AT 2019aavk](https://www.wis-tns.org/object/2019aavk) | none | (43373) 2000 WC17 | 2019-11-04 | 2024-08-25 to 2024-09-09 | 19.77 |
 
-This matters for two reasons. Some stars do flare up years before they explode, and people search old data for that. An asteroid at the right spot looks just like it. And an entry with an old year is easy to skip: **AT 2021aief, first really seen on 27 November 2026, was still shining on 24 December** (magnitude 18.9) and has no type yet.
+This matters for two reasons. Some stars do flare up years before they explode, and people search old data for that. An asteroid at the right spot looks just like it. And an entry with an old year is easy to skip.
 
-At least 14 more confirmed supernovae have a first date that is more than 200 days too early, but there I find no asteroid. For SN 2020afhf the early point looks like a camera fault, for SN 2022aese it was even a dimming. The names: SN 2013ld, 2017kdk, 2018lqj, 2018lrd, 2018ltk, 2018lyg, 2018lzr, 2018mbr, 2020afhf, 2021aicz, 2022aese, 2022aeyw, 2023aegg, 2023aego, 2025andd. (For 2017kdk, the fifteenth name, I could not check the date myself.)
+It can also split one explosion in two. If ZTF files first, with the asteroid's date, every later report lands under the wrong year. If another survey files first, with the right year, the register does not see that ZTF's old date belongs to the same thing, and makes a second entry. That happened to five of the 15:
+
+| Entry with the asteroid's year | The same explosion with its real year | Distance |
+|---|---|---|
+| AT 2021aief | SN 2026alvk (type Ia, December 2026) | 0.2″ |
+| AT 2019aaxg | SN 2025afth (type II, December 2025) | 0.5″ |
+| AT 2020afiu | AT 2025afhs | 0.3″ |
+| AT 2020afir | AT 2025akxw | 0.4″ |
+| AT 2019aavy | AT 2024afve | 0.1″ |
+
+*Corrected on 26 December 2026: an earlier version of this page said that AT 2021aief had no type yet. It is SN 2026alvk, and that one had been typed.*
+
+At least 15 more confirmed supernovae have a first date that is more than 200 days too early, but there I find no asteroid. For SN 2020afhf the early point looks like a camera fault, for SN 2022aese it was even a dimming. The names: SN 2013ld, 2017kdk, 2018lqj, 2018lrd, 2018ltk, 2018lyg, 2018lzr, 2018mbr, 2020afhf, 2021aicz, 2022aese, 2022aeyw, 2023aegg, 2023aego, 2025andd. (For 2017kdk I could not check the date myself. SN 2013ld, which is SN 2021rgw, was noticed before me by [Terwel and others, 2025](https://arxiv.org/abs/2503.19558).)
 
 ## How sure is it?
 
@@ -67,6 +79,7 @@ At least 14 more confirmed supernovae have a first date that is more than 200 da
 - **Place.** The usual distance between entry and asteroid is 0.4″. I counted only those within 2″, with the brightness right to about a magnitude. If I do the same with the asteroids where they stood two days later, about 11 are left instead of 1,741. So roughly ten of the 1,782 may be chance.
 - **They were gone the next night.** Of the 1,370 with a ZTF history, 1,266 were seen on one night only. Among 1,428 other ZTF entries that is 8 in 100.
 - **Second opinion.** For 31 cases I asked NASA's calculator (JPL Horizons), including Eris, the three supernovae and nine of the doubles. It agreed on all of them. (Meliboea looks 5″ off there, because I asked for the view from Palomar and that picture was taken by MASTER.) SkyBoT in Paris agrees on Eris too.
+- **An independent check.** A second AI (Gemini) wrote its own program without seeing mine and checked 60 random entries, all of Eris, 15 of the doubles and the three supernovae: all confirmed. Among 40 entries that are not on my list it found no missed asteroid. It also found the mistakes that are now corrected here.
 - **Left out.** One supernova, SN 2019ww, has an asteroid close by that was a hundred times too faint. That is chance. I also left out about 35 entries from telescopes whose location I did not look up, and I did not test comets.
 - **I cannot see everything.** The page of a single entry may already carry a remark that it is an asteroid. I only have the public table.
 
