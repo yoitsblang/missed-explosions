@@ -2,7 +2,9 @@
 
 The Zwicky Transient Facility (ZTF) in California sends out a public alert whenever something new lights up. Computers sort these alerts, and people pass the good ones on to the official register, the Transient Name Server (TNS). Many never get there. I went through the alerts of 2018 to 2026 to find those.
 
-**1480 flares that look like supernovae have no entry in the register: 485 probable ones and 995 possible ones.**
+**On 26 December 2026, 1480 flares that look like supernovae had no entry in the register: 485 probable ones and 995 possible ones.**
+
+**Now the gaps are being filled.** On 27 December Brandon Lang reported 29 of the clearest ones to the register, and all 29 were accepted ([table below](#reported-to-the-register)). Yi Yu (160) and Erwan Tous (8) registered 168 others of the 1480 earlier on the same day, without any contact with us. So 1283 are still open (state: 27 December 2026, 17:00 UT). The columns `register_name` and `registered_by` in the lists say which is which.
 
 641 of the 1480 are not new as candidates. 568 are in the public table of [Garretson and others 2021](https://arxiv.org/abs/2112.10766), who sorted ZTF light curves by computer, 42 are in the table of [van Velzen, Stein and others 2024](https://arxiv.org/abs/2111.09391), who collected flares in the centres of galaxies, 148 are in the table of [Anilkumar, van Velzen and others 2026](https://arxiv.org/abs/2607.28510), who did the same with later data, 127 are in the table of [de Soto and others 2024](https://doi.org/10.5281/zenodo.12519870), whose computer program Superphot+ gives each one a supernova type, and 7 stand without a type in the public list of the ZTF Bright Transient Survey. Many are in more than one. For all of them, new here are the checks, the pictures and the fact that nobody registered them. The other **839** (189 probable, 650 possible) I could find reported nowhere.
 
@@ -12,23 +14,23 @@ The Zwicky Transient Facility (ZTF) in California sends out a public alert whene
 
 ## The brightest of the probable ones that I found nowhere else
 
-| ZTF name | Place (J2000) | Brightest seen | Magnitude | Nights |
-|---|---|---|---|---|
-| ZTF18abivoni | 22:09:05.55 +52:52:07.6 | 2018-07-28 | 17.4 (r) | 38 |
-| ZTF20acxlvdb | 22:29:27.78 +50:49:47.9 | 2020-12-23 | 17.6 (r) | 21 |
-| ZTF20abjobkp | 18:30:30.55 +06:53:24.4 | 2020-07-14 | 18.1 (r) | 13 |
-| ZTF25abmhgez | 18:50:11.48 -22:02:58.4 | 2025-08-27 | 18.6 (r) | 11 |
-| ZTF19aadvlrk | 04:11:23.06 +54:17:14.1 | 2019-01-27 | 18.8 (r) | 11 |
-| ZTF26aavkqlv | 19:30:04.50 -17:10:26.2 | 2026-05-14 | 18.8 (r) | 24 |
-| ZTF20abfuqqi | 18:08:44.59 +24:01:54.8 | 2020-07-01 | 18.8 (r) | 34 |
-| ZTF20acfvpcn | 06:40:02.01 +16:33:46.9 | 2020-10-13 | 18.9 (r) | 23 |
-| ZTF23aaxgkci | 22:24:06.66 +51:24:37.4 | 2023-08-31 | 18.9 (r) | 38 |
-| ZTF25abvqfzw | 07:30:20.22 -07:43:51.2 | 2025-10-13 | 18.9 (r) | 10 |
-| ZTF22abgwgfq | 20:10:24.55 +21:51:42.7 | 2022-09-21 | 18.9 (r) | 14 |
-| ZTF20abatkyi | 15:02:54.24 +38:13:12.7 | 2020-05-31 | 19.0 (r) | 10 |
-| ZTF22abiqdyr | 00:30:02.86 +61:38:35.7 | 2022-10-06 | 19.0 (r) | 13 |
-| ZTF26abxpftt | 10:20:37.91 +25:15:44.7 | 2026-10-03 | 19.0 (r) | 11 |
-| ZTF18aarbbiu | 18:00:36.08 +20:36:57.6 | 2020-06-19 | 19.1 (r) | 22 |
+| ZTF name | Place (J2000) | Brightest seen | Magnitude | Nights | Register name |
+|---|---|---|---|---|---|
+| ZTF18abivoni | 22:09:05.55 +52:52:07.6 | 2018-07-28 | 17.4 (r) | 38 | AT 2018mzj |
+| ZTF20acxlvdb | 22:29:27.78 +50:49:47.9 | 2020-12-23 | 17.6 (r) | 21 | AT 2020afpi |
+| ZTF20abjobkp | 18:30:30.55 +06:53:24.4 | 2020-07-14 | 18.1 (r) | 13 | – |
+| ZTF25abmhgez | 18:50:11.48 -22:02:58.4 | 2025-08-27 | 18.6 (r) | 11 | AT 2025anhh |
+| ZTF19aadvlrk | 04:11:23.06 +54:17:14.1 | 2019-01-27 | 18.8 (r) | 11 | – |
+| ZTF26aavkqlv | 19:30:04.50 -17:10:26.2 | 2026-05-14 | 18.8 (r) | 24 | AT 2026arei |
+| ZTF20abfuqqi | 18:08:44.59 +24:01:54.8 | 2020-07-01 | 18.8 (r) | 34 | AT 2020afpj |
+| ZTF20acfvpcn | 06:40:02.01 +16:33:46.9 | 2020-10-13 | 18.9 (r) | 23 | AT 2020afpk |
+| ZTF23aaxgkci | 22:24:06.66 +51:24:37.4 | 2023-08-31 | 18.9 (r) | 38 | AT 2023aehz |
+| ZTF25abvqfzw | 07:30:20.22 -07:43:51.2 | 2025-10-13 | 18.9 (r) | 10 | AT 2025anhe |
+| ZTF22abgwgfq | 20:10:24.55 +21:51:42.7 | 2022-09-21 | 18.9 (r) | 14 | – |
+| ZTF20abatkyi | 15:02:54.24 +38:13:12.7 | 2020-05-31 | 19.0 (r) | 10 | AT 2020afpl |
+| ZTF22abiqdyr | 00:30:02.86 +61:38:35.7 | 2022-10-06 | 19.0 (r) | 13 | – |
+| ZTF26abxpftt | 10:20:37.91 +25:15:44.7 | 2026-10-03 | 19.0 (r) | 11 | AT 2026areh |
+| ZTF18aarbbiu | 18:00:36.08 +20:36:57.6 | 2020-06-19 | 19.1 (r) | 22 | AT 2020afpm |
 
 Four to look at:
 
@@ -37,7 +39,45 @@ Four to look at:
 - **ZTF23aamlpnx** (in the second list, because its rise was not seen) was at magnitude 17.3 when ZTF first caught it on 29 May 2023. It faded over four months like a type Ia supernova. A red dwarf star of our own galaxy happens to stand 1.8″ beside it, which may be why nobody took notice. It lies in no galaxy that I can see.
 - **ZTF21abjhlpv** (second list) flared to magnitude 18.45 in July 2023, right in the middle of a bright galaxy. The green light was gone after a month, the red light faded more slowly. That fits a type Ia supernova. Its first alert came from one stray measurement two years earlier, which hid it from searches that look for short events.
 
-## Still visible: ZTF26acjfgyc
+## Reported to the register
+
+These 29 were sent in on 27 December 2026, each with its place, date, brightness and the last night without light. The register gives such a report a name that starts with "AT". That means "something new was seen here". It does not say what it was: only a spectrum can make it "SN". The pictures are ZTF's, and every report says so. All 29 are from the list of the probable ones.
+
+| Register name | ZTF name | Brightest seen |
+|---|---|---|
+| [AT 2026arek](https://www.wis-tns.org/object/2026arek) | ZTF26aavlmgm | 2026-04-29 |
+| [AT 2026arei](https://www.wis-tns.org/object/2026arei) | ZTF26aavkqlv | 2026-05-14 |
+| [AT 2026areh](https://www.wis-tns.org/object/2026areh) | ZTF26abxpftt | 2026-10-03 |
+| [AT 2026ardw](https://www.wis-tns.org/object/2026ardw) | ZTF26acjfgyc | 2026-12-08 |
+| [AT 2025anhq](https://www.wis-tns.org/object/2025anhq) | ZTF25aaqzfxg | 2025-06-08 |
+| [AT 2025anhp](https://www.wis-tns.org/object/2025anhp) | ZTF25aauzzxp | 2025-06-18 |
+| [AT 2025anho](https://www.wis-tns.org/object/2025anho) | ZTF25aaylehg | 2025-06-29 |
+| [AT 2025anhn](https://www.wis-tns.org/object/2025anhn) | ZTF25aaztoit | 2025-07-16 |
+| [AT 2025anhm](https://www.wis-tns.org/object/2025anhm) | ZTF25abaazot | 2025-07-16 |
+| [AT 2025anhl](https://www.wis-tns.org/object/2025anhl) | ZTF25abcabyp | 2025-08-04 |
+| [AT 2025anhk](https://www.wis-tns.org/object/2025anhk) | ZTF25abhqokl | 2025-08-15 |
+| [AT 2025anhj](https://www.wis-tns.org/object/2025anhj) | ZTF25abjjgbg | 2025-09-05 |
+| [AT 2025anhi](https://www.wis-tns.org/object/2025anhi) | ZTF25abkqsuz | 2025-08-30 |
+| [AT 2025anhh](https://www.wis-tns.org/object/2025anhh) | ZTF25abmhgez | 2025-08-27 |
+| [AT 2025anhg](https://www.wis-tns.org/object/2025anhg) | ZTF25abqzzrw | 2025-09-21 |
+| [AT 2025anhf](https://www.wis-tns.org/object/2025anhf) | ZTF25abthwxb | 2025-10-13 |
+| [AT 2025anhe](https://www.wis-tns.org/object/2025anhe) | ZTF25abvqfzw | 2025-10-13 |
+| [AT 2023aehz](https://www.wis-tns.org/object/2023aehz) | ZTF23aaxgkci | 2023-08-31 |
+| [AT 2022afbz](https://www.wis-tns.org/object/2022afbz) | ZTF22aawavvn | 2022-08-02 |
+| [AT 2020afpn](https://www.wis-tns.org/object/2020afpn) | ZTF20acezmtn | 2020-09-30 |
+| [AT 2020afpm](https://www.wis-tns.org/object/2020afpm) | ZTF18aarbbiu | 2020-06-19 |
+| [AT 2020afpl](https://www.wis-tns.org/object/2020afpl) | ZTF20abatkyi | 2020-05-31 |
+| [AT 2020afpk](https://www.wis-tns.org/object/2020afpk) | ZTF20acfvpcn | 2020-10-13 |
+| [AT 2020afpj](https://www.wis-tns.org/object/2020afpj) | ZTF20abfuqqi | 2020-07-01 |
+| [AT 2020afpi](https://www.wis-tns.org/object/2020afpi) | ZTF20acxlvdb | 2020-12-23 |
+| [AT 2019abed](https://www.wis-tns.org/object/2019abed) | ZTF19aamhjbb | 2019-03-25 |
+| [AT 2018mzl](https://www.wis-tns.org/object/2018mzl) | ZTF18abcvmgz | 2018-07-07 |
+| [AT 2018mzk](https://www.wis-tns.org/object/2018mzk) | ZTF18abclitt | 2018-06-30 |
+| [AT 2018mzj](https://www.wis-tns.org/object/2018mzj) | ZTF18abivoni | 2018-07-28 |
+
+I sent only what is in none of the five tables named above and in nobody else's reports. Eight more were held back because something about them is odd, for example light in red only, or a rise that is too fast.
+
+## Still visible: ZTF26acjfgyc = AT 2026ardw
 
 **Place (J2000):** 06:19:51.49 +29:11:40.3 (94.96456, +29.19454), in the constellation Auriga.
 
@@ -47,11 +87,11 @@ Four to look at:
 - **When:** ZTF saw nothing there in the first weeks of November 2026, and new light from 29 November on. It was brightest around 8 December, at about magnitude 19.3 in red light. On 20 December it was at 19.7 and fading.
 - **How sure:** ZTF measured it 24 times on 11 nights, in green, red and infrared light. The difference pictures show one sharp dot. ALeRCE's classifiers call it a transient (0.98), one of them a type Ia supernova (0.86). Two others, which look only at the first picture, call it "bogus". I think they are wrong, because the dot is there night after night.
 - **How far:** NED gives the galaxy a redshift of 0.085, estimated and not measured from a spectrum. That is about 1.1 billion light-years. With the dust of our own galaxy taken off, the explosion then has a true brightness of about −19.4, which is usual for type Ia.
-- **Not in the register:** no entry within 60″ in the full list of 26 December 2026, 0:00 UT, nor in the hourly additions up to 01:00 UT.
+- **In the register** since 27 December 2026 as [AT 2026ardw](https://www.wis-tns.org/object/2026ardw), reported by Brandon Lang. Before that there was no entry within 60″.
 
 If you can take a spectrum: it is fading, so soon is better. The measurements are in [ZTF26acjfgyc.csv](ZTF26acjfgyc.csv).
 
-## Missed in 2018: ZTF18abivoni
+## Missed in 2018: ZTF18abivoni = AT 2018mzj
 
 **Place (J2000):** 22:09:05.55 +52:52:07.6 (332.27311, +52.86878), in Lacerta, behind the band of the Milky Way.
 
@@ -60,7 +100,7 @@ If you can take a spectrum: it is fading, so soon is better. The measurements ar
 - **What:** by its light curve a type Ia supernova. It reached magnitude 17.35 in red light around 28 July 2018. ZTF followed it from 19 July to 15 September on 38 nights. The red light has the second hump some 25 days after the maximum that is typical of this type.
 - **A second telescope saw it.** The Gaia satellite passed the place five times: at magnitude 17.97 on 22 July, 18.6 on 31 August and 19.4 on 16 September 2018. The satellite's catalogue has no light there on any other pass. The source is Gaia DR4 2004442377867965312, 0.05″ from ZTF's place.
 - **How far:** nobody measured it. Dust of the Milky Way dims this direction by about 1.4 magnitudes in red light. A normal type Ia of this brightness is then about 300 to 350 million light-years away. Pan-STARRS shows a faint smudge beside the spot that may be its galaxy, between four bright stars. Those stars and the dust may be why nobody took notice.
-- **Not in the register:** nothing within 60″ in TNS, the Open Supernova Catalog, the Gaia alerts or the ZTF Bright Transient Survey, and it is not in SIMBAD nor in the catalogue of [Garretson and others 2021](https://arxiv.org/abs/2112.10766).
+- **In the register** since 27 December 2026 as [AT 2018mzj](https://www.wis-tns.org/object/2018mzj), reported by Brandon Lang. Before that: nothing within 60″ in TNS, the Open Supernova Catalog, the Gaia alerts or the ZTF Bright Transient Survey, and it is not in SIMBAD nor in the catalogue of [Garretson and others 2021](https://arxiv.org/abs/2112.10766).
 
 ## How they were found
 
@@ -99,10 +139,13 @@ One more check: did the place also get brighter at other times? An active core o
 - [de Soto and others 2024](https://doi.org/10.5281/zenodo.12519870) have 127 in the tables of their program Superphot+, with a computed type. They are marked (S). The ZTF Bright Transient Survey has 7 in [its public list](https://sites.astro.caltech.edu/ztf/bts/explorer.php), marked (B). I checked these two properly only on the evening of 26 December 2026. Until then I had wrongly called 13 of them "reported nowhere": ZTF22aaqpwef, ZTF22aanmbrz, ZTF22aaokiza, ZTF22aarswdk, ZTF21aaxlkez, ZTF18aboivnq, ZTF19abhithl, ZTF19abycefe, ZTF20abdnsvo, ZTF20abnnzaw, ZTF20aboqzwp, ZTF22aatyxwt and ZTF23aaguimt.
 - [Pavez-Herrera and others 2025](https://arxiv.org/abs/2503.19698), who train the ALeRCE computer to find torn stars, list two of them among 56 candidates: ZTF20acbcceu and ZTF18abpefnq. Their experts marked both as "unsure".
 - Phuong M. Cao, Anna Cao, Alex Cao and Ayan Mitra are registering ZTF objects of 2026 right now. One of my candidates, ZTF26abxjkem, became AT 2026aqgu through them on 25 December 2026, so I took it out. 129 of the 1480 are from 2025 and 2026 and may follow.
+- Yi Yu (160) and Erwan Tous (8) registered 168 of the 1480 on 27 December 2026, a few hours before the 29 above. Those names are theirs. I do not know how they found them, and I do not claim that this page had a part in it.
 
 If one of these is on a list I did not check, please open an issue and I will credit it.
 
 ## The files
+
+The lists show who registered what, as of 27 December 2026, 17:00 UT.
 
 - [list.csv](list.csv): the 485 probable ones, newest first
 - [possible.csv](possible.csv): the 995 possible ones
