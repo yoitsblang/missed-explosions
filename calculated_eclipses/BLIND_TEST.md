@@ -35,7 +35,7 @@ An alert can be absent although the star is dark. On 611 dark pictures of earlie
 
 All 160 looks, also those where nothing was seen: [blind_test.csv](blind_test.csv).
 
-I also ran the two public programs, [make_observations.py](make_observations.py) and [score2.py](score2.py), from nothing on the first list for this year. They count every eclipse once, by its best looks: 31 eclipses looked at, 10 hits, no miss, 10.3 dark looks for 8.3 expected (4.2 to 12.6). Verdict of the program: success.
+I also ran the two public programs, [make_observations.py](make_observations.py) and [score2.py](score2.py), from nothing on the first list for this year. Many looks at one eclipse count like at most four, so that a single well-watched eclipse cannot decide the test: 31 eclipses looked at, 10 hits, no miss, 10.3 dark looks for 8.3 expected (4.2 to 12.6). Verdict of the program: success.
 
 **One rule was changed after the first look, and here is why.** The first count gave 16 dark looks for 15.7 expected (share 50.4 %). Three of the 16 had alerts with a very large error. On at least one of those pictures seven neighbouring stars seemed to lose light in the same second: a cloud. So alerts with an error above 0.12 magnitudes are now left out, in the test year and in the earlier years alike. The table shows the count after this change. Both versions pass.
 
