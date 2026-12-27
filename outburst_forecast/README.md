@@ -1,5 +1,7 @@
 # Forecast: which white dwarfs will flare up in the next weeks?
 
+> **Note added 27 December 2026, 12:10 UT: this page has mistakes, see [CORRECTIONS.md](CORRECTIONS.md).** The text below is left as it was first published.
+
 **Issue 1, made on 27 December 2026 at 03:30 UT, before the time it is about.** It covers 28 December 2026 00:00 UT to 27 January 2027 00:00 UT. The date of the commit on GitHub is the proof. These files will not be changed after that; results and corrections go into new files.
 
 A dwarf nova is a pair of stars in which a white dwarf pulls gas from its neighbour. The gas collects in a disc, and every few weeks or months the disc tips over and the star becomes ten to a hundred times brighter for some days. Some do it like a slow clock, most are moody. Astronomers usually learn about an outburst when it is already running. **This is a list of 1,412 such stars with a chance for each: will it start an outburst in the next 14 days, in the next 30 days?** I found no earlier forecast of this kind for a whole sky survey (search of 26 December 2026).
