@@ -1,5 +1,7 @@
 # Eclipses calculated from the wobble of the stars
 
+> **Added 27 December 2026.** (1) A [blind test](BLIND_TEST.md) with a year of data I had never used: the dates hold. (2) Mistakes on this page, a better scoring program, and where on Earth each eclipse can be seen: [CORRECTIONS.md](CORRECTIONS.md). (3) Two more eclipses on 30 and 31 December 2026. The text below is left as it was first published.
+
 **Made on 27 December 2026, 10:27 UT, before the eclipses it is about. [forecast.csv](forecast.csv) lists 302 eclipses of 87 stars from January 2027 to December 2028. The date of the commit on GitHub is the proof. The file will not be changed; results and corrections go into new files.**
 
 Many stars are pairs that circle each other. If we happen to see the orbit exactly from the side, one star passes in front of the other once per round, and the light drops for some hours. If a round takes months or years, such an eclipse is easily missed: nobody knows on which night to look.

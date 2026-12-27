@@ -1,5 +1,7 @@
 # A second witness: 31 stars that were seen in eclipse only once
 
+> **Added 27 December 2026.** (1) A [blind test](../calculated_eclipses/BLIND_TEST.md) with a year of data I had never used: two of the stars were caught in one more eclipse at the calculated time. (2) Mistakes on this page, a better scoring program, and where on Earth each eclipse can be seen: [CORRECTIONS.md](CORRECTIONS.md). The text below is left as it was first published.
+
 Many stars are pairs that circle each other. If we see the orbit from the side, one star covers the other once per round and the light drops for some hours. If a round takes months, the drop is easily missed, and **one** drop proves little: it could be a fault or a chance event. Only a second one, on the right date, makes it a clock.
 
 Snowstar38 (GitHub, [Eclipses by Appointment](https://github.com/Snowstar38/eclipses-by-appointment)) has calculated such dates from the star wobbles in the new Gaia data, looked at them with the TESS satellite and accepted 5,228 stars. **256 more stars showed one convincing eclipse and were left out of the count until it repeats**, and 76 were put on hold. TESS watches a place for about a month and leaves again, so for slow pairs the second eclipse may take years.

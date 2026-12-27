@@ -1,0 +1,3 @@
+gaia_dr4,ra,dec,G,eclipse,grade,mid_ut,mid_mjd_utc,err_d,window_start_mjd,window_end_mjd,length_h,half_depth_length_d,depth_g_mag,depth_r_mag,depth_i_mag,period_d,random_date_chance,seen_before_by
+2198011021974583040,331.700086,56.167404,13.50,1,A,2026-12-30 20:15,61404.8440,0.0494,61404.5418,61405.1462,9.8,0.2463,0.120,0.124,0.122,152.31366,0.00162,
+421096911742904704,7.360237,54.663445,13.07,1,A,2026-12-31 23:36,61405.9834,0.0393,61405.6549,61406.3118,12.0,0.2946,0.056,0.095,0.076,68.89655,0.00428,"Snowstar38 (Eclipses by Appointment, probable)"
