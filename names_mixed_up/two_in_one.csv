@@ -1,0 +1,14 @@
+name,how_sure,type_in_register,redshift,first_start,first_brightest,first_nights,first_type,second_start,second_brightest,second_nights,second_type,years_apart,arcsec_apart,error_arcsec,ra,dec,ztf,certificates
+SN 2021sic,sure,SN Ia,0.0423,2021-07-06,18.33,19,type II (spectrum of 2021),2025-11-27,17.42,10,type Ia (spectrum of 2025),4.4,1.54,0.03,9.888865,12.245034,ZTF21abjvwdj ZTF25acdxdbq,"2021TNSCR2683....1C, 2025TNSCR4731....1S"
+SN 2021uuv,sure,SN Ia,0.044578,2021-07-23,18.83,53,no type,2024-11-18,17.32,32,type Ia,3.3,0.27,0.03,4.832619,32.680261,ZTF21abnujlh,2024TNSCR4595....1F
+SN 2022ack,sure,SN Ia,0.036955,2022-01-21,19.06,5,no type,2024-05-17,16.89,49,type Ia,2.3,1.21,0.08,239.109504,46.902051,ZTF22aaaefrm ZTF24aaoebqp,2024TNSCR1689....1W
+SN 2022fzx,sure,SN II,0.02911,2022-04-03,18.42,15,no type,2025-08-30,18.76,6,type II,3.4,0.79,0.05,115.749702,32.33167,ZTF22aadtowh ZTF22aaghgfh,2025TNSCR3839....1R
+SN 2023fsi,sure,SN Ia,0.092,2023-04-15,18.35,8,no type,2026-08-08,18.05,41,type Ia,3.3,0.53,0.07,302.537564,-5.4259,ZTF23aafqznb,2026TNSCR3449....1F
+SN 2021gqu,sure,SN Ia-pec,0.07959,2021-03-18,18.62,14,no type,2025-04-20,18.41,3,type Ia-pec,4.1,0.7,0.11,190.002482,1.156839,ZTF21aapriwm,2025TNSCR1720....1B
+SN 2019czs,sure,SN Ia,0.047828,2019-03-25,19.15,8,no type,2025-04-15,17.76,13,type Ia,6.1,0.81,0.06,145.986603,16.755206,ZTF19aanevcu,2025TNSCR1540....1F
+SN 2022qtn,sure,SN Ia,0.066,2022-08-05,19.1,17,no type,2023-04-11,18.08,6,type Ia,0.7,1.45,0.06,106.300213,50.203407,ZTF22aayvxyq ZTF23aaetmwj,2023TNSCR.959....1F
+SN 2020wnx,sure,SN II,0.066,2020-10-14,19.6,7,type II,2024-09-11,18.94,6,no type (GOTO24ezl),3.9,2.48,0.18,79.762655,-17.826762,ZTF20acjfkbb ZTF24abcqcxf,2020TNSCR3253....1I
+SN 2021aicr,"probable, in the core",SN Ia,0.04,2021-09-06,19.07,8,no type,2025-01-16,16.65,20,type Ia,3.4,0.41,0.12,114.40446,19.671997,ZTF18aafaczt,2025TNSCR.277....1A
+SN 2019seq,"probable, in the core",SN Ia,0.103,2019-10-01,19.1,25,no type,2021-10-30,19.0,10,type Ia,2.1,0.68,0.05,18.410276,40.852786,ZTF19acbzdvp,2021TNSCR3874....1S
+SN 2021qtn,"probable, in the core",SN Ia,0.063044,2021-06-16,18.55,5,no type,2021-11-11,18.06,5,type SN Ia,0.4,0.41,0.13,355.382336,14.124136,ZTF21abfxibf,2021TNSCR4017....1G
+SN 2019wno,"probable, in the core",SN Ia,0.08,2019-12-11,18.45,11,type Ia,2021-11-13,18.12,4,no type,1.9,0.3,0.1,351.442857,32.874279,ZTF19acykjad,2020TNSCR..25....1D
