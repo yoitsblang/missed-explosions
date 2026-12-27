@@ -1,6 +1,6 @@
 # Eclipses calculated from the wobble of the stars
 
-> **Added 27 December 2026.** (1) A [blind test](BLIND_TEST.md) with a year of data I had never used: the dates hold. (2) Mistakes on this page, a better scoring program, and where on Earth each eclipse can be seen: [CORRECTIONS.md](CORRECTIONS.md). (3) Two more eclipses on 30 and 31 December 2026. The text below is left as it was first published.
+> **Added 27 December 2026.** (1) A [blind test](BLIND_TEST.md) with a year of data I had never used: the dates hold. (2) Mistakes on this page, a better scoring program, and where on Earth each eclipse can be seen: [CORRECTIONS.md](CORRECTIONS.md). (3) Two more eclipses on 30 and 31 December 2026. (4) [Eleven more stars](MORE_STARS.md) with 25 dated eclipses. The text below is left as it was first published.
 
 **Made on 27 December 2026, 10:27 UT, before the eclipses it is about. [forecast.csv](forecast.csv) lists 302 eclipses of 87 stars from January 2027 to December 2028. The date of the commit on GitHub is the proof. The file will not be changed; results and corrections go into new files.**
 
