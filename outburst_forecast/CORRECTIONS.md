@@ -13,3 +13,5 @@
 7. **The scoring date is too early.** The list of pictures becomes public about 61 days after each night, not 45. Issue 1 can be scored from about 30 March 2027, not from 12 March.
 
 **What this means.** Do not rely on the numbers under "Does it work?" in the README until the test has been repeated without these mistakes. The chances themselves may still be useful for the stars with one number. Both issues will be scored, and both results will be shown.
+
+**27 December 2026, 13:15 UT: the corrected forecast is here: [ISSUE_1b.md](ISSUE_1b.md).** The repeated test, without the mistakes above, gives an error 6.5 % smaller than that of the average rate for 14 days and 4.2 % for 30 days. The date ranges held no more often than random dates and were dropped.

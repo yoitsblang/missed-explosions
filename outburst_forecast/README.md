@@ -1,6 +1,6 @@
 # Forecast: which white dwarfs will flare up in the next weeks?
 
-> **Note added 27 December 2026, 12:10 UT: this page has mistakes, see [CORRECTIONS.md](CORRECTIONS.md).** The text below is left as it was first published.
+> **Note added 27 December 2026, 12:10 UT: this page has mistakes, see [CORRECTIONS.md](CORRECTIONS.md). Please use the corrected forecast, [issue 1b](ISSUE_1b.md), published before the window opened.** The text below is left as it was first published.
 
 **Issue 1, made on 27 December 2026 at 03:30 UT, before the time it is about.** It covers 28 December 2026 00:00 UT to 27 January 2027 00:00 UT. The date of the commit on GitHub is the proof. These files will not be changed after that; results and corrections go into new files.
 
