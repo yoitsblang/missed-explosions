@@ -60,6 +60,10 @@ Numbers: [frozen_light.csv](frozen_light.csv).
 
 Most supernovae are gone after a few months. S190 lost only half a magnitude in its first 356 days in Gaia's data and was followed for 634 days. The WISE satellite then saw it glow in the infrared. It has [its own page](slow/README.md), with what is known and what is not.
 
+**New, 28 December 2026: [two more that took their time](slow/S213_S166.md).** S213 was photographed from Chile while it was **still getting brighter**, shone for a year, and dust around it glowed in the infrared until 2019.
+
+![S213 before, rising, and after a year](slow/S213.png)
+
 ## What the surveys missed: the bright middles of galaxies
 
 This is the useful part. Around the same large galaxies Gaia recorded two kinds of explosions: 870 that some survey had announced at the time, and 108 that nobody had. (Both brighter than magnitude 19.) They are not in the same places.
