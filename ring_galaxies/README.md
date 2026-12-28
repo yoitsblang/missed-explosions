@@ -1,4 +1,4 @@
-# Two ring galaxies that are on no ring list I found
+# Four ring galaxies that are on no ring list I found
 
 Found on the way, while looking through the public colour pictures of the Legacy Surveys (DR11) in the southern sky, where few people have searched for rings. The galaxies themselves have been in automatic catalogues for years. What seems to be unrecorded is their shape.
 
@@ -47,11 +47,29 @@ This is the distance of the golden middle. Whether the ring lies at the same dis
 
 A golden bar inside a pale blue ring, 19 to 21 arcseconds from the centre. Parts of the ring look like tightly wound arms. At its distance the ring is about **250,000 light-years across**. Barred galaxies with an outer ring are a known kind, so only the size is unusual.
 
+## Two more, found on 28 December 2026
+
+![A pale lens-shaped galaxy with a faint blue ring floating around it](J2315-7116.jpg)
+
+**WISEA J231505.17-711619.9** (RA 348.77156, Dec -71.27222), z 0.0290 (measured, 6dF)
+
+A lens-shaped galaxy of old stars, and around it, loose and very faint, a blue ring. In the normal picture (left) it is all but invisible. The ring runs 17 to 22 arcseconds from the centre, so it is about **73,000 light-years across**. It looks closer to Hoag's Object than anything else on this page except the Eye. The thin streak at the lower right of the core is another small galaxy seen from the edge; I do not know if it belongs to it.
+
+**How sure is the ring?** Less sure than the Eye. The free tracing scores 0.30. None of 80 random places (best 0.27) and none of 23 other bright objects of the same picture (best 0.29) did as well, but it is close. The ring is brighter than the sky outside it in all 12 directions (11 of them by 4 noise units or more), and clearly brighter than the gap inside it in 8 of 12.
+
+![A golden egg inside faint blue rings](J2211-6833.jpg)
+
+**WISEA J221133.94-683301.9** (RA 332.89144, Dec -68.55053)
+
+A golden egg inside faint blue rings that turn into arms. The brightest ring is 11 to 18 arcseconds from the centre, the faint arms reach out to about 22. This one is beyond doubt (score 0.69, best of 109 comparison places 0.46). Nobody had measured its distance. With the same SPHEREx method as for the Eye I get **redshift 0.082 ± 0.011**, so the light has travelled about 1.1 billion years and the bright ring is about **150,000 light-years across**.
+
+Both were in automatic catalogues before. NED has no note and no shape class for either. In the pictures, the right half shows the same place with the faint light brought out.
+
 ## Where I looked
 
-Neither is in these ring lists (within 60 arcseconds): Chen 2025, Buta 1995, Shamir (DES), Krishnakumar & Kalmbach 2022, Timmis & Shamir 2017, Yang & Li 2026 (Hoag-type galaxies), nor among the places discussed in the Legacy Surveys forum.
+None of the four is in these ring lists (within 60 arcseconds): Chen 2025, Buta 1995, Shamir (DES), Krishnakumar & Kalmbach 2022, Timmis & Shamir 2017, Yang & Li 2026 (Hoag-type galaxies), nor among the places discussed in the Legacy Surveys forum.
 
-**Not checked yet:** SIMBAD (its server did not answer on 27 December 2026), and the table of the new catalogue of galaxies with polar structures (Bahr 2026, arXiv 2601.02579), which I could not find for download. If you know an earlier mention of either ring, it belongs here and the credit goes there.
+**Not checked yet:** SIMBAD (its server did not answer on 27 December 2026), and the table of the new catalogue of galaxies with polar structures (Bahr 2026, arXiv 2601.02579), which I could not find for download. If you know an earlier mention of any of these rings, it belongs here and the credit goes there.
 
 ## What would make it more convincing
 
