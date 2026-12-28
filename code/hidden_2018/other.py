@@ -38,4 +38,4 @@ def near(L,R=10):
     return H
 if __name__=='__main__':
     import json,collections; T=build(); print('total',len(T),collections.Counter(t[2] for t in T)); c=[t[4] for t in T if t[2]=='Catalina']; print('Catalina dates',min(x for x in c if x),max(c),sum(not x for x in c),'without'); print(collections.Counter(x[:4] for x in c))
-    R=json.load(open('C:/Users/HP-Omen/Documents/Sky Hunt/drafts/tns_reports/reports.json')); R=R if isinstance(R,list) else list(R.values()); print(len(R),str(R[0])[:500])
+    R=json.load(open('./drafts/tns_reports/reports.json')); R=R if isinstance(R,list) else list(R.values()); print(len(R),str(R[0])[:500])

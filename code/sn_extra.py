@@ -1,6 +1,6 @@
 # chance photos: text + table + picture from chance.json / chctl.json -> extra.md, supernovae/chance_photos.csv, chance_photos.jpg
 import json,csv,os,glob,datetime,numpy as np; from PIL import Image,ImageDraw,ImageFont
-P='F:/Clusters/nova/sn/'; D='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/'; O=json.load(open(P+'chance.json')); N=json.load(open(P+'names.json')); K=json.load(open(P+'chctl.json')) if os.path.exists(P+'chctl.json') else {}
+P='F:/Clusters/nova/sn/'; D='./supernovae/'; O=json.load(open(P+'chance.json')); N=json.load(open(P+'names.json')); K=json.load(open(P+'chctl.json')) if os.path.exists(P+'chctl.json') else {}
 good=lambda q:'snr' in q and q['snr']>8 and max(abs(v) for v in q['off'])<=.5 and q['n']>=8
 day=lambda y:(datetime.datetime(2000,1,1,12)+datetime.timedelta(days=(y-2000)*365.25)).strftime('%Y-%m-%d')
 EYE={('S2','g'),('S59','z')}  # clear by eye, but only 6 and 7 stars to line up the photos

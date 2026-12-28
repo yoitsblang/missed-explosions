@@ -1,7 +1,7 @@
 # builds the public folder supernovae/ from checked events: list.csv, light_curves.csv, sheet pictures, table.md
 import sys,json,os,csv,datetime,numpy as np,matplotlib; sys.path[:0]=['F:/Clusters/nova/sn']; matplotlib.use('Agg'); import matplotlib.pyplot as plt; import vis,sheet
 from cand import G
-D='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/'; os.makedirs(D,exist_ok=True)
+D='./supernovae/'; os.makedirs(D,exist_ok=True)
 C=json.load(open('F:/Clusters/nova/sn/checked.json')); T={x['id']:x for x in json.load(open('F:/Clusters/nova/sn/table.json'))}; H=json.load(open('F:/Clusters/nova/sn/hostz.json')); S={k:json.load(open(k)) if os.path.exists(k) else {} for k in['F:/Clusters/nova/sn/names.json','F:/Clusters/nova/sn/z.json','F:/Clusters/nova/sn/notes.json','F:/Clusters/nova/sn/tnsday.json']}; N,Z,NOTE,DAY=S.values()
 des={r['designation']:(float(r['ra']),float(r['dec'])) for k in range(6) for r in csv.DictReader(open(f'F:/Clusters/nova/sn/xsc_{k}.csv'))}; dk=list(des); da=np.array([des[k] for k in dk])
 extra={'5369457719932938880':(176.03201,-52.21005),'5843625407951388672':(200.26901,-70.75295)}

@@ -19,7 +19,7 @@ def ask(L,R=5,t=40,n=25):
 if __name__=='__main__':
     C=[('CTL_3C273',187.27792,2.05239),('CTL_SN2011fe',210.77421,54.27372)]
     H=ask(C+[tuple(x) for x in json.load(open('sel_pos.json'))]); print('new ones',len(H)); [print(k,v[:4]) for k,v in H.items()]
-    import csv as c; D='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/'; R=[(r['name'],float(r['ra_deg']),float(r['dec_deg'])) for f in('list.csv','small_galaxies.csv') for r in c.DictReader(open(D+f,encoding='utf8'))]
+    import csv as c; D='./supernovae/'; R=[(r['name'],float(r['ra_deg']),float(r['dec_deg'])) for f in('list.csv','small_galaxies.csv') for r in c.DictReader(open(D+f,encoding='utf8'))]
     H=ask(C+R,3); print('published',len(R),'with something within 3"',len(H)); json.dump(H,open('simbad_pub.json','w'))
     for k,v in H.items():
         w=[x for x in v if x[2] not in('G','rG','LSB','GiG','GiC','GiP','BiC','PaG','IG','EmG','H2G','SBG')]

@@ -1,6 +1,6 @@
 # match both public lists with the register's hourly files of today (UT hours given) ; reports within 60"
 import urllib.request,zipfile,io,csv,math,time,sys
-P='F:/Clusters/nova/sn/'; D='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/'; H={'User-Agent':'tns_marker{"tns_id":0,"type":"guest","name":"Claude (AI research assistant)"}'}
+P='F:/Clusters/nova/sn/'; D='./supernovae/'; H={'User-Agent':'tns_marker{"tns_id":0,"type":"guest","name":"Claude (AI research assistant)"}'}
 L=[r for f in('list.csv','small_galaxies.csv') for r in csv.DictReader(open(D+f,encoding='utf8'))]; tot=0
 for h in sys.argv[1:]:
     try: b=urllib.request.urlopen(urllib.request.Request(f'https://www.wis-tns.org/sites/default/files/tns_public_objects/tns_public_objects_{h}.csv.zip',headers=H),timeout=60).read()

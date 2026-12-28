@@ -2,8 +2,8 @@
 import json,re,time,sys,os,urllib.request
 P='F:/Clusters/nova/sn/'; T={x['id']:x for x in json.load(open(P+'table.json'))}; F={x['id']:x for x in json.load(open(P+'far_ok.json'))}; N=json.load(open(P+'names.json')); ex={'5369457719932938880':(176.03201,-52.21005),'5843625407951388672':(200.26901,-70.75295)}
 f=P+'expo.json'; O=json.load(open(f)) if os.path.exists(f) else {}; t0=time.time(); import csv
-L=[(r['gaia_dr4'],float(r['ra_deg']),float(r['dec_deg'])) for r in csv.DictReader(open('C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/list.csv',encoding='utf8'))]+[(i,x['ra'],x['dec']) for i,x in F.items()]
-LC={}; [LC.setdefault(r['gaia_dr4'],[]).append((float(r['decimal_year']),float(r['G']))) for r in csv.DictReader(open('C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/light_curves.csv'))]; LC.update({i:[(v[0],v[1]) for v in x['V']] for i,x in F.items()})
+L=[(r['gaia_dr4'],float(r['ra_deg']),float(r['dec_deg'])) for r in csv.DictReader(open('./supernovae/list.csv',encoding='utf8'))]+[(i,x['ra'],x['dec']) for i,x in F.items()]
+LC={}; [LC.setdefault(r['gaia_dr4'],[]).append((float(r['decimal_year']),float(r['G']))) for r in csv.DictReader(open('./supernovae/light_curves.csv'))]; LC.update({i:[(v[0],v[1]) for v in x['V']] for i,x in F.items()})
 for i,a,d in L:
     lay=(['ls-dr10'] if d<33 else [])+(['ls-dr9-north'] if d>31 else [])
     if i in O or time.time()-t0>float(sys.argv[1]): continue

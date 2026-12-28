@@ -1,7 +1,7 @@
 # public files for the hidden supernovae -> repo/hidden_2018/: list.csv, less_certain.csv, light_curves.csv, curves_*.jpg, galaxies_*.jpg ; numbers -> hpub.json
 import json,csv,os,math,datetime,numpy as np,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 import verdict,sheet,clean; from PIL import Image
-P='F:/Clusters/nova/holes/'; R='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/hidden_2018/'; os.makedirs(R,exist_ok=True)
+P='F:/Clusters/nova/holes/'; R='./hidden_2018/'; os.makedirs(R,exist_ok=True)
 day=lambda m:(datetime.date(1858,11,17)+datetime.timedelta(int(m))).isoformat() if m else ''
 def sx(a,d):
     a=round(a/15*3600,2); g='-' if d<0 else '+'; d=round(abs(d)*3600,1); return f'{int(a//3600):02d}:{int(a%3600//60):02d}:{a%60:05.2f}',f'{g}{int(d//3600):02d}:{int(d%3600//60):02d}:{d%60:04.1f}'

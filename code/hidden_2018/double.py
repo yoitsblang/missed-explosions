@@ -1,5 +1,5 @@
 import json,numpy as np,math,urllib.request,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt; from PIL import Image; from scipy.ndimage import map_coordinates
-P='F:/Clusters/nova/holes/'; R='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/hidden_2018/'; o='ZTF18abvbdan'; a0,d0=next((u['ra'],u['dec']) for u in json.load(open(P+'sel.json')) if u['oid']==o)
+P='F:/Clusters/nova/holes/'; R='./hidden_2018/'; o='ZTF18abvbdan'; a0,d0=next((u['ra'],u['dec']) for u in json.load(open(P+'sel.json')) if u['oid']==o)
 import os
 f=P+'sl/gaia18bjh.json'
 if not os.path.exists(f):

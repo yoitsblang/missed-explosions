@@ -1,7 +1,7 @@
 # all public + waiting events against VSX, Milliquas, Catalina CVs (VizieR mirror at Harvard) and SIMBAD (mirror).  xcheck_all.py <part>/<parts>  -> xcheck_all_<part>.json
 import csv,json,sys,time,urllib.request,urllib.parse
 from concurrent.futures import ThreadPoolExecutor as TP
-P='F:/Clusters/nova/sn/'; D='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/'; p,n=map(int,sys.argv[1].split('/')); t0=time.time()
+P='F:/Clusters/nova/sn/'; D='./supernovae/'; p,n=map(int,sys.argv[1].split('/')); t0=time.time()
 R=[(r['name'],r['ra_deg'],r['dec_deg']) for f in('list.csv','small_galaxies.csv') for r in csv.DictReader(open(D+f,encoding='utf8'))][p::n]
 R=[('CONTROL 3C273','187.27792','2.05239'),('CONTROL SS Cyg','325.67842','43.58611')][p:p+1]+R
 def get(u):

@@ -1,5 +1,5 @@
 import sys,csv,pickle,numpy as np,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt; sys.path[:0]=['F:/Clusters','F:/Clusters/nova','F:/Clusters/nova/sn']; from vis import visits; csv.field_size_limit(10**9)
-O='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/nova-scuti-2013-14/'; S='4159818011092365952'; bg,ink,soft,grid='#fcfcfb','#0b0b0b','#52514e','#e1e0d9'
+O='./nova-scuti-2013-14/'; S='4159818011092365952'; bg,ink,soft,grid='#fcfcfb','#0b0b0b','#52514e','#e1e0d9'
 plt.rcParams.update({'font.family':'DejaVu Sans','axes.edgecolor':'#c3c2b7','xtick.color':'#898781','ytick.color':'#898781','figure.facecolor':bg,'axes.facecolor':bg}); yr=lambda m:2000+(np.asarray(m,float)-51544.5)/365.25; f=lambda x:float(x) if x not in('','null') else np.nan
 # 1 pictures
 C=pickle.load(open('nova/cut/c.pkl','rb')); K=[('y.56536','1 September 2013, near infrared'),('r.56545','17 September 2013, red'),('y.56764','17 April 2014, near infrared')]; fg,ax=plt.subplots(1,3,figsize=(11,4.2))

@@ -1,5 +1,5 @@
 import json,csv
-P='F:/Clusters/nova/holes/'; R='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/hidden_2018/'; S=json.load(open(P+'hpub.json')); C=json.load(open(P+'cmp.json')); L=list(csv.DictReader(open(R+'list.csv',encoding='utf8')))
+P='F:/Clusters/nova/holes/'; R='./hidden_2018/'; S=json.load(open(P+'hpub.json')); C=json.load(open(P+'cmp.json')); L=list(csv.DictReader(open(R+'list.csv',encoding='utf8')))
 rng=lambda q:f'{q[0]:.1f} to {q[2]:.1f}'.replace('-','−'); mid=lambda q:f'{q[1]:.1f}'.replace('-','−'); T='\n'.join(f"| {r['name']} | {r['ra']} {r['dec']} | {r['brightest_seen']} | {r['explosion_alone_mag']} ({r['filter']}) | {r['fades_mag'] or 'out of sight'} | {r['arcsec_from_centre']}″ | {r['true_brightness'].replace('-','−')} | {r['ztf_object']} |" for r in L)
 pics='\n\n'.join(f'![light curves]({"curves"}_{k}.jpg)\n\n![galaxies](galaxies_{k}.jpg)' for k in range(1,S['sheets']+1)); near=', '.join(S['near'][:-1])+' and '+S['near'][-1]
 open(R+'README.md','w',encoding='utf8',newline='\n').write(f'''# {S['n']} probable supernovae hidden in the survey's own master pictures

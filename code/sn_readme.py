@@ -1,6 +1,6 @@
 # writes supernovae/README.md, supernovae/LIST.md from list.csv + tests.   readme.py
 import csv,json,sys,io,contextlib,re; sys.path[:0]=['F:/Clusters/nova/sn']
-P='F:/Clusters/nova/sn/'; D='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/'
+P='F:/Clusters/nova/sn/'; D='./supernovae/'
 R=list(csv.DictReader(open(D+'list.csv',encoding='utf8'))); n=len(R); T={x['id']:x for x in json.load(open(P+'table.json'))}; import os
 b=io.StringIO()
 with contextlib.redirect_stdout(b): import centre

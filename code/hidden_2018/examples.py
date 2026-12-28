@@ -1,5 +1,5 @@
 import json,numpy as np,math,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt; from PIL import Image
-P='F:/Clusters/nova/holes/'; R='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/hidden_2018/'; N=json.load(open(P+'hnames.json')); U={u['oid']:u for u in json.load(open(P+'sel.json'))}
+P='F:/Clusters/nova/holes/'; R='./hidden_2018/'; N=json.load(open(P+'hnames.json')); U={u['oid']:u for u in json.load(open(P+'sel.json'))}
 L=['ZTF18aasnyal','ZTF18abcedbj','ZTF18aarpvva','ZTF18aajrduw','ZTF18aapcpez','ZTF18aaltxke']; L=[o for o in L if o in N]; mon=['','January','February','March','April','May','June','July','August','September','October','November','December']; dt=lambda s:f'{mon[int(s[5:7])]} {s[:4]}'
 f,A=plt.subplots(len(L),4,figsize=(13,3.05*len(L)),gridspec_kw=dict(width_ratios=[1,1,1,1.7]))
 for r,o in zip(A,L):

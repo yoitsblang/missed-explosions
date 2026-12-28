@@ -1,6 +1,6 @@
 # supernova light frozen into the ZTF reference picture: afterwards every ZTF detection at that spot is negative. ghost.py -> ghost.json {name:[...objects within 2.5"]}
 import json,csv,math,time,os,urllib.request,urllib.parse
-P='F:/Clusters/nova/sn/'; D='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/'
+P='F:/Clusters/nova/sn/'; D='./supernovae/'
 L=[(r['name'],r['gaia_dr4'],float(r['ra_deg']),float(r['dec_deg']),r['brightest_visit']) for f in('list.csv','small_galaxies.csv') for r in csv.DictReader(open(D+f,encoding='utf8'))]+[(r['name'],r['gaia_dr4_id'],float(r['ra']),float(r['dec']),r['brightest']) for r in csv.DictReader(open(P+'brk3/events.csv'))]
 f=P+'ghost.json'; O=json.load(open(f)) if os.path.exists(f) else {}
 def g(u):

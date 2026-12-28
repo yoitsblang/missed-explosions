@@ -1,7 +1,7 @@
 # section "frozen into the master picture": ghost.json + ztfref.json + ztf/*.npz -> frozen_light.csv, frozen_light.jpg, ghost.md
 import json,csv,os,numpy as np
 from PIL import Image,ImageDraw,ImageFont
-P='F:/Clusters/nova/sn/'; D='C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/'; G=json.load(open(P+'ghost.json')); N=json.load(open(P+'names.json')); W='2017-11-01','2018-12-01'
+P='F:/Clusters/nova/sn/'; D='./supernovae/'; G=json.load(open(P+'ghost.json')); N=json.load(open(P+'names.json')); W='2017-11-01','2018-12-01'
 L={r['gaia_dr4']:r for f in('list.csv','small_galaxies.csv') for r in csv.DictReader(open(D+f,encoding='utf8'))}; REF={}
 for l in open(P+'ztfpic.log',encoding='utf8'):
     w=l.split()

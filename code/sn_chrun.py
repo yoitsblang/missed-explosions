@@ -29,7 +29,7 @@ def one(i,a,d,V,name):
     return out
 if __name__=='__main__':
     f=P+'chance.json'; O=json.load(open(f)) if os.path.exists(f) else {}; E=json.load(open(P+'expo.json')); N=json.load(open(P+'names.json')); X={x['id']:x for x in json.load(open(P+'far_ok.json'))}; T={x['id']:x for x in json.load(open(P+'table.json'))}; t0=time.time(); only=sys.argv[2:]
-    LC={}; [LC.setdefault(r['gaia_dr4'],[]).append((float(r['decimal_year']),float(r['G']))) for r in csv.DictReader(open('C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/light_curves.csv'))]; PO={r['gaia_dr4']:(float(r['ra_deg']),float(r['dec_deg'])) for r in csv.DictReader(open('C:/Users/HP-Omen/Documents/Sky Hunt/missed-explosions/supernovae/list.csv',encoding='utf8'))}
+    LC={}; [LC.setdefault(r['gaia_dr4'],[]).append((float(r['decimal_year']),float(r['G']))) for r in csv.DictReader(open('./supernovae/light_curves.csv'))]; PO={r['gaia_dr4']:(float(r['ra_deg']),float(r['dec_deg'])) for r in csv.DictReader(open('./supernovae/list.csv',encoding='utf8'))}
     import threading; lk=threading.Lock()
     def job(i):
         if (i in O and not only) or time.time()-t0>float(sys.argv[1]): return
