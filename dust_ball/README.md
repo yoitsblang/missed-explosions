@@ -21,6 +21,16 @@ The lower row is a real galaxy (number 5 below) that is just as bright in red li
 
 So the disc does not shine by itself. It is lit by the stars of the Milky Way, like a cloud over a city at night.
 
+## A sniff for soot: a strong hint, not a proof
+
+Dust in the Milky Way carries tiny flakes of soot (chemists call them PAHs). Starlight makes them glow at one exact infrared colour, 3.29 micron. A cloud in our own galaxy shows that glow at 3.29. In a far galaxy it would be moved to longer waves. NASA's SPHEREx satellite photographs the whole sky in about 100 infrared colours, so I looked there on 28 December 2026.
+
+![Extra light at the colour of soot](soot.png)
+
+*Light above the even glow beside it. The lines show how much empty places nearby scatter. Table: [soot.csv](soot.csv).*
+
+The ball has extra light at exactly that colour, 3.5 times the scatter. Another dust cloud from my list looks the same (3.4 times), a galaxy shows nothing (0.6 times). None of the empty places is as bright as the ball. **But before I looked I had set the limit at 4 times, so by my own rule this is no answer yet.** The satellite keeps coming back to the same place, and more pictures will decide it.
+
 ## How big?
 
 Nobody knows how far away it is. The large Lupus dust clouds in that part of the sky are about 500 light-years away. **If** it belongs to them:
@@ -58,7 +68,7 @@ I looked at 511 faint glows with the colour of starlight, 5 to 10 degrees from t
 
 ## Whose pictures
 
-DECaPS DR2 (Saydjari and others 2023), Digitized Sky Survey (UK Schmidt), VISTA Hemisphere Survey, WISE and the 12 micron map without stars by Meisner and Finkbeiner 2014, SuperCOSMOS H-alpha Survey. Served by the CDS in Strasbourg (hips2fits). Dust map: Schlegel, Finkbeiner and Davis 1998. NASA/IPAC Extragalactic Database.
+DECaPS DR2 (Saydjari and others 2023), SPHEREx (NASA/JPL-Caltech, public pictures served by IRSA), Digitized Sky Survey (UK Schmidt), VISTA Hemisphere Survey, WISE and the 12 micron map without stars by Meisner and Finkbeiner 2014, SuperCOSMOS H-alpha Survey. Served by the CDS in Strasbourg (hips2fits). Dust map: Schlegel, Finkbeiner and Davis 1998. NASA/IPAC Extragalactic Database.
 
 Code in [code](code).
 

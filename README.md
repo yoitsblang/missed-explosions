@@ -4,7 +4,7 @@ Star explosions, most of them of 2013 to 2019, that sit in public survey data an
 
 | Folder | What is in it |
 |---|---|
-| [supernovae](supernovae/README.md) | 211 probable supernovae in other galaxies, 2014 to 2019 (46 of them also caught by a telescope in Chile): places, dates, light curves, pictures, and a direct count of how many explosions the surveys missed in the bright middles of galaxies |
+| [supernovae](supernovae/README.md) | 211 probable supernovae in other galaxies, 2014 to 2019 (46 of them also caught by a telescope in Chile): places, dates, light curves, pictures, and a direct count of how many explosions the surveys missed in the bright middles of galaxies. **117 of them have official names now, 105 of those reported by Brandon Lang** |
 | [supernovae/slow](supernovae/slow/README.md) | S190, a probable supernova that lost only half a magnitude in its first 356 days in Gaia's data (2014 to 2016), with a late infrared glow. Three telescopes saw it in visible light and a fourth in infrared |
 | [hidden_2018](hidden_2018/README.md) | 231 probable supernovae of 2018 that got baked into ZTF's own master pictures, so that the survey only ever saw them as missing light. The Gaia satellite saw 41 of them too, for a short time. H26 shone at the same time as another one in the same galaxy |
 | [filed_as_stars](filed_as_stars/README.md) | 82 probable supernovae of 2018 and early 2019 that a catalogue lists as variable stars, 58 of them new here. The brightest, F1, lit up a galaxy 370 million light-years away |
