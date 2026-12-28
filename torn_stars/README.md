@@ -5,7 +5,7 @@ In the middle of almost every big galaxy sits a giant black hole. Most of them a
 This page lists 29 flares that look like that, found in the public data of the Zwicky Transient Facility (ZTF). None of them is in the Transient Name Server, the official register of new lights in the sky (26 December 2026). Twelve of the 29 I could not find on any list. The others stand in published tables of flares, without a class or with a computed guess. Two of them were listed as possible bright supernovae, and one as a black hole that may have switched on. The section "Who was first" says which.
 
 <!-- register -->
-**10 of the 29 have official names now** (state: 28 December 2026, 17:00 UT). Brandon Lang reported them to the register on 28 December 2026 as possible flares of galaxy cores. They are the ones found on no other list. See the column `register_name` in [candidates.csv](candidates.csv).
+**16 of the 29 have official names now** (state: 28 December 2026, 18:00 UT). Brandon Lang reported them to the register on 28 December 2026 as possible flares of galaxy cores. They are the ones found on no other list. See the column `register_name` in [candidates.csv](candidates.csv).
 <!-- /register -->
 
 Seven more, found the other way round (from their X-rays), are on the page [soft_xrays](../soft_xrays/README.md).

@@ -63,3 +63,5 @@ Slip: run3.py stopped with an error while printing, after everything was saved. 
 **Rochester supernova list (roch.py).** It has a type for 24 of the 285. One is 2016jbu, well studied and published (Kilpatrick and others 2018, Brennan and others 2022: an interacting transient): credited, never sent. Of the other 23, 22 agree; 2016N does not.
 
 **New, stricter rule for type reports to the register (12:00 ET, none sent yet):** the old rule, and also: true brightness between -20.0 and -16.5 for Ia, between -20.0 and -14 for II; no disagreement with the Gaia team's guess; lead of at least 0.45, or at least 0.30 together with one independent support (same guess by the Gaia team, or a measured galaxy redshift within 0.01).
+
+**By eye, 12:06 ET, before sending:** of the 142 that pass the stricter rule I hold back 15 with a noisy or odd spectrum: 2015is, 2016bfa, 2016dwq, 2016eby, 2016gif, 2016gka, 2017ebn, 2017gmy, 2017inf, 2018agd, 2018gf, 2017evk, 2019cwl, 2018buu, 2017iri. Leaves 127 type reports.
