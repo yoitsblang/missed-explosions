@@ -8,6 +8,8 @@ Found on the way, while looking through the public colour pictures of the Legacy
 
 **WISEA J134113.68-341841.4** (RA 205.30676, Dec -34.31156)
 
+We call it **Lang's Eye**. That is a nickname, given on 27 December 2026 by the person who runs this project. It is not an official name: galaxies keep their catalogue numbers.
+
 A round golden ball of old stars, then almost empty space, then a thin blue ring of young stars all the way round. I see no bar and no arms that would connect the two. That is rare. The famous case is Hoag's Object, found by Art Hoag in 1950.
 
 | | |
