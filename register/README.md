@@ -1,6 +1,6 @@
 # In the official register
 
-**858 new lights in the sky have an official name because Brandon Lang reported them** (state: 28 December 2026, 19:00 UT). The Transient Name Server (TNS) is where the world's astronomers keep the list of supernovae and other new lights. The first report there counts as the discovery.
+**859 new lights in the sky have an official name because Brandon Lang reported them** (state: 28 December 2026, 20:00 UT). The Transient Name Server (TNS) is where the world's astronomers keep the list of supernovae and other new lights. The first report there counts as the discovery.
 
 A name with "AT" means: something new was seen here. It does not say what it was. "SN" means: this was a supernova, an exploding star. That needs a spectrum, and for old events nobody can take one any more.
 
@@ -10,7 +10,7 @@ The pictures and measurements were made by the ZTF, Gaia and Rubin teams, and ev
 
 | Kind | Names | Page |
 |---|---|---|
-| flares that ZTF sent alerts about, but nobody passed on | 478 | [never_registered](../never_registered/README.md) |
+| flares that ZTF sent alerts about, but nobody passed on | 479 | [never_registered](../never_registered/README.md) |
 | probable supernovae in the data of the Gaia satellite, 2014 to 2019 | 170 | [supernovae](../supernovae/README.md) |
 | probable supernovae that had been filed as variable stars | 68 | [filed_as_stars](../filed_as_stars/README.md) |
 | probable supernovae of 2018 hidden in the survey's own master pictures | 68 | [hidden_2018](../hidden_2018/README.md) |
@@ -22,7 +22,7 @@ The pictures and measurements were made by the ZTF, Gaia and Rubin teams, and ev
 
 **250 of them stood in other scientists' published tables already**, as candidates without a register entry. The reports name those authors, and the column `credit_to_earlier_lists` in the table does too. They saw them first. What is new there is only the official name.
 
-Year of the explosion: 2014: 23, 2015: 74, 2016: 23, 2017: 28, 2018: 220, 2019: 141, 2020: 163, 2021: 30, 2022: 37, 2023: 29, 2024: 19, 2025: 30, 2026: 41.
+Year of the explosion: 2014: 23, 2015: 74, 2016: 23, 2017: 28, 2018: 220, 2019: 141, 2020: 163, 2021: 30, 2022: 37, 2023: 29, 2024: 19, 2025: 30, 2026: 42.
 
 ## The 25 brightest
 
