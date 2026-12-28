@@ -54,6 +54,7 @@ For the next ones, middle of the main eclipse, time at the Earth: 6 July 2027 14
 - **Single plates are weak.** Their usual scatter is 0.08 mag. One plate of 1931 is dark at the wrong time (0.25 mag, some neighbours are darker there too), and one of 1938 is almost normal where it should be dark. Only all plates together carry weight. All of them are in [plates.csv](plates.csv), the normal ones too.
 - Two stars of similar brightness stand 38 and 65 arcseconds away. On some plates their light may run into this one. TESS pixels are 21 arcseconds wide; Ryan (below) checked in the pixels that the eclipse comes from this star.
 - The third star itself has not been seen. Its weight rests on an assumed weight of the pair.
+- That Gaia's bent path and the satellite timing agree is weaker proof than it looks. In a later check on five other stars, the path of a *wrong* star could be fitted just as well. The weight rests on the timing, the old plates and the exam below.
 - ASAS-SN has 13 years of measurements of this star that I have not used yet. They are the second half of an exam whose rules were fixed first: [exam_rules.md](exam_rules.md). The first half, Gaia's 65 single speeds, came out as predicted (0.98 ± 0.35 times the predicted curve) but not sharply enough to count as passed: [exam_results.md](exam_results.md).
 
 ## Who found what
