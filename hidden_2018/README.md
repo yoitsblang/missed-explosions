@@ -4,6 +4,10 @@ In 2018 the Zwicky Transient Facility (ZTF) in California started to photograph 
 
 This is a list of 231 such places. In each one the light went missing for good, something shone there while the master was made and then faded, and it sits on a galaxy. None is in the official register of new stars (Transient Name Server) or in the other lists named below. The first 95 (H1 to H95) were published here on 25 December 2026. The other 136 came out of a second round, which also looked at the middles of galaxies and at fainter ones.
 
+<!-- register -->
+**1 of the 231 have official names now** (state: 28 December 2026, 16:00 UT). Brandon Lang reported them to the Transient Name Server on 28 December 2026: the ones with a sharp dot on the photos and enough good nights. See the column `register_name` in [list.csv](list.csv).
+<!-- /register -->
+
 ![Six examples](examples.jpg)
 
 *Left: the master picture, with the explosion in it. Second: the middle value of later photos of the same field. Third: the galaxy. Right: the brightness in the public ZTF data. The marks point at the spot. In the colour picture of H36 a green dot sits on the spot, so that other telescope may have caught it too.*

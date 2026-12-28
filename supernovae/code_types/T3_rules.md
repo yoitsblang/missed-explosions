@@ -23,3 +23,10 @@
 The five in cores were all called "type II" (three torn stars: 2019qiz, 2019azh, 2018hyz; two AGN: 2018hve, 2018fap). None was called Ia or Ib/c.
 **So, by the rule above: no type for any event within 1.5" of a galaxy core.** And none for z < 0.004 (this would also have removed the wrong nova 2018bej, z 0.000).
 Our own 211: of the reports sent or about to be sent, only 2015lu (S38, type Ia, 1.1" from the core, galaxy distance agrees) lies inside 1.5". It had been sent before this result. All type II of ours are 4" or more from a core, or have no galaxy.
+
+---
+## Clarifications, written 28 December 2026, 10:56 ET, before the run on the 1,061 (about half of their spectra are on disk, none has been looked at or judged)
+- **Galaxy of an event** = the nearest NED object of type G within 30" of the event. It counts for the second check only if NED gives that same object a redshift with a spectroscopic flag (S...). No swapping to another galaxy afterwards.
+- **Close to a core** = a NED galaxy, or the galaxy in my own table (at.json "gal"), within 1.5". Such events keep their answer in the file, marked "core", but no type is published.
+- **Third check:** claimed types from the Open Supernova Catalog and from the register itself (a later classification), same three families (Ia, II with IIb counted right for II or Ib/c, Ib/c).
+- The shuffles are done among the events that have a spectroscopic galaxy redshift.

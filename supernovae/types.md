@@ -6,6 +6,8 @@ Written 28 December 2026. Nobody took a proper spectrum of these supernovae whil
 
 **Result: 42 of the 211 get an answer: 19 type Ia, 18 type II, 5 type Ib or Ic. For the other 169 the light is too weak or two types fit equally well.**
 
+**23 of them are official supernovae now.** On 28 December 2026 Brandon Lang sent these types to the Transient Name Server, and it changed their names from "AT" (something new was seen here) to "SN" (a supernova): 14 of type II and 9 of type Ia. I held the others back: the type Ib or Ic answers, because the exam had only 6 of that kind, those where another distance estimate for the galaxy disagrees, those with a noisy or doubtful spectrum, and those that have no register entry yet.
+
 - **Type Ia**: a white dwarf, the dead core of a small star, that blew up completely.
 - **Type II**: a heavy star whose core collapsed, with its hydrogen still around it. The hydrogen shows as a strong bump.
 - **Type Ib or Ic**: the same, but the star had already lost its hydrogen.
@@ -57,45 +59,45 @@ Distance = how long the light travelled, in million years. It uses the measured 
 | S2 | - | Ia | 0.012 | 0.0181 | 250 | Gaia16bte | much galaxy light; its galaxy also has an active core |
 | S3 | AT 2015lc | II | 0.020 | - | 280 | SN2016cok | fit not good in the red |
 | S5 | AT 2014jl | Ib/c | 0.028 | - | 380 | SN2019bjv |  |
-| S7 | AT 2016jph | Ia | 0.028 | - | 380 | Gaia19ded |  |
-| S8 | AT 2016jpi | Ia | 0.024 | 0.0270 | 370 | Gaia17dij |  |
+| S7 | SN 2016jph | Ia | 0.028 | - | 380 | Gaia19ded |  |
+| S8 | SN 2016jpi | Ia | 0.024 | 0.0270 | 370 | Gaia17dij |  |
 | S9 | AT 2015le | Ib/c | 0.008 | 0.0139 | 190 | Gaia17cgy |  |
 | S10 | AT 2017klx | Ia | 0.028 | - | 380 | SN2018bq |  |
-| S13 | AT 2015lg | Ia | 0.028 | 0.0243 | 330 | Gaia17cbe |  |
-| S14 | AT 2018mzp | II | 0.012 | - | 170 | SN2018pq |  |
+| S13 | SN 2015lg | Ia | 0.028 | 0.0243 | 330 | Gaia17cbe |  |
+| S14 | SN 2018mzp | II | 0.012 | - | 170 | SN2018pq |  |
 | S17 | AT 2016jpj | II | 0.008 | - | 110 | Gaia18anr | the hydrogen bump is unusually broad |
-| S18 | AT 2015lk | II | 0.041 | - | 560 | SN2017hcc |  |
+| S18 | SN 2015lk | II | 0.041 | - | 560 | SN2017hcc |  |
 | S29 | AT 2015li | Ia | 0.033 | - | 450 | Gaia17avm |  |
 | S30 | - | Ia | 0.041 | 0.0362 | 490 | Gaia16ccw |  |
-| S31 | AT 2017kma | Ia | 0.053 | 0.0433 | 590 | SN2018bq |  |
+| S31 | SN 2017kma | Ia | 0.053 | 0.0433 | 590 | SN2018bq |  |
 | S32 | AT 2015ll | Ib/c | 0.016 | 0.0133 | 180 | AT2014ge |  |
-| S35 | AT 2015lp | Ia | 0.049 | - | 660 | Gaia17cdp |  |
-| S38 | AT 2015lu | Ia | 0.045 | 0.0425 | 580 | SN2019pig |  |
+| S35 | SN 2015lp | Ia | 0.049 | - | 660 | Gaia17cdp |  |
+| S38 | SN 2015lu | Ia | 0.045 | 0.0425 | 580 | SN2019pig |  |
 | S39 | AT 2016jpq | Ib/c | 0.028 | 0.0213 | 290 | Gaia17cgy | noisy |
 | S40 | AT 2015lw | II | 0.012 | - | 170 | Gaia16bre |  |
 | S51 | AT 2015lm | Ia | 0.041 | 0.0470 | 630 | Gaia19ded | noisy |
 | S54 | AT 2016jpo | Ia | 0.008 | 0.0141 | 190 | Gaia18chb | mostly light of the galaxy, and too faint for this type: do not trust |
-| S55 | AT 2015lt | II | 0.012 | 0.0163 | 230 | SN2016C |  |
-| S56 | AT 2014jr | II | 0.028 | 0.0218 | 300 | Gaia18azh |  |
-| S63 | AT 2015mc | II | 0.020 | 0.0160 | 220 | SN2018pq |  |
-| S65 | AT 2016jpr | Ia | 0.041 | 0.0421 | 570 | Gaia17axt |  |
-| S75 | AT 2014jx | II | 0.028 | 0.0235 | 320 | Gaia17dfx |  |
-| S76 | AT 2016jpu | II | 0.028 | - | 380 | Gaia18aon |  |
-| S78 | AT 2019abei | II | 0.033 | 0.0290 | 400 | Gaia17axu |  |
+| S55 | SN 2015lt | II | 0.012 | 0.0163 | 230 | SN2016C |  |
+| S56 | SN 2014jr | II | 0.028 | 0.0218 | 300 | Gaia18azh |  |
+| S63 | SN 2015mc | II | 0.020 | 0.0160 | 220 | SN2018pq |  |
+| S65 | SN 2016jpr | Ia | 0.041 | 0.0421 | 570 | Gaia17axt |  |
+| S75 | SN 2014jx | II | 0.028 | 0.0235 | 320 | Gaia17dfx |  |
+| S76 | SN 2016jpu | II | 0.028 | - | 380 | Gaia18aon |  |
+| S78 | SN 2019abei | II | 0.033 | 0.0290 | 400 | Gaia17axu |  |
 | S83 | AT 2017kmm | Ia | 0.075 | - | 990 | Gaia19bqv | noisy |
 | S85 | AT 2014jy | Ib/c | 0.020 | 0.0156 | 220 | Gaia17aiq | noisy |
-| S94 | AT 2016jpy | II | 0.028 | - | 380 | Gaia18dff |  |
-| S98 | AT 2015nb | II | 0.028 | - | 380 | Gaia18bkf |  |
-| S129 | AT 2015lf | Ia | 0.045 | - | 610 | Gaia19dad |  |
-| S130 | AT 2017klz | II | 0.016 | - | 220 | Gaia17axu |  |
+| S94 | SN 2016jpy | II | 0.028 | - | 380 | Gaia18dff |  |
+| S98 | SN 2015nb | II | 0.028 | - | 380 | Gaia18bkf |  |
+| S129 | SN 2015lf | Ia | 0.045 | - | 610 | Gaia19dad |  |
+| S130 | SN 2017klz | II | 0.016 | - | 220 | Gaia17axu |  |
 | S132 | AT 2017kmc | Ia | 0.041 | - | 560 | SN2018hkx | noisy |
-| S135 | AT 2016jpn | Ia | 0.058 | - | 780 | Gaia16ccw |  |
+| S135 | SN 2016jpn | Ia | 0.058 | - | 780 | Gaia16ccw |  |
 | S136 | AT 2015ln | II | 0.020 | 0.0261 | 360 | Gaia19bls | noisy |
-| S166 | AT 2015mt | II | 0.058 | - | 780 | Gaia19aim |  |
-| S171 | AT 2015na | II | 0.037 | - | 500 | Gaia17axu |  |
+| S166 | SN 2015mt | II | 0.058 | - | 780 | Gaia19aim |  |
+| S171 | SN 2015na | II | 0.037 | - | 500 | Gaia17axu |  |
 | S192 | - | Ia | 0.062 | - | 830 | Gaia17dij | noisy |
 | S196 | - | Ia | 0.053 | - | 710 | Gaia19dob | noisy |
-| S200 | AT 2016jqa | II | 0.045 | - | 610 | SN2018fmf |  |
+| S200 | SN 2016jqa | II | 0.045 | - | 610 | SN2018fmf |  |
 
 More columns: [types.csv](types.csv). All 42 curves: [types_all.png](types_all.png).
 
