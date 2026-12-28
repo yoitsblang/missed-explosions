@@ -18,14 +18,26 @@ A round golden ball of old stars, then almost empty space, then a thin blue ring
 | Ring | egg-shaped, about 23 x 17 arcseconds (half axes, by eye), g-r 0.1 to 0.2, brightest knots in the north-west |
 | Light in g | 26.3 mag per square arcsecond in the ring, 27.5 in the gap: the ring is about three times as bright as the gap |
 | Ultraviolet | three faint GALEX sources within 35 arcseconds, two of them on the ring |
-| Distance | **not measured.** Estimates from colours: z 0.041 (Li 2024), 0.131 (GLADE+), and my own 0.048 (two thirds between 0.034 and 0.088) |
-| Size of the ring | about 130,000 light-years across, anywhere from 100,000 to 250,000 |
+| Distance | **redshift 0.102 ± 0.011** (28 December 2026, see below): the light has travelled about 1.3 billion years |
+| Size of the ring | about **280,000 light-years** across the long way, anywhere from 230,000 to 350,000 |
 
 **How sure is the ring?** It is very faint. I followed it freely around the galaxy: it stands out against the sky outside it in all 12 directions (6 noise units or more), and against the gap inside it by more than 2.5 noise units in 8 of 12. The same program on 80 random places and 40 other bright objects of the same picture never scored as high (best 0.33, here 0.36). Some very faint light in the gap remains.
 
 ![Deep view, and the same unrolled](J1341-3418_deep.png)
 
 *Left: the faint light, dark on white. Right: the same picture unrolled around the centre.*
+
+## How far away it is
+
+![The infrared light of Lang's Eye, and which distance fits](eye_distance.png)
+
+Until 28 December 2026 there were only guesses from colours, and they disagreed: redshift 0.041 (Li 2024), 0.131 (GLADE+) and my own 0.048. NASA's SPHEREx telescope photographs the whole sky in about 100 infrared colours, so it has a rough spectrum of nearly everything. I took the Eye's light from 218 of its public pictures. Old stars all glow in the same pattern, and the farther away a galaxy is, the more that pattern is stretched to the red.
+
+I wrote the rules down first and tested the method on eight galaxies whose distance is known. It had to get six right. It got **seven**; the eighth had only 10 usable pictures because of a bright star beside it. The ring galaxy further down this page (true redshift 0.107) came out at 0.110.
+
+Then the Eye: **0.102 ± 0.011**. The two near estimates, one of them mine, are ruled out. The far one (GLADE+, 0.131) is a little worse but still possible. So the galaxy is about twice as far away as I had said, and **the ring is about twice as big: around 280,000 light-years**. The ring of Hoag's Object, measured the same way, is about 120,000.
+
+This is the distance of the golden middle. Whether the ring lies at the same distance needs a real spectrum of the ring. Numbers: [eye_distance.csv](eye_distance.csv). Programs: `code/gz.py`, `zf.py`, and `zf_extra.py` for checks made afterwards.
 
 ## The big one
 
@@ -43,8 +55,8 @@ Neither is in these ring lists (within 60 arcseconds): Chen 2025, Buta 1995, Sha
 
 ## What would make it more convincing
 
-One spectrum of the middle and one of the ring. That would give the true distance and show whether the ring belongs to the golden ball and turns around it.
+One spectrum of the middle and one of the ring. That would give the exact distance and show whether the ring belongs to the golden ball and turns around it.
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
 
-Data: DESI Legacy Imaging Surveys DR11 (DECam), NED, HyperLeda, VizieR, 6dF Galaxy Survey, GALEX, SDSS DR18 (for the distance estimate). Sizes with H0 = 70, matter 0.3.
+Data: DESI Legacy Imaging Surveys DR11 (DECam), NED, HyperLeda, VizieR, 6dF Galaxy Survey, GALEX, SDSS DR18 (for the first, wrong distance estimate), NASA SPHEREx (public spectral pictures from IRSA). Sizes with H0 = 70, matter 0.3.
