@@ -1,7 +1,7 @@
 # 82 probable supernovae filed as variable stars
 
 <!-- register -->
-**68 of the 82 have official names now** (state: 28 December 2026, 18:00 UT). Brandon Lang reported them to the Transient Name Server on 28 December 2026 ([list](../register/README.md)). The others wait, mostly because their light curve is too short or too noisy for a clean report.
+**68 of the 82 have official names now** (state: 28 December 2026, 19:00 UT). Brandon Lang reported them to the Transient Name Server on 28 December 2026 ([list](../register/README.md)). The others wait, mostly because their light curve is too short or too noisy for a clean report.
 <!-- /register -->
 
 In 2020 a computer went through the public data of the Zwicky Transient Facility (ZTF) and made a list of stars that pulsate. It is a very useful list of more than 780,000 stars, with 1.4 million "suspected" ones in a second table. But a star that explodes once also gets brighter and fainter. The computer took some explosions for the slow swing of a red giant and gave them a period, such as "247.88 days". 36 of the 82 on this page come from the first table, and 36 are in the International Variable Star Index today as such stars. The other 46 come from the second.

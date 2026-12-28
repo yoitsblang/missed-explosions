@@ -1,7 +1,7 @@
 # The flashes behind the dust glows
 
 <!-- register -->
-**12 of the 65 unregistered flashes have official names now** (state: 28 December 2026, 18:00 UT). Brandon Lang reported them to the Transient Name Server on 28 December 2026 ([list](../register/README.md)). The others wait, mostly because their light curve is too short or too noisy for a clean report.
+**12 of the 65 unregistered flashes have official names now** (state: 28 December 2026, 19:00 UT). Brandon Lang reported them to the Transient Name Server on 28 December 2026 ([list](../register/README.md)). The others wait, mostly because their light curve is too short or too noisy for a clean report.
 <!-- /register -->
 
 When something very bright flares up in the middle of a galaxy, its light warms the dust around it. The dust then glows in infrared light, for years. It is an echo of the flash. Infrared satellites have seen hundreds of such glows, but for most of them nobody ever reported the flash itself. Was it hidden behind the dust, or did it just go unnoticed?

@@ -11,7 +11,7 @@ First 47 events: 25 December 2026, early morning. The rest were added later the 
 **New, 28 December 2026: [what exploded, and how far away](types.md).** 42 of the 211 now have a type and a distance, from the coarse spectra Gaia took in passing. In an exam with a rule fixed before, 149 of 153 types and all 153 distances were right. The same program then sorted [278 explosions found by others](register_types.md).
 
 <!-- register -->
-**182 of the 211 have official names now** (state: 28 December 2026, 18:00 UT). Brandon Lang reported 170 of them to the Transient Name Server on 28 December 2026. 12 were registered first by Noel McDermott, on 26 and 28 December, after this list went out ([AstroNote 2026-409](https://www.wis-tns.org/astronotes/astronote/2026-409)). The official discovery credit for those is McDermott's: S12 is AT 2015kr, S64 is AT 2015kt, S66 is AT 2018mya, S67 is AT 2015ku, S97 is AT 2015kx, S117 is AT 2015kv, S131 is AT 2018mzn, S134 is AT 2015kw, S141 is AT 2015ks, S176 is AT 2015ky, S180 is AT 2017klw, S186 is AT 2015kz. The other 28 have no entry yet, mostly because something about them is in doubt (an active galaxy core close by, or a weak light curve). The columns `register_name` and `registered_by` in the lists say which is which.
+**182 of the 211 have official names now** (state: 28 December 2026, 19:00 UT). Brandon Lang reported 170 of them to the Transient Name Server on 28 December 2026. 12 were registered first by Noel McDermott, on 26 and 28 December, after this list went out ([AstroNote 2026-409](https://www.wis-tns.org/astronotes/astronote/2026-409)). The official discovery credit for those is McDermott's: S12 is AT 2015kr, S64 is AT 2015kt, S66 is AT 2018mya, S67 is AT 2015ku, S97 is AT 2015kx, S117 is AT 2015kv, S131 is AT 2018mzn, S134 is AT 2015kw, S141 is AT 2015ks, S176 is AT 2015ky, S180 is AT 2017klw, S186 is AT 2015kz. The other 28 have no entry yet, mostly because something about them is in doubt (an active galaxy core close by, or a weak light curve). The columns `register_name` and `registered_by` in the lists say which is which.
 <!-- /register -->
 
 **Corrected the same day.** Six numbers of the first list are gone. A second, separate check searched 11 more lists and broke them, or left too much doubt:
@@ -157,6 +157,10 @@ That makes 88, each on a galaxy one can see in the picture. They were compared w
  The separate checker that went through the first list has not gone through this one, except for S190.
 
 65 of the 88 lie within 2.5″ of the middle of their galaxy, or have no measured distance from it. There a flare of the core is possible too.
+
+## Correction of the brightnesses
+
+28 December 2026: every Gaia G brightness I had given for these 211 events was 0.06 magnitudes too faint (about 6% in light). I had turned Gaia's counts into magnitudes with the zero point of its third release, 25.6874. The fourth release uses 25.6237, as [one of its own papers](https://arxiv.org/abs/2612.03531) says and as Gaia's own magnitudes in the light curve files show. The tables here and [the list](LIST.md) are corrected (good to 0.01). Older pictures and pages, and the 170 reports in the official register, still carry the fainter numbers. Places, dates, types and distances are not affected.
 
 ## What is not proven
 

@@ -1,5 +1,5 @@
 import sys,os,json,numpy as np; sys.path[:0]=['F:/Clusters','F:/Clusters/nova']; import ep
-def visits(s,b='g',z=25.6874):
+def visits(s,b='g',z=25.6237):
     x=ep.lc(s,b); 
     if not len(x): return np.zeros((0,3))
     x=x[x[:,1]>0]; x=x[np.argsort(x[:,0])]; t=x[:,0]; m=z-2.5*np.log10(x[:,1]); g=np.cumsum(np.r_[0,np.diff(t)>5]); return np.array([(2010+t[g==k].mean()/365.25,np.median(m[g==k]),(g==k).sum()) for k in range(g[-1]+1)]) if len(t) else np.zeros((0,3))
