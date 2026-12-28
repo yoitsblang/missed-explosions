@@ -1,5 +1,9 @@
 # 82 probable supernovae filed as variable stars
 
+<!-- register -->
+**11 of the 82 have official names now** (state: 28 December 2026, 12:04 UT). Brandon Lang reported them to the Transient Name Server on 28 December 2026 ([list](../register/README.md)). The others wait, mostly because their light curve is too short or too noisy for a clean report.
+<!-- /register -->
+
 In 2020 a computer went through the public data of the Zwicky Transient Facility (ZTF) and made a list of stars that pulsate. It is a very useful list of more than 780,000 stars, with 1.4 million "suspected" ones in a second table. But a star that explodes once also gets brighter and fainter. The computer took some explosions for the slow swing of a red giant and gave them a period, such as "247.88 days". 36 of the 82 on this page come from the first table, and 36 are in the International Variable Star Index today as such stars. The other 46 come from the second.
 
 As far as I can tell they are not stars of our own galaxy. Each one is a new point of light on another galaxy. It flared once, faded, and nothing has happened there since. I found none of them in the lists of supernovae named below. 11 of them I had already published as [holes in the survey's master pictures](../hidden_2018/README.md): F3 is H13, F4 is H6, F11 is H23, F16 is H29, F20 is H46, F22 is H18, F35 is H54, F39 is H31, F42 is H30, F46 is H32, F60 is H41. 5 more (F2, F19, F27, F32 and F36) stand in the catalogue of [Garretson and others 2021](https://arxiv.org/abs/2112.10766), who sorted 12,993 ZTF light curves by computer into kinds of supernova. The register had no entry for them then either. 4 more (F23, F26, F50 and F55) stand without a class in the table of [van Velzen, Stein and others 2024](https://arxiv.org/abs/2111.09391). And 4 more (F33, F41, F44 and F51) are in the table of [Anilkumar, van Velzen and others 2026](https://arxiv.org/abs/2607.28510). So 58 are new here.
