@@ -40,11 +40,15 @@ So gas is the better answer, but an extremely blue galaxy is not fully ruled out
 
 Not in MASH I and II, the Strasbourg-ESO catalogue, Kerber 2003, Le Du 2022, or the tables of planetarynebulae.net (state of 23 December 2026, 1,322 entries, plus its spectra list; the nearest entry is 2.4 degrees away). No nebula table at VizieR has anything within 10 arcseconds.
 
+Added on 27 December 2026, evening: also not in the central star lists of Chornay & Walton (2020, 2021) and Gonzalez-Santamaria and others (2019, 2021), which start from the HASH database, nor in Weidmann and others (2020). The nearest entry is 2.0 degrees away (PHR J0726-2858).
+
 **Not checked yet:** the HASH database, which needs a login, and SIMBAD, which does not answer these days. If you know an earlier mention, it belongs here and the credit goes there.
 
 ## How it was found
 
 A program goes through the public colour map of DECaPS2, 5 to 10 degrees off the plane of the Milky Way. It looks at the darkest pixels between the stars, and keeps round glows that have little near-infrared light. On 44 known nebulae of 14 to 90 arcseconds in this region the first filter keeps 25. It misses small ones and faint ones in crowded fields. The search is still running.
+
+One test it passed without help: it picked out a round blue disc at 08 05 34 -41 56 19 that was missing from my first lists. A check of older catalogues showed that it is KLSS 1-10 (PN G257.8-05.4), long known. So it is no find, but it shows that the method sees such objects, and that one list is never enough.
 
 ## What would make it certain
 
