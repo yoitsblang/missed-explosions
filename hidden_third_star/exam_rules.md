@@ -33,6 +33,8 @@ The shape of the eclipse comes from TESS and is fixed; for each group of years o
 - **Fails:** an early group is more than 3 errors away from both columns, or the plain pair fits both groups within 2 errors while its error is 6 minutes or less.
 - **No answer:** anything else.
 
+**Added at 05:22 the same day, still before the ASAS-SN data:** the finished program for test 2 is [code/exam_asassn.py](code/exam_asassn.py). On made-up data it passed the third star three times out of three and a plain pair not once in two (one "fails", one "no answer"). It will be run as it is.
+
 Fair warning: Gaia's *positions* from 2014 to 2020 are already in the model. Its *speeds* come from another instrument on the same satellite and are not.
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*

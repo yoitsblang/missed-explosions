@@ -43,6 +43,8 @@ The steady clock: first wave brightest at BJD(TDB) 2457952.454540 + N × 0.02489
 - **Fails:** *s* within 2 errors of 0 while the error is 0.33 or less, or *s* negative by more than 2 errors.
 - **No answer:** anything else.
 
+The finished program is [code/exam_speed.py](code/exam_speed.py). On made-up data it answers correctly if ASAS-SN measures the star to about 5 percent per picture, and says "no answer" if it only reaches 8 to 10 percent. It will be run as it is.
+
 ## The forecast
 
 [forecast.csv](forecast.csv) gives one bright moment per month from 2027 to 2033, for both cases. It will not be changed.
