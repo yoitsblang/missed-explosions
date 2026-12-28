@@ -1,0 +1,22 @@
+exam objects on disk 141 usable 112
+EXAM | events 112 | pass 68 | type right 59 = 87% | z error median 0.003, 90% within 0.008, >0.02: 0 | {'II>II': 31, 'Ia>Ia': 16, 'Ibc>Ia': 4, 'II>Ia': 2, 'Ibc>Ibc': 12, 'II>Ibc': 1, 'Ibc>II': 2}
+Ia answers 22 right 16
+II answers 33 right 31
+Ibc answers 13 right 12
+within 0.02: 59 of 59
+G 0-16.5 | events 17 | pass 13 | type right 13 = 100% | z error median 0.002, 90% within 0.004, >0.02: 0 | {'Ia>Ia': 7, 'II>II': 3, 'Ibc>Ibc': 3}
+G 16.5-17.5 | events 43 | pass 27 | type right 25 = 93% | z error median 0.003, 90% within 0.008, >0.02: 0 | {'II>II': 13, 'Ia>Ia': 7, 'Ibc>Ibc': 5, 'Ibc>II': 1, 'Ibc>Ia': 1}
+G 17.5-18.5 | events 36 | pass 22 | type right 17 = 77% | z error median 0.004, 90% within 0.008, >0.02: 0 | {'II>II': 13, 'Ibc>Ia': 2, 'II>Ia': 1, 'II>Ibc': 1, 'Ia>Ia': 1, 'Ibc>Ibc': 3, 'Ibc>II': 1}
+G 18.5-20 | events 16 | pass 6 | type right 4 = 67% | z error median 0.005, 90% within 0.012, >0.02: 0 | {'Ibc>Ia': 1, 'Ibc>Ibc': 1, 'Ia>Ia': 1, 'II>II': 2, 'II>Ia': 1}
+z 0-0.03 | events 56 | pass 44 | type right 41 = 93% | z error median 0.003, 90% within 0.008, >0.02: 0 | {'II>II': 20, 'Ia>Ia': 10, 'II>Ibc': 1, 'Ibc>Ibc': 11, 'Ibc>II': 2}
+z 0.03-0.06 | events 40 | pass 20 | type right 16 = 80% | z error median 0.003, 90% within 0.009, >0.02: 0 | {'Ibc>Ia': 3, 'Ia>Ia': 5, 'II>II': 10, 'Ibc>Ibc': 1, 'II>Ia': 1}
+z 0.06-0.2 | events 16 | pass 4 | type right 2 = 50% | z error median 0.004, 90% within 0.005, >0.02: 0 | {'II>Ia': 1, 'Ia>Ia': 1, 'Ibc>Ia': 1, 'II>II': 1}
+MISS SN2017izz Ibc z 0.03 {'type': 'Ia', 'z': 0.049, 'zs': 0.002, 'r': 0.314, 'margin': 0.055, 'gain': 0.206, 'gal': 0.108, 'a': 0.37, 'sn': 9.1, 'nsp': 2, 'G': 18.15132}
+MISS Gaia16ate IIn z 0.06 {'type': 'Ia', 'z': 0.058, 'zs': 0.002, 'r': 0.521, 'margin': 0.154, 'gain': 0.234, 'gal': 0.287, 'a': 0.42, 'sn': 9.3, 'nsp': 3, 'G': 18.122541}
+MISS Gaia18dfh Ibc z 0.05 {'type': 'Ia', 'z': 0.202, 'zs': 0.0, 'r': 0.336, 'margin': 0.141, 'gain': 0.174, 'gal': 0.162, 'a': 1.09, 'sn': 7.7, 'nsp': 2, 'G': 18.597443}
+MISS Gaia16bwo II z 0.013 {'type': 'Ibc', 'z': 0.016, 'zs': 0.0, 'r': 0.682, 'margin': 0.17, 'gain': 0.432, 'gal': 0.25, 'a': 1.12, 'sn': 10.5, 'nsp': 3, 'G': 17.661724}
+MISS SN2017cao Ibc z 0.02 {'type': 'II', 'z': 0.012, 'zs': 0.002, 'r': 0.729, 'margin': 0.143, 'gain': 0.239, 'gal': 0.49, 'a': 0.88, 'sn': 18.0, 'nsp': 3, 'G': 17.193144}
+MISS SN2018grf II z 0.05 {'type': 'Ia', 'z': 0.105, 'zs': 0.002, 'r': 0.334, 'margin': 0.106, 'gain': 0.115, 'gal': 0.219, 'a': 0.56, 'sn': 7.8, 'nsp': 2, 'G': 18.641823}
+MISS Gaia18ayq Ibc z 0.132 {'type': 'Ia', 'z': 0.132, 'zs': 0.004, 'r': 0.409, 'margin': 0.134, 'gain': 0.304, 'gal': 0.106, 'a': 0.52, 'sn': 7.8, 'nsp': 3, 'G': 18.454685}
+MISS Gaia18dgk Ibc z 0.011 {'type': 'II', 'z': 0.016, 'zs': 0.002, 'r': 0.8, 'margin': 0.083, 'gain': 0.215, 'gal': 0.584, 'a': 0.68, 'sn': 24.5, 'nsp': 3, 'G': 18.16266}
+MISS SN2019ieh Ibc z 0.044 {'type': 'Ia', 'z': 0.008, 'zs': 0.002, 'r': 0.672, 'margin': 0.101, 'gain': 0.481, 'gal': 0.191, 'a': 0.44, 'sn': 39.3, 'nsp': 3, 'G': 16.742949}

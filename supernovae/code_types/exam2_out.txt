@@ -1,0 +1,31 @@
+bank 178 Counter({'II': 81, 'Ia': 57, 'Ibc': 40}) templates 423 galaxies 26
+EXAM 2: usable 293
+events 293 answers 153 type right 149 = 97.4% | distance within 0.02: 153 of 153 = 100.0%, median error 0.003
+   true type -> answers {'Ia': (119, {'Ia': 75}), 'II': (149, {'II': 69, 'Ibc': 1}), 'Ibc': (25, {'Ibc': 5, 'Ia': 3})}
+   answer Ia : right in this sample 75 of 78; in a natural mix 98%
+   answer II : right in this sample 69 of 69; in a natural mix 100%
+   answer Ibc : right in this sample 5 of 6; in a natural mix 92%
+G 0 16.5: events 12 answers 9 type right 9 = 100.0% | distance within 0.02: 9 of 9 = 100.0%, median error 0.003
+   true type -> answers {'Ia': (3, {'Ia': 2}), 'II': (8, {'II': 7}), 'Ibc': (1, {})}
+   answer Ia : right in this sample 2 of 2; in a natural mix 100%
+   answer II : right in this sample 7 of 7; in a natural mix 100%
+   answer Ibc : right in this sample 0 of 0; in a natural mix 0%
+G 16.5 17.5: events 110 answers 79 type right 77 = 97.5% | distance within 0.02: 79 of 79 = 100.0%, median error 0.003
+   true type -> answers {'Ia': (55, {'Ia': 47}), 'II': (49, {'II': 28, 'Ibc': 1}), 'Ibc': (6, {'Ibc': 2, 'Ia': 1})}
+   answer Ia : right in this sample 47 of 48; in a natural mix 98%
+   answer II : right in this sample 28 of 28; in a natural mix 100%
+   answer Ibc : right in this sample 2 of 3; in a natural mix 86%
+G 17.5 18.5: events 113 answers 54 type right 53 = 98.1% | distance within 0.02: 54 of 54 = 100.0%, median error 0.002
+   true type -> answers {'Ia': (41, {'Ia': 21}), 'II': (64, {'II': 30}), 'Ibc': (8, {'Ibc': 2, 'Ia': 1})}
+   answer Ia : right in this sample 21 of 22; in a natural mix 97%
+   answer II : right in this sample 30 of 30; in a natural mix 100%
+   answer Ibc : right in this sample 2 of 2; in a natural mix 100%
+G 18.5 21: events 58 answers 11 type right 10 = 90.9% | distance within 0.02: 11 of 11 = 100.0%, median error 0.005
+   true type -> answers {'Ia': (20, {'Ia': 5}), 'II': (28, {'II': 4}), 'Ibc': (10, {'Ibc': 1, 'Ia': 1})}
+   answer Ia : right in this sample 5 of 6; in a natural mix 96%
+   answer II : right in this sample 4 of 4; in a natural mix 100%
+   answer Ibc : right in this sample 1 of 1; in a natural mix 100%
+MISS SN2016bam II -> Ibc z 0.014 0.02 {'r': 0.654, 'margin': 0.099, 'lr': 0.286, 'gain': 0.369, 'gal': 0.285, 'a': 0.77, 'sn': 16.5, 'nsp': 3, 'G': 16.572416}
+MISS Gaia18dcg Ib -> Ia z 0.023 0.008 {'r': 0.668, 'margin': 0.071, 'lr': 0.214, 'gain': 0.073, 'gal': 0.595, 'a': 0.52, 'sn': 8.1, 'nsp': 3, 'G': 18.543747}
+MISS Gaia19brh Ic -> Ia z 0.018 0.008 {'r': 0.715, 'margin': 0.066, 'lr': 0.232, 'gain': 0.427, 'gal': 0.288, 'a': 0.66, 'sn': 21.6, 'nsp': 3, 'G': 16.897276}
+MISS Gaia18bnt Ib -> Ia z 0.035 0.02 {'r': 0.413, 'margin': 0.119, 'lr': 0.203, 'gain': 0.188, 'gal': 0.225, 'a': 0.41, 'sn': 10.8, 'nsp': 3, 'G': 17.911247}
