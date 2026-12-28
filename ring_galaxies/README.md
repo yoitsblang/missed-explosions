@@ -37,6 +37,8 @@ I wrote the rules down first and tested the method on eight galaxies whose dista
 
 Then the Eye: **0.102 ± 0.011**. The two near estimates, one of them mine, are ruled out. The far one (GLADE+, 0.131) is a little worse but still possible. So the galaxy is about twice as far away as I had said, and **the ring is about twice as big: around 280,000 light-years**. The ring of Hoag's Object, measured the same way, is about 120,000.
 
+**Bigger than all thirty.** In October 2026 [Yang and Li](https://arxiv.org/abs/2610.39629) measured thirty galaxies of Hoag's kind in the same sky survey, all of them north of declination -10. Their largest ring reaches 28 kiloparsecs from the centre (SDSS J215039.21+204249.0), and Hoag's Object reaches 25. The ring of the Eye reaches about **43**, and at least 35 if the distance is at the near end of what is possible. The Eye is not on their list; it lies too far south. Two warnings: they measured the outer edge with a program and I measured by eye, and larger rings of other kinds are known (rings made by a crash between galaxies, or around galaxies with a bar).
+
 This is the distance of the golden middle. Whether the ring lies at the same distance needs a real spectrum of the ring. Numbers: [eye_distance.csv](eye_distance.csv). Programs: `code/gz.py`, `zf.py`, and `zf_extra.py` for checks made afterwards.
 
 ## The big one
