@@ -8,6 +8,8 @@ Written 28 December 2026. Nobody took a proper spectrum of these supernovae whil
 
 **23 of them are official supernovae now.** On 28 December 2026 Brandon Lang sent these types to the Transient Name Server, and it changed their names from "AT" (something new was seen here) to "SN" (a supernova): 14 of type II and 9 of type Ia. I held the others back: the type Ib or Ic answers, because the exam had only 6 of that kind, those where another distance estimate for the galaxy disagrees, those with a noisy or doubtful spectrum, and those that have no register entry yet.
 
+**New: the same program also sorted [278 explosions that others had found](register_types.md) and that had no official type.**
+
 - **Type Ia**: a white dwarf, the dead core of a small star, that blew up completely.
 - **Type II**: a heavy star whose core collapsed, with its hydrogen still around it. The hydrogen shows as a strong bump.
 - **Type Ib or Ic**: the same, but the star had already lost its hydrogen.
