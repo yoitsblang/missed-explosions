@@ -1,4 +1,10 @@
-# A probable planetary nebula in Canis Major that is on no list I could read
+# Two probable planetary nebulae that are on no list I could read
+
+**New, 28 December 2026: [a round shell of gas in Carina with a very hot star in its middle](J0915-6033.md). It is the stronger of the two.**
+
+[![The nebula in Carina](N2_gas.png)](J0915-6033.md)
+
+# The first one, in Canis Major
 
 ![A faint blue disc with one star in the middle](J0719-3018.png)
 
