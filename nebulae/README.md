@@ -1,4 +1,4 @@
-# Two probable planetary nebulae that are on no list I could read
+# Two probable planetary nebulae that are on no list I could find
 
 **New, 28 December 2026: [a round shell of gas in Carina with a very hot star in its middle](J0915-6033.md). It is the stronger of the two.**
 
@@ -70,7 +70,7 @@ Not in MASH I and II, the Strasbourg-ESO catalogue, Kerber 2003, Le Du 2022, or 
 
 Added on 27 December 2026, evening: also not in the central star lists of Chornay & Walton (2020, 2021) and Gonzalez-Santamaria and others (2019, 2021), which start from the HASH database, nor in Weidmann and others (2020). The nearest entry is 2.0 degrees away (PHR J0726-2858).
 
-**Not checked yet:** the HASH database, which needs a login. Its makers searched the same H-alpha films by eye, so they may have this disc as an unproven candidate. Also not checked: SIMBAD, which does not answer these days. If you know an earlier mention, it belongs here and the credit goes there.
+**HASH, checked on 28 December 2026: neither nebula is in it.** [HASH](http://202.189.117.101:8999/gpne/) (University of Hong Kong) is the main database of planetary nebulae. It also holds the unproven and the rejected ones, and its makers searched the same H-alpha films by eye. I asked its full database for everything within 15 arcminutes of both places: nothing. As a control the same search found Abell 1 at 0.1 arcseconds. The nearest entries are M 4-1, 1.1 degrees from the first nebula, and Wray 17-26, 16 arcminutes from the second. **Still not checked:** SIMBAD. Its servers in Strasbourg are offline after an attack ([notice](https://cds.unistra.fr/)), and the two mirrors did not answer. If you know an earlier mention, it belongs here and the credit goes there.
 
 ## How it was found
 
