@@ -4,9 +4,25 @@
 
 **J071905.6-301822** (RA 109.77347, Dec -30.30625, galactic 243.0 -7.9). Found on 27 December 2026.
 
-A round, even, blue-green disc about 13 arcseconds across, with one star in its middle, a brighter ring inside and a very faint outer shell. It looks like a planetary nebula: gas that a dying star has thrown off and still lights up. **It is a candidate. Only a spectrum can prove it.**
+A round, even, blue-green disc about 13 arcseconds across, with one star in its middle, a brighter ring inside and a very faint outer shell. It looks like a planetary nebula: gas that a dying star has thrown off and still lights up. **Since 28 December 2026 it is settled that it is glowing gas in our own galaxy, see the next section. That it is a planetary nebula, and not another kind of gas cloud, only a spectrum can prove.**
 
-## Why I think it is real, and gas
+## It is gas: the hydrogen test (28 December 2026)
+
+![The disc in blue-green light, in hydrogen light and in all red light, and how it compares](N1_gas.png)
+
+Hydrogen gas glows in one exact shade of red, called H-alpha. Around the year 2000 the UK Schmidt Telescope in Australia photographed the southern Milky Way on film through a filter that lets only this shade through. In that picture the disc is plain to see. In the ordinary red picture it is almost gone.
+
+I wrote down the rule before measuring: gas if the disc stands out by more than 5 times the scatter, and if it is at least 3 times brighter in H-alpha than starlight of the same red brightness would be.
+
+| | H-alpha compared with starlight |
+|---|---|
+| 14 galaxies | 0.9 to 1.9, and one 3.2 (it is squeezed between two bright stars whose light spills over) |
+| 20 known planetary nebulae | 4.8 to 79 for 19 of them. One failed, 1.6 (a bright star beside it) |
+| **this disc** | **15.7** (11 to 25), 14.5 times the scatter |
+
+The filter only lets light through that is hardly shifted (up to about 2,800 km/s), so a distant galaxy cannot do this. Honest detail: I had looked at the picture once before I wrote the rule, and for the small nebulae and bright galaxies I had to measure the whole object with its core, because my star mask covered them. Numbers: [h_alpha_test.csv](h_alpha_test.csv), rule and program in `code/`.
+
+## The first signs
 
 | Test | Result |
 |---|---|
@@ -23,7 +39,9 @@ Four different telescopes, so it is not a reflection inside one camera. The surv
 
 ## Could it be a galaxy?
 
-That is the main other possibility, so I tested it (added on 27 December, 19:10 ET). The same search also stopped at two blue spots that turned out to be galaxies: they look alike in the colour picture, but both have clear light in i and z.
+*Written on 27 December, before the hydrogen test above. The answer is no.*
+
+That was the main other possibility, so I tested it (added on 27 December, 19:10 ET). The same search also stopped at two blue spots that turned out to be galaxies: they look alike in the colour picture, but both have clear light in i and z.
 
 For this disc, measured with zero points from Gaia stars and with 0.187 mag of dust reddening (SFD) in front: i/g = 0.31 +- 0.34 and z/g = 0.48 +- 0.50, as flux ratios.
 
@@ -46,7 +64,7 @@ Not in MASH I and II, the Strasbourg-ESO catalogue, Kerber 2003, Le Du 2022, or 
 
 Added on 27 December 2026, evening: also not in the central star lists of Chornay & Walton (2020, 2021) and Gonzalez-Santamaria and others (2019, 2021), which start from the HASH database, nor in Weidmann and others (2020). The nearest entry is 2.0 degrees away (PHR J0726-2858).
 
-**Not checked yet:** the HASH database, which needs a login, and SIMBAD, which does not answer these days. If you know an earlier mention, it belongs here and the credit goes there.
+**Not checked yet:** the HASH database, which needs a login. Its makers searched the same H-alpha films by eye, so they may have this disc as an unproven candidate. Also not checked: SIMBAD, which does not answer these days. If you know an earlier mention, it belongs here and the credit goes there.
 
 ## How it was found
 
@@ -56,8 +74,8 @@ One test it passed without help: it picked out a round blue disc at 08 05 34 -41
 
 ## What would make it certain
 
-A spectrum of the disc, or one picture through an O III filter and one through an H-alpha filter. At 13 arcseconds and this brightness that is work for a large amateur telescope or bigger, in a southern or low northern sky. January to March is the best time.
+A spectrum of the disc. It would show the oxygen and hydrogen lines, and which kind of nebula it is. A deep picture through an O III filter would help too. At 13 arcseconds and this brightness that is work for a large amateur telescope or bigger, in a southern or low northern sky. January to March is the best time.
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
 
-Data: DECaPS2 (Saydjari et al. 2023, DECam, NOIRLab) through the CDS sky maps, DSS2, SkyMapper DR4, Pan-STARRS DR1, Gaia DR4.
+Data: DECaPS2 (Saydjari et al. 2023, DECam, NOIRLab) through the CDS sky maps, DSS2, SkyMapper DR4, Pan-STARRS DR1, Gaia DR4. H-alpha: SuperCOSMOS H-alpha Survey (Parker et al. 2005, UK Schmidt Telescope), through CDS. Galaxies: 2MASS Extended Source Catalog.
