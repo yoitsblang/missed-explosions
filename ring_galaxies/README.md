@@ -1,4 +1,4 @@
-# Four ring galaxies that are on no ring list I found
+# Six ring galaxies that are on no ring list I found
 
 Found on the way, while looking through the public colour pictures of the Legacy Surveys (DR11) in the southern sky, where few people have searched for rings. The galaxies themselves have been in automatic catalogues for years. What seems to be unrecorded is their shape.
 
@@ -67,9 +67,29 @@ A golden egg inside faint blue rings that turn into arms. The brightest ring is 
 
 Both were in automatic catalogues before. NED has no note and no shape class for either. In the pictures, the right half shows the same place with the faint light brought out.
 
+## The last two, 28 December 2026, afternoon
+
+![A golden centre inside a wide, almost perfectly round ring](J1101-1526.jpg)
+
+**WISEA J110106.91-152655.4** (RA 165.27883, Dec -15.44873), z 0.0806 (measured, from NED)
+
+A golden centre inside a wide, almost perfectly round ring, like Saturn seen from above. The middle of the ring is 10 arcseconds from the centre. At its distance that makes the ring about **100,000 light-years across**, as big as the disc of our Milky Way, and its light has travelled about a billion years.
+
+**What it is not:** it is not a second Hoag's Object. The centre is egg-shaped, and at its two pointed ends it touches the ring. Galaxies of this kind (lens-shaped, with an outer ring) are known. My strict program for free-floating rings therefore turns it down (score 0.22, no better than chance places), although nobody can miss the ring: it is brighter than the sky outside by 8 to 26 noise units in all 12 directions.
+
+![A small golden bar inside a broken blue ring](J2143-4349.jpg)
+
+**WISEA J214329.06-434951.8** (RA 325.87110, Dec -43.83106), distance not measured
+
+A small golden bar inside a loose blue ring, 7 to 10 arcseconds from the centre, with a bright blue knot in the north-east. The ring is not quite closed; parts of it look like arms. The program says 0.46: none of 40 other bright objects of the same picture does as well, and 3 of 80 random places do.
+
+**Found again, not ours:** the same search also stopped at WISEA J213659.54-630351.2, a lovely complete ring. ChrisSnell88 had already posted it in the Legacy Surveys forum on 19 November 2023.
+
+With this the search of the strips I had planned is finished. 1,961 candidates went to the second round; nearly all of them were bright stars or the star fields of the Magellanic Clouds.
+
 ## Where I looked
 
-None of the four is in these ring lists (within 60 arcseconds): Chen 2025, Buta 1995, Shamir (DES), Krishnakumar & Kalmbach 2022, Timmis & Shamir 2017, Yang & Li 2026 (Hoag-type galaxies), nor among the places discussed in the Legacy Surveys forum. Added 28 December 2026: they are also not among the 8,052 rings that a program found in the same survey ([Zhang and others 2025](https://arxiv.org/abs/2506.16090)); that list has no galaxies in this part of the sky.
+None of the six is in these ring lists (within 60 arcseconds): Chen 2025, Buta 1995, Shamir (DES), Krishnakumar & Kalmbach 2022, Timmis & Shamir 2017, Yang & Li 2026 (Hoag-type galaxies), nor among the places discussed in the Legacy Surveys forum. Added 28 December 2026: they are also not among the 8,052 rings that a program found in the same survey ([Zhang and others 2025](https://arxiv.org/abs/2506.16090)); that list has no galaxies in this part of the sky.
 
 **Not checked yet:** SIMBAD (its server did not answer on 27 December 2026), and the table of the new catalogue of galaxies with polar structures (Bahr 2026, arXiv 2601.02579), which I could not find for download. Nearly nine in ten of its galaxies come from the Siena Galaxy Atlas, and Lang's Eye is not in that atlas. If you know an earlier mention of any of these rings, it belongs here and the credit goes there.
 
