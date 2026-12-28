@@ -12,7 +12,7 @@ A round, even, blue-green disc about 13 arcseconds across, with one star in its 
 |---|---|
 | Blue-green light (DECaPS2, g) | there, 12 times the scatter of 285 empty places around it |
 | Red light (r) | there, weaker (7 times) |
-| Near infrared (i, z) | nothing certain (1.7 and 1.0 times). Starlight would show there, glowing gas does not |
+| Near infrared (i, z) | nothing certain (1.7 and 1.0 times). A galaxy of the same brightness should show there, see below |
 | Old photographic plates (DSS2 blue) | there (7 times) |
 | SkyMapper, Australia (g) | there (6.6 times) |
 | Pan-STARRS, Hawaii (g) | weak (3.8 times) |
@@ -20,6 +20,21 @@ A round, even, blue-green disc about 13 arcseconds across, with one star in its 
 Four different telescopes, so it is not a reflection inside one camera. The survey does contain such reflections; my search found some of them too.
 
 **The star in the middle:** Gaia DR4 5605272452626557440, G 20.56, within half an arcsecond of the centre. No measurable parallax (0.45 +- 0.46 mas) and hardly any motion, so it is far away. It is less blue than a bare hot star should be (g-r about 0.15 to 0.2). Dust in front, or a cooler companion, could do that. It may also be a star that only happens to stand there.
+
+## Could it be a galaxy?
+
+That is the main other possibility, so I tested it (added on 27 December, 19:10 ET). The same search also stopped at two blue spots that turned out to be galaxies: they look alike in the colour picture, but both have clear light in i and z.
+
+For this disc, measured with zero points from Gaia stars and with 0.187 mag of dust reddening (SFD) in front: i/g = 0.31 +- 0.34 and z/g = 0.48 +- 0.50, as flux ratios.
+
+| What it might be | expected i/g and z/g | chance to measure this |
+|---|---|---|
+| ordinary blue galaxy | 2.1 and 2.5 | less than 1 in 10,000 |
+| very blue dwarf galaxy | 1.6 and 1.8 | 3 in 10,000 |
+| the most extreme blue galaxy | 1.3 and 1.4 | 6 in 1,000 |
+| gas without i and z light | 0 and 0 | 4 in 10, fits |
+
+So gas is the better answer, but an extremely blue galaxy is not fully ruled out. A simpler way to measure, with means instead of medians, gives i/g = 0.69 +- 0.45, which is less clear. An earlier version of this page said flatly that starlight would show in the near infrared. It should have given these numbers.
 
 ## Where I looked
 
@@ -29,7 +44,7 @@ Not in MASH I and II, the Strasbourg-ESO catalogue, Kerber 2003, Le Du 2022, or 
 
 ## How it was found
 
-A program goes through the public colour map of DECaPS2, 5 to 10 degrees off the plane of the Milky Way. It looks at the darkest pixels between the stars, and keeps round, closed glows that have no near-infrared light. On 44 known nebulae of 14 to 90 arcseconds in this region the first filter keeps 25. It misses small ones and faint ones in crowded fields. The search is still running.
+A program goes through the public colour map of DECaPS2, 5 to 10 degrees off the plane of the Milky Way. It looks at the darkest pixels between the stars, and keeps round glows that have little near-infrared light. On 44 known nebulae of 14 to 90 arcseconds in this region the first filter keeps 25. It misses small ones and faint ones in crowded fields. The search is still running.
 
 ## What would make it certain
 
