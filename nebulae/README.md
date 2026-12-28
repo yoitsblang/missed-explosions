@@ -36,6 +36,10 @@ For this disc, measured with zero points from Gaia stars and with 0.187 mag of d
 
 So gas is the better answer, but an extremely blue galaxy is not fully ruled out. A simpler way to measure, with means instead of medians, gives i/g = 0.69 +- 0.45, which is less clear. An earlier version of this page said flatly that starlight would show in the near infrared. It should have given these numbers.
 
+## Could it be a passing comet?
+
+No. A comet glows green and blue too, and on 27 December 2026 my search did catch one: comet C/2018 A6 (Gibbs), which sat in the DECaPS2 map on 1 February 2019. A comet is gone the next night. This disc stands in the same place on the old blue photographs of the Digitized Sky Survey (7 sigma), in SkyMapper (6.6 sigma), more faintly in Pan-STARRS (3.8 sigma), and on three nights of the Dark Energy Camera (10, 11 and 12 January 2019).
+
 ## Where I looked
 
 Not in MASH I and II, the Strasbourg-ESO catalogue, Kerber 2003, Le Du 2022, or the tables of planetarynebulae.net (state of 23 December 2026, 1,322 entries, plus its spectra list; the nearest entry is 2.4 degrees away). No nebula table at VizieR has anything within 10 arcseconds.
