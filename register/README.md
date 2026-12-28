@@ -1,6 +1,6 @@
 # In the official register
 
-**258 new lights in the sky have an official name because Brandon Lang reported them** (state: 28 December 2026, 16:00 UT). The Transient Name Server (TNS) is where the world's astronomers keep the list of supernovae and other new lights. The first report there counts as the discovery.
+**470 new lights in the sky have an official name because Brandon Lang reported them** (state: 28 December 2026, 17:00 UT). The Transient Name Server (TNS) is where the world's astronomers keep the list of supernovae and other new lights. The first report there counts as the discovery.
 
 A name with "AT" means: something new was seen here. It does not say what it was. "SN" means: this was a supernova, an exploding star. That needs a spectrum, and for old events nobody can take one any more.
 
@@ -10,12 +10,16 @@ The pictures and measurements were made by the ZTF, Gaia and Rubin teams, and ev
 
 | Kind | Names | Page |
 |---|---|---|
-| probable supernovae in the data of the Gaia satellite, 2014 to 2019 | 167 | [supernovae](../supernovae/README.md) |
-| flares that ZTF sent alerts about, but nobody passed on | 37 | [never_registered](../never_registered/README.md) |
+| probable supernovae in the data of the Gaia satellite, 2014 to 2019 | 170 | [supernovae](../supernovae/README.md) |
+| flares that ZTF sent alerts about, but nobody passed on | 143 | [never_registered](../never_registered/README.md) |
+| probable supernovae that had been filed as variable stars | 58 | [filed_as_stars](../filed_as_stars/README.md) |
+| probable supernovae of 2018 hidden in the survey's own master pictures | 48 | [hidden_2018](../hidden_2018/README.md) |
 | new lights of late 2026 from the Rubin Observatory | 36 | [rubin_new_lights](../rubin_new_lights/README.md) |
-| probable supernovae that had been filed as variable stars | 18 | [filed_as_stars](../filed_as_stars/README.md) |
+| flares of galaxy cores that may be torn stars | 10 | [torn_stars](../torn_stars/README.md) |
+| lights that stayed on for many months | 3 | [slow_lights](../slow_lights/README.md) |
+| flashes with soft X-rays | 1 | [soft_xrays](../soft_xrays/README.md) |
 
-Year of the explosion: 2014: 23, 2015: 73, 2016: 22, 2017: 27, 2018: 38, 2019: 10, 2020: 7, 2022: 5, 2023: 1, 2025: 13, 2026: 39.
+Year of the explosion: 2014: 23, 2015: 74, 2016: 23, 2017: 28, 2018: 143, 2019: 38, 2020: 37, 2021: 11, 2022: 21, 2023: 13, 2024: 7, 2025: 13, 2026: 39.
 
 ## The 25 brightest
 
