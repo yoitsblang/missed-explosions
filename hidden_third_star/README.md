@@ -30,7 +30,7 @@ So it would be a small orange or red star. And because we see its path from the 
 
 ## The forecast, fixed now
 
-[forecast.csv](forecast.csv) lists **all 401 eclipses from 1 January 2027 to the end of 2032**. It was made on 28 December 2026; the date of the commit is the proof. **It will not be changed.** Results go into new files.
+[forecast.csv](forecast.csv) lists **all 401 eclipses from 1 January 2027 to the end of 2032**. It was made on 28 December 2026; the date of the commit is the proof. **It will not be changed.** Results go into new files. A small mistake in my TESS times (seconds, not minutes) is explained in [corrections.md](corrections.md).
 
 "Straight clock" means: middle of main eclipse = BJD(TDB) 2459985.54294 + 10.935715 × round.
 
