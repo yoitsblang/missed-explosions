@@ -55,7 +55,7 @@ For the next ones, middle of the main eclipse, time at the Earth: 6 July 2027 14
 - Two stars of similar brightness stand 38 and 65 arcseconds away. On some plates their light may run into this one. TESS pixels are 21 arcseconds wide; Ryan (below) checked in the pixels that the eclipse comes from this star.
 - The third star itself has not been seen. Its weight rests on an assumed weight of the pair.
 - That Gaia's bent path and the satellite timing agree is weaker proof than it looks. In a later check on five other stars, the path of a *wrong* star could be fitted just as well. The weight rests on the timing, the old plates and the exam below.
-- ASAS-SN has 13 years of measurements of this star that I have not used yet. They are the second half of an exam whose rules were fixed first: [exam_rules.md](exam_rules.md). The first half, Gaia's 65 single speeds, came out as predicted (0.98 ± 0.35 times the predicted curve) but not sharply enough to count as passed: [exam_results.md](exam_results.md).
+- An exam with rules fixed beforehand ([exam_rules.md](exam_rules.md)) has now been run in full, and both halves ended with "no answer". Gaia's 65 single speeds gave 0.98 ± 0.35 times the predicted curve, and 12,415 pictures by ASAS-SN gave eclipses 23 ± 12 minutes early around 2015, where 24 were predicted. Both agree with the third star, but neither is sharp enough to rule out a plain pair: [exam_results.md](exam_results.md).
 
 ## Who found what
 

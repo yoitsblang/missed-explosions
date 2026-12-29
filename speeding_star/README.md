@@ -35,6 +35,8 @@ The idea that a young white dwarf spins up by shrinking is not mine: Popov and o
 
 ## The exam, fixed before the data
 
+**Result, 28 December 2026: "no answer".** ASAS-SN sees the beat every year but too weakly to say whether it speeds up. All numbers: [exam_results.md](exam_results.md). What follows is the text as it stood before the data.
+
 ASAS-SN has watched this part of the sky since 2018 in blue-green light. I have not looked at its data for this star yet; it opens for me on 28 December 2026 at 19:00 (US East).
 
 The steady clock: first wave brightest at BJD(TDB) 2457952.454540 + N × 0.0248943456 days. For each calendar year in which ASAS-SN shows the beat with more than 4 errors, I measure how many minutes it comes early. Then I fit *constant + s × [curve.csv](curve.csv)*, with errors widened to the real scatter of the years.
