@@ -58,3 +58,6 @@ Controls: 5 of 6 right in the free search (J2343-4519 0.822, J2149+1827 0.891, J
 | J0219+4828 | 0.588, 2.4 | 1.9 | 2.2 | open; its infrared light falls like starlight, no quasar glow |
 The mirrored-spectrum number is no useful check for a source with one very strong line (J0712: 7.8): a mirrored line is still a line. Reported, not used.
 After the result I looked at the printed visible spectra of the five northern ones (their figure 8): J0712+3142 has wide dips just short of 5,183 and 4,684 A, where C IV and Si IV lie at 2.345; J1040+6711 has a deep dip at 4,820 A = Mg II at 0.72. This is support seen afterwards, not a forecast.
+
+## Added 29 Dec 2026, 08:48 ET: Gaia DR4
+Asked for J1354+3148, J1110+3428, J2243-1045, J0712+3142, J0304-6020, J1040+6711, J2309-1512, J2331-0836: one source each at the place (J2331-0836 has a star 4.9 arcsec away), no proper motion above 0.05 mas/yr, RUWE 0.97 to 1.05, double peaks in 0 or 1 percent of the scans.

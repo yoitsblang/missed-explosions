@@ -16,7 +16,7 @@ Some quasars are too strange for the program. Clouds of iron, magnesium and carb
 
 ![J1110+3428](bright.png)
 
-J111005.93+342808.7 is a dot of magnitude 17 in Ursa Major. Its redshift is 2.605 (DESI's table says 1.677 and "galaxy"). Lyman alpha, C III] and the gas clouds on the way fit in DESI's spectrum. NASA's SPHEREx sees Paschen beta, another line of hydrogen, at 4.61 micrometres with 8.6 sigma, and that gives 2.596 on its own. In infrared light (K = 13.7) only four of the Sloan quasars at this distance (redshift 2.31 to 2.91) are brighter. From its light near 5100 Å I estimate a total of about 0.8 to 1.7 x 10^48 erg per second, roughly 200 to 400 trillion Suns. The most powerful quasar known, J0529-4351, is given at about 500 trillion. One caution: if a galaxy in front works as a magnifying glass, the true power is smaller. Gaia sees a single point.
+J111005.93+342808.7 is a dot of magnitude 17 in Ursa Major. Its redshift is 2.605 (DESI's table says 1.677 and "galaxy"). Lyman alpha, C III] and the gas clouds on the way fit in DESI's spectrum. NASA's SPHEREx sees Paschen beta, another line of hydrogen, at 4.61 micrometres with 8.6 sigma, and that gives 2.596 on its own. In infrared light (K = 13.7) only four of the Sloan quasars at this distance (redshift 2.31 to 2.91) are brighter. From its light near 5100 Å I estimate a total of about 0.8 to 1.7 x 10^48 erg per second, roughly 200 to 400 trillion Suns. The most powerful quasar known, J0529-4351, is given at about 500 trillion. One caution: if a galaxy in front works as a magnifying glass, the true power is smaller. Gaia's fourth data release sees a single sharp point that does not move, so there is no sign of a second image.
 
 ### The giant behind the iron curtain
 
