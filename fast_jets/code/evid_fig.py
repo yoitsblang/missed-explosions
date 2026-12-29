@@ -12,7 +12,7 @@ def fin(x,w,g,t,L,lo=.3,hi=99.85,mark=OR):
     x.tick_params(colors='#aab2c4',labelsize=11); x.set_yticks([])
 N=(('magnesium',2799,0),('oxygen',3728,0),('neon',3869.9,60),('hydrogen',4862.7,-70),('oxygen',5008.2,70),('hydrogen',6564.6,0),('hydrogen',4341.7,0))
 w,g=sd('2121p053_59882'); fin(ax[0],w,g,'OX 036, Sloan telescope, 30 October 2022. Lines of gas at redshift 0.589 (listed: 1.941)',[(n,l*1.5891,d) for n,l,d in N])
-w,g=sd('1716p686_59710'); fin(ax[1],w,g,'S4 1716+68, Sloan telescope, 2022. Lines of gas at redshift 0.336 (listed: 0.777)',[(n,l*1.3357,d) for n,l,d in N[1:-1]+(('sulfur',6725,0),)])
+w,g=sd('1716p686_59710'); fin(ax[1],w,g,'S4 1716+68, Sloan telescope, 2022. Lines of gas at redshift 0.336 (listed: 0.777)',[(n,l*1.3357,d) for n,l,d in N[1:5]+(('hydrogen',6564.6,-70),('sulfur',6725,60))])
 P=np.load('spec.npz'); M=json.loads(str(P['meta'])); J=[i for i,m in M.items() if m[0]=='1717+178']
 for x,i,k in zip(ax[2:],J,(1,2)):
     f,v=ot.grid(*(P[f'{i}_{q}'].astype(float) for q in 'wfv')); r,iv=ot.prep(f,np.where(ot.BAD,0,v)); s=gaussian_filter1d(r*iv,7)/np.maximum(gaussian_filter1d(iv,7),1e-9); s[ot.BAD|(gaussian_filter1d(iv,7)<=0)]=np.nan; q=np.isfinite(s)&(ot.lam>3900)&(ot.lam<9290); y=np.where(q,s,np.nan)
