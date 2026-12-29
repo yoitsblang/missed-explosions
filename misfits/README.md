@@ -4,13 +4,13 @@ A quasar is a giant black hole that swallows gas. The gas glows so brightly that
 
 Some quasars are too strange for the program. Clouds of iron, magnesium and carbon in front of them cut deep gaps into their light, and what is left over can look like a galaxy. DESI's team knows this and has extra programs that catch most of these cases. I looked at the rest: the bright ones that still stand as "galaxy" or "star" in the public table and in none of DESI's own quasar lists.
 
-**Result: 389 of them are quasars whose distance is wrong in DESI's public table. For 265 I found the right distance nowhere (209 sure, 56 probable). 199 of these had no measured distance in any list I checked, although all are brighter than magnitude 20.**
+**Result: 389 of them are quasars whose distance is wrong in DESI's public table. For 265 I found the right distance nowhere (211 sure, 54 probable). 199 of these had no measured distance in any list I checked, although all are brighter than magnitude 20.**
 
 ![The same quasars in two orders](two_ways.png)
 
 *Both pictures are made of the same 216 rows, one row for each quasar that I marked as sure. Only the order is different. On the left they are sorted by the distance in DESI's table, and it looks like noise. On the right they are sorted by the distance read from the light itself: magnesium, carbon and hydrogen fall into long lines, because the growing universe stretches their colours more and more toward red.*
 
-## Three that stand out
+## Four that stand out
 
 ### Hidden in plain sight
 
@@ -28,7 +28,13 @@ J135457.62+314851.4 in Canes Venatici. My first reading of this one was wrong (1
 
 ![J2243-1045](falling_gas.png)
 
-J224300.09-104544.1 in Aquarius, redshift 0.9955 from the narrow oxygen and neon lines of its own galaxy. Aluminium, magnesium, helium and hydrogen gas in front of the quasar absorbs light 2,000 km/s on the red side. So this gas moves away from us and toward the black hole. In almost all other quasars with such gas it is blown outward. Hydrogen and helium absorb like this only close to a strong light, so it cannot be a galaxy far in front. A weaker, second cloud in aluminium and magnesium does fly outward (about 2,300 km/s). Hall and others (2013) found 17 quasars with gas on the red side, and Zhou and others (2019, Nature) eight in hydrogen and helium. Falling is the simplest reading; gas that turns around the black hole could look similar.
+J224300.09-104544.1 in Aquarius, redshift 0.9955 from the narrow oxygen and neon lines of its own galaxy. Aluminium, magnesium, helium and hydrogen gas in front of the quasar absorbs light 2,000 km/s on the red side. So this gas moves away from us and toward the black hole. In almost all other quasars with such gas it is blown outward. Hydrogen and helium absorb like this only close to a strong light, so it cannot be a galaxy far in front. A weaker, second cloud in aluminium and magnesium does fly outward (about 2,300 km/s). Hall and others (2013) found 17 quasars with gas on the red side, and Zhou and others (2019, Nature) eight in hydrogen and helium. Falling is the simplest reading; gas that turns around the black hole could look similar. How often this happens is counted on [another page](../falling_gas/README.md).
+
+### A furious wind, filed as a star
+
+![J1152+0636](wind.png)
+
+DESI's table calls J115246.46+063649.4 in Virgo a star. It is a quasar at redshift about 2.39, and gas flies out of it at about 41,000 km per second, 14 percent of the speed of light. Carbon and nitrogen both show the gap at that same speed. My first reading (2.05) was wrong: I had taken a quiet cloud on the way for the quasar itself. The distance rests on one infrared hydrogen line (6.6 sigma), so I call it probable. If it is off by 3 percent, the speed changes by about 9,000 km per second. Winds this fast are rare but known: Rodríguez Hidalgo and others ([2006.05633](https://arxiv.org/abs/2006.05633)) found 40 of them between 10 and 20 percent of the speed of light in Sloan's quasars.
 
 ## Twelve more faces
 
@@ -40,15 +46,15 @@ J224300.09-104544.1 in Aquarius, redshift 0.9955 from the narrow oxygen and neon
 
 ## Two gamma-ray jets
 
-J101948.24+051328.8 and J123444.21-043622.3 have no quasar lines at all. Both shine in radio, and both are the radio sources that Fermi's catalogue of jets names for the gamma-ray sources 4FGL J1019.7+0511 and 4FGL J1234.7-0434, with type uncertain and without a distance. So these are black holes that point a jet at us. The gas of a galaxy stands in their light at redshift 0.617 and 0.528: magnesium, iron and calcium absorb, oxygen glows. If that is their own home, these are their distances. If it is a galaxy in front, they are farther away. A search through all of Fermi's jets without a distance is running.
+J101948.24+051328.8 and J123444.21-043622.3 have no quasar lines at all. Both shine in radio, and both are the radio sources that Fermi's catalogue of jets names for the gamma-ray sources 4FGL J1019.7+0511 and 4FGL J1234.7-0434, with type uncertain and without a distance. So these are black holes that point a jet at us. The gas of a galaxy stands in their light at redshift 0.617 and 0.528: magnesium, iron and calcium absorb, oxygen glows. If that is their own home, these are their distances. If it is a galaxy in front, they are farther away. The same search through Fermi's other jets without a distance is on [its own page](../jets/README.md).
 
 ## How sure is this?
 
 - **The rules came first.** Selection, reading and tests were written down before the spectra were opened. Every later change is in [the log](code/RULES.md) with its time.
 - **Blind control.** 60 ordinary DESI quasars were mixed among the spectra I read, without a label. I read 60 of 60 at the right distance.
-- **A second telescope.** At the distance I read, hydrogen has to stand at a known infrared colour. SPHEREx had not been looked at before. Of 104 quasars tested, 79 show H-alpha there with 5 sigma or more, 2 speak against, 23 are undecided (too faint, or no measurement at that colour). The two against are J1510+3516, where a star of our own galaxy shines in the same light, and J1234-0436, a jet (see below). In both, other light drowns the hydrogen line. I count them as against anyway. The same test at 400 deliberately wrong distances passed 0 times.
-- **Without my reading.** A search over all distances finds the same value on its own for 75 of the 79.
-- **My mistakes.** 8 readings turned out to be wrong when I compared them with other lists, with SPHEREx or with infrared colours of stars. They are marked in the last column of the table. More of the "probable" ones may be wrong.
+- **A second telescope.** At the distance I read, hydrogen has to stand at a known infrared colour. SPHEREx had not been looked at before. 160 quasars show H-alpha there with 5 sigma or more. 5 speak against, 113 are undecided (too faint, or no measurement at that colour). In 9 more the infrared light showed hydrogen at another distance. Those readings were mine and they were wrong; the table now has the infrared value. Of the 5 against, three have a star of our own galaxy in the same light (J0803+3301, J0805+3350, J1510+3516) and one is a jet (J1234-0436, see below): other light drowns the hydrogen line. The fifth, J2243+2444, has clear carbon and magnesium at 1.71 but hardly any hydrogen glow, and I cannot say why. The same test at 1100 deliberately wrong distances passed 2 times.
+- **Without my reading.** A search over all distances finds the same value on its own for 155 of the 160.
+- **My mistakes.** 14 readings turned out to be wrong when I compared them with other lists, with SPHEREx or with infrared colours of stars. They are marked in the last column of the table. In one more case (J0834+3539) my reading was close, but I replaced it by Sloan's 0.136, and the infrared light shows that Sloan is wrong there too. Two of the wrong readings had been marked as sure. More of the "probable" ones without an infrared answer may be wrong.
 - **Not perfectly blind.** While building the tool I had seen DESI's (mostly wrong) values for about 40 of these objects. My own programs printed possible distances on each sheet, so a reading is "eye plus program".
 
 ## Who knew it before

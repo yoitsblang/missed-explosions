@@ -51,3 +51,14 @@ Rules written 29 Dec 2026, 04:46 ET, before the first query for the list.
 - 756 (a star in the same light) and 390 have H-alpha below 2 sigma, so by the frozen rule they count as "against". They stay in that count.
 - What I think of them: 756 is diluted by the star. 390 and 61 have no broad lines at all: flat radio sources (NVSS 30 and 8 mJy) inside the Fermi sources 4FGL J1234.7-0434 and J1019.7+0511, listed as jets of uncertain type without a distance. A jet drowns the hydrogen line. Their redshift is the one of the galaxy in the light (Mg II, Fe II, Ca K absorption, [O II] glow), so for the jet itself it is a lower limit if that galaxy is in front. Marked in the table as "gamma-ray jet".
 - 57, 219 and 431 (all "probable", and Milliquas says something else) passed: 5.3, 7.5 and 8.4 sigma.
+
+## Added 29 Dec 2026, 08:48 ET: Gaia DR4
+Asked for J1354+3148, J1110+3428, J2243-1045, J0712+3142, J0304-6020, J1040+6711, J2309-1512, J2331-0836: one source each at the place (J2331-0836 has a star 4.9 arcsec away), no proper motion above 0.05 mas/yr, RUWE 0.97 to 1.05, double peaks in 0 or 1 percent of the scans.
+
+## Added 29 Dec 2026, 10:41 ET: infrared test complete, wrong readings corrected
+- The queue is finished. Frozen test: 160 passed, 113 undecided, 5 against (after taking out the wrong readings); 2 of 1,100 wrong distances passed.
+- Not part of the frozen rule, looked at afterwards: every object where the free infrared search found another distance (3 percent or more away) with 4.4 sigma or more, and the ones that spoke against. I put both distances on the visible spectrum and looked. Wrong readings, now replaced by the infrared value: 108 (1.78, now 3.147, 17 sigma), 106 (3.27, now 2.498, 9.8), 37 (1.94, now 2.11, 8.8), 654 (2.05, now 2.387, 6.6), 444 (2.40, now 2.587, 7.8), 73 (0.88, now 3.25, 3.9 and the Lyman alpha edge), 137 (1.57, now 1.657, 6.0). All but 137 had been marked "probable".
+- 424: my blind reading was 1.65. I had replaced it by Sloan's 0.136. Wrong: infrared hydrogen at 1.704 (6.8 sigma), Gaia's rough value 1.683. Sloan and Milliquas are wrong there.
+- 139 stays at 2.465: Lyman alpha, C IV, C III] and Mg II fit, and the infrared data have a hole exactly at H-alpha.
+- 59 (1.70) stays "against" by the rule, although C IV, C III] and Mg II stand at 1.71.
+- 654: broad gaps of C IV (4520 to 4645 A) and N V at the same speed, 36,000 to 44,000 km/s.

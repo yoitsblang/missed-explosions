@@ -1,7 +1,7 @@
 # every quasar one thin strip of its own light, sorted by distance
 import os; os.environ['OPENBLAS_NUM_THREADS']='1'
 import json,numpy as np,fit; from PIL import Image,ImageDraw,ImageFont; from scipy.ndimage import gaussian_filter1d,percentile_filter
-A=json.load(open('rows.json'))+json.load(open('rows2.json')); bad={1,71,376,424,131}; R=[r for r in A if r['z'] and r['s']=='s' and not r['desi_ok'] and not r['right'] and r['n'] not in bad and r.get('kind','q')=='q']; R.sort(key=lambda r:r['z']); print(len(R))
+A=json.load(open('rows.json'))+json.load(open('rows2.json')); bad={1,71,376,424,131}; R=[r for r in A if r['z'] and r['s']=='s' and not r['desi_ok'] and not r['right'] and r['n'] not in bad and r.get('kind','q')=='q']; [r.update(z=1.657) for r in R if r["n"]==137]; R.sort(key=lambda r:r["z"]); print(len(R))
 X=10**fit.G; W,H1=1700,6; xs=np.linspace(3650,9750,W)
 stops=[(3650,(92,40,190)),(4100,(88,60,235)),(4600,(40,120,255)),(4950,(0,200,235)),(5250,(40,220,120)),(5600,(170,230,50)),(5850,(255,220,40)),(6150,(255,150,30)),(6600,(255,70,40)),(7300,(225,30,60)),(8300,(185,25,95)),(9750,(140,30,130))]
 P=np.array([[np.interp(x,[s[0] for s in stops],[s[1][c] for s in stops]) for c in range(3)] for x in xs])

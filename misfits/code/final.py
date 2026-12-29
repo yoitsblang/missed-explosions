@@ -2,7 +2,9 @@
 import json,csv,collections,math,os,sys
 R=json.load(open('rows.json'))+[r for r in json.load(open('rows2.json'))]; G=json.load(open('gaiaq.json')); T={v['n']:v for v in json.load(open('irtest.json')).values()}; I=json.load(open('info.json'))
 same=lambda a,b,t=.02:a is not None and b is not None and abs(math.log((1+a)/(1+b)))<t
-MISS={1:(None,'my reading was wrong: an ordinary galaxy at 0.141, DESI is right'),71:(2.441,'my reading 2.02 was wrong, Sloan is right'),376:(2.611,'my reading was wrong, Sloan is right'),424:(.136,'my reading was wrong, Sloan is right'),305:(1.10,'my reading 1.22 was wrong, Milliquas is right (infrared)'),250:(2.25,'my reading 1.52 was wrong: a red dwarf star with a quasar at 2.25 beside or behind it'),60:(0.,'my reading 1.51 was wrong: a red dwarf star'),131:(3.09,'my reading 1.606 was wrong; corrected after the infrared light')}
+MISS={1:(None,'my reading was wrong: an ordinary galaxy at 0.141, DESI is right'),71:(2.441,'my reading 2.55 was wrong, Sloan is right'),376:(2.611,'my reading was wrong, Sloan is right'),424:(.136,'my reading was wrong, Sloan is right'),305:(1.10,'my reading 1.22 was wrong, Milliquas is right (infrared)'),250:(2.25,'my reading 1.52 was wrong: a red dwarf star with a quasar at 2.25 beside or behind it'),60:(0.,'my reading 1.51 was wrong: a red dwarf star'),131:(3.09,'my reading 1.606 was wrong; corrected after the infrared light'),108:(3.147,'my reading 1.78 was wrong; corrected after the infrared light (H-alpha 17 sigma)'),106:(2.498,'my reading 3.27 was wrong; corrected after the infrared light (hydrogen 9.8 sigma)'),37:(2.11,'my reading 1.94 was wrong, that is gas in front; corrected after the infrared light (hydrogen 8.8 sigma)'),654:(2.387,'my reading 2.05 was wrong, that is gas in front; corrected after the infrared light (hydrogen 6.6 sigma)'),444:(2.587,'my reading 2.40 was wrong; corrected after the infrared light (hydrogen 7.8 sigma)'),73:(3.25,'my reading 0.88 was wrong; corrected after the infrared light (hydrogen 3.9 sigma and the edge of Lyman alpha)'),137:(1.657,'my reading 1.57 was 3 percent off; corrected after the infrared light (hydrogen 6.0 sigma)')}
+MISS[424]=(1.704,'my reading was 1.65; I had wrongly changed it to the 0.136 of Sloan; the infrared light shows hydrogen at 1.70 (6.8 sigma)')
+GR={108:'s',106:'s',137:'s',37:'p',654:'p',444:'p',73:'p',424:'p'}; IRFIX=(131,305,108,106,37,654,444,73,137)
 def gz(n):
     t=(G.get(str(n)) or {}).get('I/356/qsocand')
     if not t or not t[1]: return None
@@ -13,7 +15,7 @@ out=[]; c=collections.Counter()
 for r in R:
     n,z,s=r['n'],r['z'],r['s']; note=''; miss=n in MISS
     if s not in 'sp' or z is None: c['no answer or only a limit']+=1; continue
-    if miss: c['misses']+=1; note=MISS[n][1]; z=MISS[n][0]
+    if miss: c['misses']+=n!=424; c['corrected by infrared']+=n in IRFIX; note=MISS[n][1]; z=MISS[n][0]; s=GR.get(n,s)
     if r['desi_ok'] or (miss and z is None): c['DESI right']+=1; continue
     if z<.02: c['stars']+=1; continue
     g=gz(n); src=dict(r['src']); right=[k for k,v in src.items() if any(same(q,z) for q in v) and 'guess' not in k]
