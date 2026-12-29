@@ -1,0 +1,14 @@
+import json,numpy as np,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+plt.rcParams.update({'font.family':'Segoe UI','font.size':12.5,'text.color':'#1c2230','axes.labelcolor':'#3a4256','xtick.color':'#3a4256','ytick.color':'#3a4256'}); BG='#ffffff'
+O=json.load(open('spx/dark3.json')); B,Or='#257de0','#f47230'
+fig,(a,b)=plt.subplots(1,2,figsize=(14,6.6),facecolor=BG); K=[('control','distance known before',B,'o'),('new','distance new, this work',Or,'D')]
+L=np.array([o['LH'] for o in O]); s=np.array([o['s'] for o in O]); k=np.array([o['kind'] for o in O]); R=np.array([o['Rk'] for o in O])*3.2616; Y=np.array([o['share'][0] for o in O])*100
+c=np.polyfit(np.log10(L[k=='control'])-11.3,np.log10(s[k=='control']),1); X=np.linspace(10.6,12.15,50); a.plot(10**X/1e9,10**np.polyval(c,X-11.3),color='#8a92a3',lw=2,zorder=1); a.fill_between(10**X/1e9,10**(np.polyval(c,X-11.3)-.05),10**(np.polyval(c,X-11.3)+.05),color='#8a92a3',alpha=.16,lw=0,zorder=0)
+for n,t,col,m in K:
+    q=k==n; a.scatter(L[q]/1e9,s[q],s=62,color=col,marker=m,edgecolor='white',linewidth=1,label=t,zorder=3); b.scatter(R[q],Y[q],s=62,color=col,marker=m,edgecolor='white',linewidth=1,zorder=3)
+a.set_xscale('log'); a.set_yscale('log'); a.set_xticks([50,100,200,500,1000]); a.set_yticks([150,200,300,400]); [x.set_major_formatter(matplotlib.ticker.FormatStrFormatter('%g')) for x in (a.xaxis,a.yaxis)]; a.minorticks_off(); a.set_xlim(38,1400); a.set_ylim(130,470)
+a.set_xlabel('Infrared starlight of the galaxy, billion suns'); a.set_ylabel('How strongly it pulls (speed of its stars, km/s)'); a.set_title('The new galaxies fall on the same line',loc='left',fontsize=15,pad=12); a.legend(frameon=False,loc='upper left',fontsize=12)
+q=np.argsort(R); h=len(q)//5; mx=[np.median(R[q[i*h:(i+1)*h if i<4 else None]]) for i in range(5)]; my=[np.median(Y[q[i*h:(i+1)*h if i<4 else None]]) for i in range(5)]; b.plot(mx,my,color='#8a92a3',lw=2.5,zorder=2); b.annotate('middle value',xy=(mx[3],my[3]),xytext=(33,60),fontsize=12,color='#3a4256',arrowprops=dict(arrowstyle='-',color='#8a92a3'))
+b.set_ylim(0,100); b.set_xlim(0,50); b.set_yticks([0,25,50,75,100]); b.set_yticklabels(['0 %','25 %','50 %','75 %','100 %']); b.set_xlabel('Radius of the ring, thousand light years'); b.set_ylabel('Share of the weight inside the ring that is not stars'); b.set_title('Bigger rings, darker galaxies',loc='left',fontsize=15,pad=12)
+for x in (a,b): x.grid(color='#e6e9ef',lw=1); x.set_axisbelow(True); [x.spines[i].set_visible(False) for i in ('top','right','left','bottom')]; x.tick_params(length=0)
+fig.text(.99,.012,'Weights: lens images and distances. Light: NASA SPHEREx. 0.75 suns of stars per sun of light.',ha='right',fontsize=10.5,color='#6b7385'); fig.tight_layout(rect=(0,.035,1,1),w_pad=3); fig.savefig('spx/dark_fig.png',dpi=110,facecolor=BG); print([round(v,1) for v in mx],[round(v) for v in my],R.max(),Y.min())

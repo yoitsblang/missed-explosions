@@ -36,6 +36,20 @@ Heavy galaxies like company. If my distances are right, some of these galaxies s
 
 I had the idea for this check after the distances were finished, and I chose the limits after a first look. With 0.03 or 0.05 the answer is the same (7 against 4 or 5).
 
+## Weighing them: about two thirds is dark matter
+
+Once both distances are known, the gap between the images gives the weight inside the ring, with everything that is in there. The infrared light of the same galaxy counts its stars. What is missing must be something dark.
+
+![Weight against light](weights_and_light.png)
+
+- **Left: the new galaxies obey the old law.** Bright galaxies pull harder, along one narrow line (light grows about with the fourth power of the pull, known since Faber and Jackson 1976). I drew the line through 35 lenses whose distance others had measured. The 25 galaxies with a new distance fall on it, with the same scatter (11 % against 12 %). When I shuffled the 25 new distances among them, the scatter was as small **once in 2,000 tries**. So as a group these distances are right. The rule for this test was written down before any galaxy was weighed.
+- **Right: how much is dark.** In the middle, **62 to 69 %** of the weight inside the ring is not stars. The first number is for heavy star mixtures (Salpeter), the second for light ones (Kroupa).
+- **Bigger rings, darker galaxies.** From the smallest to the biggest third of the rings the dark share grows from 65 to 77 % (57 to 71 % with heavy stars), in the old lenses and in the new ones. Out of 4,000 made-up sets of galaxies with the same dark share everywhere, none showed this so strongly. Big rings belong to heavier galaxies *and* look farther out, and this test cannot tell which of the two counts.
+- **A mistake I caught.** At first I compared the ring with the size of each galaxy and got an equally strong trend. That one was worthless: brightness errors alone create it, because the brightness enters on both axes (made-up galaxies showed it in 93 of 100 cases). The picture uses the plain radius of the ring, which has no brightness in it.
+- That lens galaxies are mostly dark, and more so farther out, was found before with other lenses and other light (Rusin and Kochanek 2005, Auger and others 2010, [Oguri, Rusu and Falco 2014](https://arxiv.org/abs/1309.5408)). New here are the 25 galaxies. If heavy galaxies make more dim small stars than light ones do, part of the trend is stars after all.
+
+All weights: [weights.csv](weights.csv).
+
 ## Can this method be trusted?
 
 The program was frozen first, and the limit for "clear signal" (1,000) was written down before each test. "Right" means within 0.05 × (1 + redshift).
@@ -65,7 +79,7 @@ The program was frozen first, and the limit for "clear signal" (1,000) was writt
 
 ## Tables
 
-[Galaxy distances](galaxy_distances.csv) · [Quasar distances of open pairs](quasar_distances_candidates.csv) · [Third test, all 70 lenses](test_70_lenses.csv) · [First two tests](../quasar_lens_J1827/test_known_lenses.csv) · [Programs](code)
+[Galaxy distances](galaxy_distances.csv) · [Quasar distances of open pairs](quasar_distances_candidates.csv) · [Weights and dark matter](weights.csv) · [Third test, all 70 lenses](test_70_lenses.csv) · [First two tests](../quasar_lens_J1827/test_known_lenses.csv) · [Programs](code)
 
 A redshift says how much the light was stretched on its way. 0.24 means that the light travelled about 2.8 billion years, 0.5 about 5 billion, 1 nearly 8 billion, 3 about 11.4 billion.
 
