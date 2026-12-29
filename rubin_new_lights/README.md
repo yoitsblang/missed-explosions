@@ -4,6 +4,8 @@ The Vera C. Rubin Observatory in Chile sends out public alerts about everything 
 
 All 37 were in the public files of the register the same evening. They are **probable supernovae**. None has a spectrum, so the type of every one is unknown.
 
+**29 December 2026: nine more**, AT 2026asre to AT 2026asrm, all named through these reports. They come from the alerts of 26 to 29 December (the earliest was already there on 19 December), picked by the same rules, but this time only lights seen on **two or more different nights** were taken (2 to 4 sightings over 1 to 10 days). Lights close to the plane of the Milky Way were left out, because most of those are flaring stars in our own galaxy.
+
 ![Six of them, before and now](before_and_now.png)
 
 *Left: colour photo from before. Middle: Rubin's reference picture of the boxed part. Right: the same part when the light was there.*
@@ -13,6 +15,7 @@ All 37 were in the public files of the register the same evening. They are **pro
 [rubin_new_lights.csv](rubin_new_lights.csv): name, Rubin number, place, first and brightest measurement, how often it was seen, and what was at that spot before.
 
 - **31 from 19 to 27 December.** All but one were seen only two to four times. That is thin, and some may turn out to be something else.
+- **9 of 29 December** (AT 2026asre to asrm). Four of them have nothing at all at their place in Rubin's older picture.
 - **6 from late October to December** (AT 2026arta, artb, artd, arte, artf, artg). They were followed for 15 to 38 days, on 3 to 9 different nights, and changed slowly as supernovae do.
 
 ![Light of the six from autumn](light_curves.png)
