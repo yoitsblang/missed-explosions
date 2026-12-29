@@ -1,0 +1,6 @@
+import sys; sys.path.insert(0,'DATA/edge'); from viz import viz
+ra,de=float(sys.argv[1]),float(sys.argv[2]); r=int(sys.argv[3]) if len(sys.argv)>3 else 1200
+for n,s in (('Lynds bright nebulae','VII/9/catalog'),('Sharpless','VII/20/catalog'),('Dubout-Crillon H-alpha','VII/231'),('Magakian reflection','J/A+A/399/141'),('Green SNR','VII/284'),('WISE HII','J/ApJS/212/1/wisecat'),('Paladini HII','J/A+A/397/213'),('Open NGC','VII/118/ngc2000'),('IRAS small structures','VII/73'),('Hunter HII/ Kinman','J/A+AS/67/93'),('dark clouds Lynds','VII/7A/ldn'),('Froebrich outflows','J/MNRAS/454/2586'),('HH objects','V/104'),('Avedisova regions','J/other/ARep/46.193'),('Avedisova V/112','V/112'),('IPHAS PN','J/MNRAS/443/3388'),('Kohoutek PN 2001','J/A+A/378/843'),('NVSS radio','VIII/65/nvss'),('TGSS 150 MHz','J/A+A/598/A78/table3'),('CGPS','J/AJ/153/113'),('VLASS','J/ApJS/255/30/comp'),('87GB 5 GHz','VIII/40/gb6'),('Planck compact','VIII/91/pccs217'),('IRAS PSC','II/125/main'),('Akari FIS','II/298/fis')):
+    rr=r if n not in('NVSS radio','TGSS 150 MHz','CGPS','VLASS','87GB 5 GHz','Planck compact','IRAS PSC','Akari FIS') else 240
+    try: R=viz(s,ra,de,rr,'_r,*',tries=2,wait=1); print(n,len(R),[' '.join(x for x in l if x)[:110] for l in sorted(R,key=lambda l:float(l[0] or 9e9))[:3]])
+    except Exception as e: print(n,'NOT READ',str(e)[:60])
