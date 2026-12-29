@@ -12,7 +12,7 @@ Rules written 29 Dec 2026, 07:17 ET, after counting candidates (numbers below), 
 **Power.** Rest-frame 5100 A light from SPHEREx, standard correction. Lens caution: a galaxy in front can magnify. Gaia's number of images and RUWE are listed.
 **Wording.** Gaia and Quaia saw them as probable quasars first. What is new is the measured distance and with it the power.
 
-## Change of 29 December 2026, 07:32 ET (before any candidate spectrum was judged)
+## Change of 29 December 2026, about 07:31 ET (before any candidate spectrum was judged)
 
 Earlier work that I had not found when I wrote the rules:
 - Porru and colleagues 2026 (QUBRICS, arXiv 2603.06907, table J/A+A/708/A363): 3,501 bright quasars read from Gaia's own spectra, 14 < G < 18.25, more than 25 degrees from the Milky Way's plane.
@@ -22,7 +22,7 @@ Earlier work that I had not found when I wrote the rules:
 
 So the idea "nobody has measured the bright ones" is wrong for most of the sky. What stays: the candidates that are in none of these tables, in no Sloan spectrum, with no redshift in NED and not in the northern AllBRICQS table: 447 of the 700 most powerful. The queue now runs only on those (3 candidates : 1 hidden control). The limits for a firm answer do not change. The full list of Cristiani 2023 and the first AllBRICQS list (2022) must be checked for every object that I name.
 
-## THE FOUR RIDDLES (written 29 December 2026, 07:40 ET, before any infrared spectrum of them was seen)
+## THE FOUR RIDDLES (written 29 December 2026, 07:36 ET, before any infrared spectrum of them was seen; first result read at 07:38)
 
 Onken and colleagues (AllBRICQS, PASA 2023, arXiv 2209.09342, table A.2 and figure A.14) observed 166 bright sources and could not say what four of them are:
 J0304-6020 (BP 15.62), J1728+0916 (16.30), J2309-1512 (16.21, "possible z = 0.54"), J2331-0836 (16.47, "possible z = 0.66").
@@ -40,10 +40,10 @@ Program: spxb.py = spx.py with a tolerance for bright sources (an exposure is on
 Controls: AllBRICQS quasars with a sure redshift and similar brightness: J2343-4519 (0.813), J2149+1827 (0.878), J2344-1121 (0.65), J2321-1521 (0.665), J2234-6757 (0.365), J2316-1941 (0.99), run with the same program.
 A firm answer needs: free search (no redshift given) at least 6 sigma, H-alpha at least 5 sigma there, second-best redshift at least 2 sigma lower, and at least 5 of the 6 controls right with none firm and wrong. A redshift that differs from my optical reading by more than 0.03 is not "confirmed" but is reported as a disagreement.
 
-### Five more (written 07:40 ET, before any infrared result of the nine was looked at)
+### Five more (written about 07:37 ET, before any infrared result of the nine was looked at)
 The northern part of the same survey (Choi and colleagues 2025, arXiv 2508.06028, section V.2 and table 2) has five more "unclassified" sources: J0219+4828, J0712+3142, J1040+6711 (the authors discuss 0.474, 0.74 or a galaxy at 2.75: "both scenarios remain speculative"), J1418+6702, J2330+3937. Positions, brightness checked against Gaia DR3: all right. No forecast from me, I have not seen their spectra. Same program, same limits, same controls. So: NINE RIDDLES, and the result is a count of how many of the nine get a firm answer, with the failures named.
 
-### Result of the NINE RIDDLES (29 December 2026, read between 07:42 and 08:02 ET)
+### Result of the NINE RIDDLES (29 December 2026, read between 07:38 and 07:59 ET)
 Controls: 5 of 6 right in the free search (J2343-4519 0.822, J2149+1827 0.891, J2344-1121 0.648, J2321-1521 0.665, J2234-6757 0.363), J2316-1941 no answer (5.5 sigma at a wrong place, below the limit). None firm and wrong. The bar is passed.
 | object | free search | H-alpha | second best | verdict |
 |---|---|---|---|---|
