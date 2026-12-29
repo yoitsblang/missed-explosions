@@ -38,22 +38,24 @@ The threshold 27.4 comes from bright quasars (set A). The second suspect list (B
 - If none or one of the ~1,200 races passes 27.4, the threshold holds for the faint list.
 - If more pass, the threshold for the faint list becomes the value that 1 in 1,000 passes times 1.25, and the list is counted again.
 
-## Results, 28 December 2026, 22:35 ET
+## Results, 28 December 2026, 22:21 ET
 - **Faint control group C** (120 healthy quasars, 1,200 races): none passes 27.4, the highest is 6.2. The threshold holds for the faint list.
 - **Race, both lists:** 260 suspects: the other value wins. 200: the published value wins. 159: no answer.
 - **By eye:** all 260 spectra looked at. Second check by numbers (hasn.py): H-alpha at the new place has a median strength of 10.9 sigma, at the published place -0.1. "Proven" = race won AND (H-alpha at the new place at 5 sigma or more and no doubt by eye, OR a real spectrum agrees). "Likely" = race won only. This split was made after the look; it can only take names away from the proven list.
 - **Real spectra** (asked after the race was finished): Sloan DR20 has 83 of the 260: 82 agree with my value; for one (Q 0110-361) the published value is wrong as well, but the right one is Sloan's 2.030, not mine (2.954). DESI DR1 has 31: 30 agree, one (WEE 34) has a third value.
 - **Weak point found this way:** the race looks only near Gaia's rough value. If that is off by more than 3 percent, the race wins but the new value is not exact.
 
-## Third step, the free search, written 22:36 ET before it was run on the whole list (I had seen it on 19 quasars where DESI or Sloan have a third value)
+## Third step, the free search, written 22:21 ET before it was run on the whole list (I had seen it on 19 quasars where DESI or Sloan have a third value)
 - For every suspect the best value over ALL redshifts is taken. W_free = its gain minus the gain of the best model within 0.03 of the published value.
 - Threshold: the same number for the healthy quasars of A and C (best value more than 0.03 away from the published one minus the published one); the highest of them (known program mistakes left out: HS 0929+3156, QBQS J0257-3126), times 1.25, but at least 27.4.
 - It is used for two things: (1) a better number for the new distance of the 260, (2) suspects without an answer where W_free passes: these become "wrong" too, if H-alpha is seen at 5 sigma or more.
 - Test: the Sloan DR20 and DESI spectra of all suspects.
 
-## Result of the free search, 28 December 2026, 22:47 ET
+## Result of the free search, 28 December 2026, 22:23 ET
 - 510 healthy quasars: the highest false value is 41.3, so the threshold is 51.6. No healthy quasar passes it.
 - 178 suspects pass (without any help from Gaia's rough value). 177 of them had already won the race, one is new (LAMOST J110643.71+040530.0: 1.83 published, 1.310 measured, DESI 1.315).
 - Real spectra from Sloan DR20 or DESI DR1 exist for 69 of the 178: 68 agree. The odd one is WEE 34 (published 2.32, SPHEREx 1.054 with H-alpha at 17 sigma, DESI's program 0.532).
 - Q 0110-361, where the race gave the wrong new value, comes out right here: 2.026 (Sloan 2.030).
 - So: where the free search passes, its value is used. Otherwise the value of the race.
+
+(The last three times were first written down wrongly, by guess, up to 25 minutes too late. They are corrected here from the clock times of the files: free search written 22:21:34, finished 22:22:24.)
