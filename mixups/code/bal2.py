@@ -1,0 +1,6 @@
+import json,numpy as np,sys; exec(open('bal.py',encoding='utf8').read().split("import os\n")[0]); B=json.load(open('bal.json'))
+r=rd(q("SELECT FLOOR(z_vi*10) a,FLOOR(psfmag_i*2) b,COUNT(*) n,SUM(CASE WHEN bi_civ>500 THEN 1 ELSE 0 END) k FROM mos_sdss_dr16_qso WHERE z_vi>1.57 AND z_pipe>0.01 AND z_conf=3 AND ABS(LOG((1+z_pipe)/(1+z_vi)))<0.01 GROUP BY FLOOR(z_vi*10),FLOOR(psfmag_i*2)",240))
+C={(int(float(x['a'])),int(float(x['b']))):(int(x['n']),int(x['k'])) for x in r}; print('controls strong gas %.1f%%'%(100*sum(v[1] for v in C.values())/sum(v[0] for v in C.values())))
+R=B['z_pipe']; lr=np.array([np.log((1+float(x['zw']))/(1+float(x['z_vi']))) for x in R]); d=abs(lr[:,None]-PV); k=d.argmin(1); h=d.min(1)<.006; key=[(P[i][1],P[i][2]) if ok else None for i,ok in zip(k,h)]
+for nm,f in (('carbon for hydrogen',lambda x:x in(('CIV','Lya'),('CIV','NV'))),('other pairs',lambda x:x and x not in(('CIV','Lya'),('CIV','NV'))),('no pair',lambda x:x is None)):
+    S=[y for y,x in zip(R,key) if f(x)]; g=sum(float(y['bi_civ'])>500 for y in S); e=sum(C.get((int(float(y['z_vi'])*10),int(np.floor(float(y['i'])*2))),(1,0))[1]/max(1,C.get((int(float(y['z_vi'])*10),int(np.floor(float(y['i'])*2))),(1,0))[0]) for y in S); print(nm,len(S),'strong gas',g,'%.0f%%'%(100*g/len(S)),'expected %.1f%%'%(100*e/len(S)),'factor %.1f'%(g/e))
