@@ -59,3 +59,8 @@ The threshold 27.4 comes from bright quasars (set A). The second suspect list (B
 - So: where the free search passes, its value is used. Otherwise the value of the race.
 
 (The last three times were first written down wrongly, by guess, up to 25 minutes too late. They are corrected here from the clock times of the files: free search written 22:21:34, finished 22:22:24.)
+
+## Second look at who knew it before, 29 December 2026, 04:35 ET
+- NED asked again through its new interface, with all redshifts it holds, not only the preferred one. New: WEE 34 stands there with 1.10 from Krogager and others 2015 (HAQ 1114+1330, broad absorption line quasar). The first search saw only the preferred value.
+- SIMBAD asked for the first time (I had forgotten it). It shows Gaia DR3's automatic redshift for many of them: right for 68 of the 124 without a normal spectrum. One more (LAMOST J011410.95+411917.8) has a right value from 2015. So 125 became 124, and the page says so.
+- NED's preferred value is wrong for 203 of the 240, SIMBAD's for 95.

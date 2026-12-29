@@ -4,7 +4,9 @@ Quasars are the brightest lasting lights in the universe: giant black holes swal
 
 NASA's space telescope SPHEREx has photographed the whole sky in 102 infrared colours. In them I can see the strongest line of hydrogen in nearly every bright quasar. That is a second, independent reading, so I used it to check the lists.
 
-**Result: 240 quasars in the Milliquas catalogue have a wrong distance, and 21 more probably do. For 125 of the 240 I found the right distance from a real spectrum nowhere. For 118 of those, NASA's database NED still gives the wrong value (28 December 2026).**
+**Result: 240 quasars in the Milliquas catalogue have a wrong distance, and 21 more probably do. For 124 of the 240 I found the right distance from a normal spectrum nowhere. The databases still show the wrong value for most of them: NASA's NED for 203 of the 240, SIMBAD in Strasbourg for 95 (29 December 2026).**
+
+*Corrected on 29 December 2026: the first version said 125 and did not mention SIMBAD. SIMBAD already shows a rough value from ESA's Gaia for many of these quasars, and it is right for 68 of the 124. See "Who knew it before".*
 
 ![The same rows in two orders](two_orders.jpg)
 
@@ -58,7 +60,7 @@ In the 1970s to 1990s many quasars were found with a thin glass prism in front o
 
 - **The rules came first.** Method and limits were written down before the suspects were measured. Every later change is in [the log](code/RULES.md), with its time and reason.
 - **Healthy quasars.** 391 bright and 120 faint quasars with a good distance had to compete against ten wrong distances each. A wrong one passed my limit in 3 of 5,110 cases.
-- **Real spectra.** After my test was finished I asked the two big modern surveys, Sloan (Data Release 20) and DESI (Data Release 1). They have a spectrum of 106 of the 261. **105 of 106 agree with my new distance**, typically to 0.2 percent. The odd one is WEE 34, where all three values differ.
+- **Real spectra.** After my test was finished I asked the two big modern surveys, Sloan (Data Release 20) and DESI (Data Release 1). They have a spectrum of 106 of the 261. **105 of 106 agree with my new distance**, typically to 0.2 percent. The odd one is WEE 34: DESI's program says 0.532 and calls it a galaxy. But the DESI spectrum itself shows hydrogen and magnesium at my 1.054, with a lot of its blue light swallowed by iron gas.
 - **Without the hint.** I also searched all distances freely, without using Gaia's rough value at all. 178 of the quasars are found this way too.
 - **Hydrogen at the right place.** At the new distances the hydrogen line stands out with a typical strength of 10 sigma. At the published distances there is nothing (-0.1 sigma).
 - **A list made by somebody else.** Ruturaj Bhosale found wrong distances in the 6dF survey a few days earlier, from other data. I ran 32 of those through my test: all 32 prefer the corrected distance, 26 of them clearly.
@@ -68,10 +70,12 @@ In the 1970s to 1990s many quasars were found with a thin glass prism in front o
 
 ## Who knew it before
 
-- **Gaia and Quaia** (Storey-Fisher and others 2024) had roughly the right distance for nearly all of them. That is how the suspects were chosen. New here is the proof with another telescope and another kind of light, and a more exact number.
-- **Sloan and DESI** have spectra with the right value for 105 of them, NED has newer values for a few more. They are marked in the table.
+- **Gaia and Quaia** (Storey-Fisher and others 2024) had roughly the right distance for nearly all of them. That is how the suspects were chosen. SIMBAD shows Gaia's automatic value for many, and it is right. New here is the proof with another telescope and another kind of light, and the list of which old values are wrong.
+- **Krogager and others 2015** ([arXiv 1410.7783](https://arxiv.org/abs/1410.7783)) already had WEE 34 at 1.10 and saw its strong absorption. They list it under another name, HAQ 1114+1330.
+- **Sloan and DESI** have spectra with the right value for 105 of them, NED or SIMBAD have newer values for a few more. They are marked in the table.
 - **Ruturaj Bhosale** ([Skydex 3329](https://github.com/macrogrants/skydex/pull/3329), 24 December 2026) was first with the wrong values in the 6dF survey, among them the radio quasars PKS 0150-334 and PKS 2256-388.
 - I found no other check of published quasar distances with SPHEREx (arXiv, Zenodo, Skydex, 28 December 2026).
+- The NED team got the list on 29 December 2026 (202 entries; one place with two objects was left out).
 
 ## The universe is growing, in one picture
 
