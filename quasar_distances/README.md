@@ -90,6 +90,8 @@ In the 1970s to 1990s many quasars were found with a thin glass prism in front o
 - "Distance" here means the redshift. The billions of years follow from it with the usual model of the universe (H0 = 70, 30 percent matter).
 - The published values are those of Milliquas version 8 in VizieR. A newer private version may have changed some.
 
+- **Later, 29 December:** one of these quasars, OX 036, was listed as the second fastest jet in the sky, because of its wrong distance. The story, with three more jets, is on the page [fast_jets](../fast_jets/README.md).
+
 ## Files
 
 - [corrected_quasars.csv](corrected_quasars.csv), [fair_sample.csv](fair_sample.csv), [other_suspects.csv](other_suspects.csv)
