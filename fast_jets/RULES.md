@@ -37,3 +37,6 @@ Some black holes shoot out jets that seem to move faster than light, up to 40 ti
 **My forecast failed.** I had expected 1 to 4 more wrong ones among the 81. I found none beyond the two I knew. The two other finds, OV-235 and PKS 1717+177, are not in the group of 81.
 **OV-235:** the list names Halpern and others 2003 as source for 1.136. NED reads 0.874 from the same paper, and Gaia's own rough value is 0.864. I could not open the paper itself.
 **What this means:** the list is good. The top of it was not: number 2 falls to place 86 of 359, and a jet at place 252 probably belongs to place 72.
+
+## 29 Dec 2026, 10:17 ET: what the wrong distance does to the real speed
+Homan and others 2021 (MOJAVE XIX, arXiv 2109.04977) give a Doppler factor for each jet from its brightness in radio light. It scales with (1 + redshift). I changed only the redshift and used their own formulas (lor.py). OX 036: Doppler factor 30.8 becomes 16.6, Lorentz factor 35.4 becomes 14.9 (place 31 becomes 130 of 309), angle 1.8 becomes 3.4 degrees. S4 1716+68: Lorentz factor about 91 becomes 29, but there the Doppler factor is far below the speed and the result means little.

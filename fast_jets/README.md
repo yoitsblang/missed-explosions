@@ -33,6 +33,8 @@ Among the 81 fastest (15 or more) it is 48 confirmed, 2 wrong and 31 undecided. 
 
 Its listed distance comes from [a study of 1991](https://ui.adsabs.harvard.edu/abs/1991ApJ...382..433S). The Sloan telescope took its light on 30 October 2022, and five lines of magnesium, oxygen, neon and hydrogen stand together at redshift 0.589. The infrared glow of hydrogen is there too. At the old distance there is nothing.
 
+The error runs deeper than the record. The MOJAVE team also worked out how fast each jet really flies and how directly it points at us ([Homan and others 2021](https://arxiv.org/abs/2109.04977)). With the right distance, the energy of the flying gas in OX 036 falls by more than half (Lorentz factor 15 instead of 35), and the jet misses us by 3.4 degrees instead of 1.8.
+
 I was not the first to have the number. It stands in Sloan's public table and in [Nlowie and others 2026](https://arxiv.org/abs/2607.26175). What I found nowhere is the consequence: the second fastest jet in the sky was an illusion on top of an illusion.
 
 ## PKS 1717+177: the "nearby" suspect that is not nearby
