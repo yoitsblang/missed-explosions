@@ -301,6 +301,67 @@ their visual pass does not quote - two objects below redshift 5, which
 their sample excludes, and two errors on the DESI side, which nobody has
 looked for this way.
 
+## Where these ten land: the Lyman-alpha forest sample
+
+This part is a **count, not a test**. It was made after the pairs were
+already in hand, nothing about it was written down in advance, and it is
+labelled that way for that reason.
+
+A quasar above a certain distance is not only a dot in a catalogue. The
+light that reaches us from it has passed through every cloud of hydrogen
+in between, and each cloud bites a notch out of the blue end of its
+spectrum. Read enough of those notches and you can map the hydrogen
+itself. That is the Lyman-alpha forest measurement, and it is one of the
+ways the expansion of the universe is measured. DESI's 2024 cosmology
+paper gives the redshift span of its Lyman-alpha sample as 1.77 to 4.16.
+
+Which quasars go in is decided by the pipeline redshift. So a
+disagreement that crosses 1.77 is not a disagreement about a number. It
+is a disagreement about whether the object belongs in the measurement at
+all.
+
+Counting on the same 353,152 pairs where SDSS's flag is clean:
+
+| | number |
+|---|---|
+| pairs where the two surveys fall on opposite sides of z = 1.77 | **1,242** (0.35 per cent) |
+| DESI's value puts it in, SDSS's does not | 533 |
+| SDSS's value puts it in, DESI's does not | 709 |
+| of the 1,242, sitting on a named line swap | 341 (27.5 per cent) |
+
+The commonest named swaps among the crossings are magnesium read as
+Lyman-alpha (104), oxygen two read as helium two (59) and H-alpha read as
+Lyman-alpha (37).
+
+**All ten of the objects the picture rule decided are crossings.** That
+is not a selection I made; it falls out. Eight of them are SDSS entries
+above redshift 4 that the imaging says are nearby galaxies. The other two
+sit inside DESI's own forest range:
+
+| object | DESI | SDSS | picture | fingerprint |
+|---|---|---|---|---|
+| SDSS J210200.43+000501.9 | 2.1219 | 0.3294 | resolved, model r 18.66 | H-alpha read as magnesium two |
+| SDSS J134748.07+404632.6 | 1.9870 | 0.2708 | resolved, model r 17.75 | H-alpha read as magnesium two |
+
+Both are bright, both are clearly extended in the imaging, and both have
+the same fingerprint: the H-alpha line of a nearby galaxy given the name
+of magnesium two, which lands the object a little under redshift 2. The
+error rate of the rule that decided them is 0.074 per cent, measured on
+25,747 objects the two surveys agree about.
+
+**What this does not say.** The published forest catalogue is not
+"everything above 1.77". It applies further cuts - part of the sample is
+inspected by eye, there are signal-to-noise conditions, and spectra with
+broad absorption are masked - and I cannot check those cuts from public
+files. Passing the redshift condition is not the same as being in the
+catalogue. And 1,242 crossings are not 1,242 errors: a crossing means the
+two surveys disagree, not that either one is wrong. Only the two objects
+in the table above are decided, and they are decided by the picture, not
+by the count.
+
+Working files: [`data/lya_crossings.csv`](data/lya_crossings.csv) (all
+1,242) and [`data/lya_decided.csv`](data/lya_decided.csv) (the ten).
+
 ## The list
 
 [`data/disagree_list.csv`](data/disagree_list.csv) - all 2,675, sorted by

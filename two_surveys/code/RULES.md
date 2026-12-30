@@ -344,5 +344,77 @@ allows, and point at which ones to re-measure.
    object, because a faint blend looks resolved. It gives a vote from the
    picture, not a measurement from a spectrum.
 
+10. **30 December 2026, 11:06 ET. The same test on galaxies, written
+    down before a single galaxy is pulled.**
+
+    Everything so far is quasars, about a million objects. The galaxy
+    catalogues are ten times bigger and feed far more work: clustering,
+    the sound-horizon ruler, every photometric-redshift training set. The
+    same two surveys have measured millions of the same galaxies twice.
+
+    **What is kept identical to the quasar run.** The matcher, the 1
+    arcsec radius, the 3 arcsec loneliness, the thresholds of 1, 10 and
+    30 per cent in (1+z), the set-level control with 500 made-up ratio
+    lists of the same size and the same range, with any fake landing
+    within 1.2 per cent of a real ratio discarded.
+
+    **The line list for galaxies, fixed now.** [O II] 3727.4, Ca II K
+    3933.7, Ca II H 3968.5, the 4000 angstrom break at 3950.0, H-delta
+    4101.7, H-gamma 4340.5, H-beta 4861.3, [O III] 4958.9, [O III]
+    5006.8, Mg b 5175.0, Na D 5892.9, H-alpha 6562.8, [N II] 6583.5,
+    [S II] 6716.4. Ratios from 1.0 to 6.0, as before. This list is
+    different from the quasar one and is written here before use so it
+    cannot be grown to fit.
+
+    **The verdict rule for galaxies: colour, not shape.** Galaxies are
+    resolved at every redshift, so the shape rule of entry 9 is useless
+    here. Colour is not. A galaxy's g-r and r-i move with redshift in a
+    way the data itself shows.
+    - Build the empirical locus from the pairs where the two surveys
+      AGREE: in bins of 0.01 in redshift, the median and the spread
+      (median absolute deviation) of g-r and of r-i.
+    - For each disagreeing pair, score both candidate redshifts by how
+      many spreads the galaxy's colours sit from the locus at that
+      redshift, adding the two colours.
+    - A verdict is given only when one candidate scores at least 3 units
+      better than the other, and only when the better one is itself
+      within 3 units of the locus. Otherwise undecided.
+    - **The error rate is measured, not assumed.** Take the agreeing
+      pairs, give each one a false second redshift drawn from the
+      redshift distribution of the real disagreements, and run the same
+      scoring. How often the rule prefers the false value over the true
+      one is the error rate, and it is reported with the verdicts. If it
+      is above 5 per cent the rule is reported as failed, as the shape
+      rule's second half was.
+    - The locus is built only from agreeing pairs, and the agreeing pair
+      being scored in the error test is left out of its own bin.
+
+    **What is not allowed.** No survey name enters the colour rule. The
+    line-swap label is computed separately and is not used to decide
+    anything.
+
+    **What may make this come out empty.** Galaxy redshifts are easier
+    than quasar redshifts: the lines are narrow and there are many of
+    them. The disagreement rate may be so low that nothing is left after
+    the cuts. That result would be reported as it stands.
+
+### Note added while pulling the galaxies, 30 Dec 2026, 11:19 ET
+
+Not a change to the rule, a fault found in the pulling and written down
+here because it would otherwise be invisible.
+
+SkyServer's search service returns at most 500,000 rows. The slice
+0.45 < z <= 0.55 came back with exactly 500,000 galaxies, which is the
+cap and not a count: the answer was cut off at an arbitrary place. That
+file was deleted unread and the range was pulled again in three narrower
+slices, which together returned 503,147 galaxies. The top slice,
+z > 0.65, came back with 499,574, just under the cap, so it was pulled
+again in three slices as well; those returned 116,051 + 173,658 +
+209,865 = 499,574, exactly the original number, which shows that slice
+had not been cut. Every slice used below is under the cap and its count
+is a real count.
+
+No number in the test was looked at before this was fixed.
+
 ---
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
