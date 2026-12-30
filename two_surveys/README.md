@@ -535,9 +535,19 @@ example: at 39.149421 +0.161197, survey sv1, program dark, exposure
 9,265.9 seconds, spectrum id 39627791422985075, two rows marked primary
 at z = 2.9716 and z = 1.6962.
 
-What that means in practice: keeping `specprimary = True` is the obvious
-way to get one spectrum per object out of this service, and for these 41
-targets it returns two contradictory redshifts instead of one.
+**All 51 of these pairs are in survey validation - 30 in sv3, 21 in sv1 -
+and none are in the main survey.** By program: 42 dark, 8 other, 1
+bright. That narrows it a long way, and it should be said first:
+somebody working only with DESI's main survey is not affected by this.
+It also suggests where to look, which is why it is here rather than only
+in a note: the validation phases were reduced more than once, and a flag
+that is unique per target within a phase need not be unique inside a
+phase that has more than one reduction behind it.
+
+What it means in practice for the rest: keeping `specprimary = True` is
+the obvious way to get one spectrum per object out of this service, and
+for these 41 survey-validation targets it returns two contradictory
+redshifts instead of one.
 
 What it does not mean: this is SPARCL's `specprimary`. It is not proof
 that DESI's own `ZCAT_PRIMARY` column in the zall files behaves the same

@@ -819,3 +819,14 @@ measurement, with both numbers, and the sub-section that rests on it is
 rewritten to say the 20-to-13 comparison was made on the 33 objects where
 a single primary row exists, which is a subset chosen by that condition.
 The list of 41 goes in the repository as `double_primary.csv`.
+
+**Addition to entry 13, 13:02 ET.** All 51 of the same-phase double
+primary pairs are in survey validation: 30 in sv3 and 21 in sv1, and
+**none in the main survey**. By program: 42 dark, 8 other, 1 bright.
+That narrows the finding a long way and it belongs next to it everywhere
+it is reported. Anyone working only with DESI's main survey is not
+affected by what entry 13 describes. It also points at an explanation
+the people who run the service can check quickly: the survey validation
+phases were reduced more than once, and a flag that is unique per
+(target, phase) in the main survey need not be unique inside a phase
+that has more than one reduction behind it.
