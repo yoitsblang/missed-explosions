@@ -130,6 +130,43 @@ their main catastrophic failure, and it is discussed in Redrock's own
 paper and in DESI's sample papers. What is here is the measurement: how
 many, which lines, which survey, and the list of objects.
 
+## One case you can check with your eyes
+
+The fingerprint is a statistic, so here is one object where it comes out
+whole.
+
+**SDSS J134748.07+404632.6**, at right ascension 206.950272, declination
++40.775736.
+
+![The host galaxy of J134748.07+404632.6](figures/j1347_host.jpg)
+
+*Picture: DESI Legacy Imaging Surveys, NOIRLab/NSF/AURA. The field is
+30 arcseconds across.*
+
+- SDSS says it is at redshift 0.2708, a broad-line active galaxy, and
+  flags it clean.
+- DESI says it is at redshift 1.987, and flags it clean too.
+- The fingerprint says: hydrogen alpha read as magnesium two.
+
+Work it through. At SDSS's redshift, hydrogen alpha, whose rest
+wavelength is 6,562.8 angstrom, arrives at 8,340 angstrom. Call that
+line magnesium two instead, rest wavelength 2,799.1 angstrom, and you
+get a redshift of **1.979**. DESI reports 1.987. That is a quarter of a
+percent away, which is the measuring noise.
+
+Now look at the picture. SDSS's own imaging calls this object extended,
+not a point: its model magnitude in red light is 17.75 and its
+point-source magnitude is 18.35, a difference of 0.6 magnitudes, and the
+fuzz around the bright middle is plainly there. A quasar at redshift
+1.987 is roughly eleven billion light-years away; its host galaxy is not
+resolved from the ground, and it would not be this bright. A galaxy at
+redshift 0.27 looks exactly like this.
+
+So on this one object the nearer answer is almost certainly the right
+one, the fingerprint names the exact mistake, and both surveys' quality
+flags are green. Nothing here required a new observation. It required
+noticing that the two numbers stand in the ratio of two wavelengths.
+
 ## Does the quality flag catch them? Partly, and not selectively
 
 Everything above was measured on spectra that both surveys call good.
