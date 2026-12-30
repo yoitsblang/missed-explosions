@@ -658,3 +658,164 @@ is not a difference between teams. It says that a good part of what looks
 like a survey disagreeing with itself is really two instruments being
 compared, which is what a two-survey comparison does on every object. That
 belongs on the page next to the ten objects.
+
+## Entry 12, 30 December 2026, 12:39 ET: turn the picture rule on the self-disagreements
+
+Written before any imaging for these objects has been asked for.
+
+What this asks. The self-test (entry 11) found 1,048 SDSS and 198 DESI
+objects where one survey gives two different redshifts for the same
+object. It did not say which of the two is right. The picture rule from
+entry 9 can say, for some of them, and it was validated on a different
+sample before today.
+
+The rule, unchanged from entry 9, copied here so it cannot drift:
+
+    decided = (type == 3) AND (psfMag_r - modelMag_r > 0.3)
+              AND (modelMag_r < 19.5)
+
+An object that passes is resolved and bright: a galaxy whose shape is
+visible, not a point. A quasar at the far redshift of the pair would be a
+point source at that distance, so **the far value of the pair is the
+wrong one**. Only this half of entry 9's rule is used; the point-source
+half failed its control (52 per cent) and was thrown out on 30 December
+and stays thrown out. Measured error rate of the half being used: 19 of
+25,747, 0.074 per cent.
+
+How it is run.
+
+1. The positions are the ones already written out: `sdss_self_disagree.csv`
+   (1,048 rows) and `self_disagree.csv` (198 rows). No new selection.
+2. Imaging comes from SkyServer `PhotoObj` by position, 1 arcsecond, and
+   the object must be alone inside 3 arcseconds, the same radii as entry 9.
+3. One row per object. An object that fails any of the three conditions
+   gets no verdict; it is not evidence either way.
+4. For every decided object the near value is recorded as the right one
+   and the far value as the wrong one, and separately whether the survey
+   **publishes** the wrong one (SDSS `sciencePrimary = 1`, DESI
+   `specprimary`). That second number is the one that matters to anyone
+   using the catalogue.
+
+What would make this fail, decided now.
+
+- If fewer than 5 objects are decided in both surveys together, the
+  answer is "too few to say" and it is reported as that, with the count.
+- If the decided objects are not spread over the fingerprint (for example
+  all of them one line pair), that is said plainly and the result is
+  called narrow.
+- The error rate quoted is from entry 9's sample, which is pairs across
+  two surveys. These are pairs inside one survey. The physics the rule
+  uses - whether the object is resolved - does not care which, but the
+  rate is carried over and not re-measured, and the page must say so.
+- If a decided object turns out to have a published redshift that matches
+  neither of the two values, it is dropped and counted as dropped.
+
+What each outcome means, decided now.
+
+- Some objects decided, and the survey publishes the wrong one in a
+  fair share of them: these are outright errors in a public catalogue,
+  found without any outside data, and they go on the page as a list with
+  coordinates so the survey can check them.
+- Some objects decided, but the survey publishes the right one in nearly
+  all: then the survey's choice of which repeat to publish is working,
+  which is a good result about the survey and is reported as such, and it
+  would soften entry 11's p = 0.30 finding on DESI.
+- Nothing decided: reported as nothing decided. Not retried with looser
+  thresholds.
+
+**Correction to entry 12, written at 12:40 ET, still before any imaging
+was read.** The rule above is incomplete as written. Entry 9's rule, and
+the 0.074 per cent error rate measured for it, both apply only inside a
+window: one of the two redshifts above 1.5 and the other below 0.5. That
+is the regime where a wrong line name moves an object between "far
+quasar" and "nearby galaxy" and where the control was measured. Carrying
+the rule outside that window would be using an error rate that was never
+measured there. So the window is part of the rule here too:
+
+    in_window = (max(z_a, z_b) > 1.5) AND (min(z_a, z_b) < 0.5)
+
+Only pairs in the window get a verdict. Pairs outside it are counted and
+reported as out of scope, not as undecided. This narrows how many of the
+1,048 and 198 can be decided, and that is the honest cost of using a rule
+only where it was tested.
+
+### Note on entry 12, 30 December 2026, 12:44 ET: a deviation, and the count it changed
+
+This has to be written down because it looks bad from outside and the
+record should show it from inside.
+
+Entry 12 says the imaging comes from SkyServer `PhotoObj` by position.
+The first script I ran did not do that. It matched the positions against
+`sdss_photo_*.csv`, the file of SDSS quasar spectra with imaging that
+entry 9 had used. That file only holds objects that have an SDSS quasar
+spectrum, so most DESI positions are simply missing from it: of the 22
+DESI window objects only 2 were found at all. The run returned **2
+decided objects**, both SDSS, which is below the threshold of 5 that
+entry 12 had fixed, so it would have been reported as "too few to say".
+
+I noticed the deviation, said so, and ran it again against `PhotoObj`
+itself, which is what entry 12 asked for. That run finds **5 decided
+objects**: the same 2 SDSS ones and 3 DESI ones that the first file
+could never have contained.
+
+Five is exactly the threshold. So the honest reading is: the second run
+is the one entry 12 specified and the first was a mistake, but the
+result only just clears the bar that was set before either run, and it
+is reported as weak for that reason. Nobody should read five objects as
+a rate. The counts along the way, from the corrected run: 58 of the
+1,246 self-disagreements lie inside the validated window (36 SDSS, 22
+DESI); 3 have no primary photometric object within 1 arcsecond; 0 are
+crowded; 40 are not resolved by the rule; 10 are resolved but fainter
+than 19.5.
+
+All five are the same physical mistake: hydrogen-alpha, the strongest
+line in a nearby galaxy's spectrum, taken for an ultraviolet line - twice
+for Lyman-alpha and three times for magnesium two. Entry 12 said that if
+the decided objects do not spread over the fingerprint, the result is
+called narrow. It is narrow, and this is that call.
+
+## Entry 13, 30 December 2026, 12:52 ET: what the repeat rows actually are, and a correction
+
+This is a count, not a test. It was made because a single object found
+while running entry 12 did not look like what entry 11 says the repeats
+are, and a claim already on the public page rested on that.
+
+What entry 11 and the page said. "DESI publishes one of the two: the row
+it marks `specprimary`, usually the longer exposure. So the 99 are not 99
+wrong published redshifts." That was checked on the 33 objects that also
+had a clean SDSS spectrum, and on those 33 it was true.
+
+What was found. All 198 self-disagreeing positions were asked of SPARCL
+again, this time for `specprimary`, `survey`, `program`, `exptime` and
+`specid`. 191 came back (7 returned nothing at the coordinates). Then:
+
+- No object has all of its rows at one exposure time, so these really
+  are different observations and entry 11 is right about that.
+- Most objects have more than two rows: 21 have two, 107 have three, 28
+  have four, and the rest up to fourteen.
+- **97 of the 191 have two or more rows that SPARCL marks
+  `specprimary = True` and whose redshifts differ by more than 1 per
+  cent.** So "DESI publishes one of the two" is wrong as a general
+  statement about what the service serves, and the page has to be fixed.
+- Of those 97, in 56 the two primary rows sit in different survey phases
+  or programs, which is expected if the flag means "best within this
+  phase". **In 41 they sit in the same survey phase and the same
+  program.** 48 of the 51 such pairs share one `specid` and one exposure
+  time to the last decimal. Median disagreement 0.66 in (1+z), largest
+  3.33; 41 of 51 over 10 per cent, 35 over 30 per cent. Both rows carry
+  `redshift_warning = 0`.
+
+What this does and does not say. It says that a person pulling DESI DR1
+through SPARCL and keeping `specprimary = True`, which is the obvious way
+to keep one spectrum per object, gets two contradictory redshifts for the
+same target in these 41 cases. It does **not** say that DESI's own
+`ZCAT_PRIMARY` column in the zall files behaves the same way; those files
+were not read here, and the flag may be defined per phase there. That is
+a question for the DESI team and for the people who run SPARCL, and it
+will be put to them as a question, not as an accusation.
+
+What changes on the page. The sentence quoted above is replaced by the
+measurement, with both numbers, and the sub-section that rests on it is
+rewritten to say the 20-to-13 comparison was made on the 33 objects where
+a single primary row exists, which is a subset chosen by that condition.
+The list of 41 goes in the repository as `double_primary.csv`.

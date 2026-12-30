@@ -508,12 +508,52 @@ spectrograph, read the identifier as a whole number and returned 519 and
 from the wrong figure. Anyone repeating this should never let a catalogue
 identifier longer than 15 digits pass through a floating point number.
 
-### Which of the two does DESI publish, and is it the right one?
+### Correction: for 41 of them, both answers are marked as the good one
 
-DESI publishes one of the two: the row it marks `specprimary`, usually
-the longer exposure. So the 99 are not 99 wrong published redshifts. The
-fair question is whether the one it keeps is the better one, and an
-outside survey can answer it.
+An earlier version of this page said: "DESI publishes one of the two: the
+row it marks `specprimary`, usually the longer exposure. So the 99 are
+not 99 wrong published redshifts." That was checked on 33 objects and was
+true for those 33. It is not true in general, and the check that caught
+it is written up in [`code/RULES.md`](code/RULES.md) entry 13.
+
+All 198 positions were asked of SPARCL again, this time for the primary
+flag, the survey phase, the program, the exposure time and the spectrum
+id. 191 answered. No object has all its rows at one exposure time, so
+these are genuinely different observations. But:
+
+| | objects |
+|---|---|
+| have two or more rows marked `specprimary = True` whose redshifts differ by more than 1 % | **97 of 191** |
+| of those, the two primary rows are in different survey phases or programs | 56 |
+| of those, the two primary rows are in the **same** phase and the **same** program | **41** |
+
+In 48 of the 51 same-phase pairs the two rows carry **the same spectrum
+id and the same exposure time to the last decimal**, and both carry
+`redshift_warning = 0`. The median disagreement is 0.66 in (1 + z) and
+the largest is 3.33; 41 of the 51 differ by more than 10 per cent. One
+example: at 39.149421 +0.161197, survey sv1, program dark, exposure
+9,265.9 seconds, spectrum id 39627791422985075, two rows marked primary
+at z = 2.9716 and z = 1.6962.
+
+What that means in practice: keeping `specprimary = True` is the obvious
+way to get one spectrum per object out of this service, and for these 41
+targets it returns two contradictory redshifts instead of one.
+
+What it does not mean: this is SPARCL's `specprimary`. It is not proof
+that DESI's own `ZCAT_PRIMARY` column in the zall files behaves the same
+way - those files were not read here, and the flag may well be defined
+per survey phase there, which would explain the 56 but not the 41. It is
+a question for the DESI team and for the people who run SPARCL, and it
+has been put to them as a question.
+
+The list is [`data/double_primary.csv`](data/double_primary.csv); the
+code that made it is [`code/selfmeta.py`](code/selfmeta.py).
+
+### On the objects that do have a single primary, is it the right one?
+
+The comparison below was made on the 33 objects that have one published
+row, one unpublished row and a clean SDSS spectrum. That is a subset
+picked by those conditions, not a sample of the 198.
 
 Of the 198 disagreeing repeats, 39 also have a clean SDSS quasar spectrum
 within 1 arcsecond, alone inside 3; 33 of those have both a published and
@@ -541,6 +581,48 @@ opinion, and in 6 of the 39 it agrees with neither DESI value. 33 objects
 is a small number and the 20-to-13 split would move with a few more. And
 objects chosen for a second observation are not a random sample of the
 survey, so none of these rates can be read as a rate for DESI as a whole.
+
+### Five of them decided by their shape
+
+The self-test says two answers exist; it does not say which is right. The
+picture rule from earlier on this page can say, for the ones it was
+validated on. The rule, its thresholds, its 0.074 per cent error rate and
+the redshift window it was measured in were all fixed in
+[`code/RULES.md`](code/RULES.md) entries 9 and 12 before any image was
+fetched, and entry 12 set the bar in advance: fewer than five decided
+objects and the answer is "too few to say".
+
+Of the 1,246 self-disagreements, 58 lie inside the window the rule was
+validated in - one redshift above 1.5 and the other below 0.5 - which is
+36 SDSS and 22 DESI. Of those 58: 3 have no primary photometric object
+within 1 arcsecond, none are crowded, 40 are not resolved by the rule,
+10 are resolved but fainter than r = 19.5. **Five are decided.**
+
+![The five decided objects](figures/decided_five.png)
+
+Five is exactly the bar, so this is reported as weak and no rate is
+claimed from it. Two honest notes a reader can check in the pictures
+above. Two of the five are only just over the resolved threshold
+(psfMag_r - modelMag_r of 0.45 and 0.42 against a cut of 0.3). The
+fifth, at 219.971886 +0.499906, sits on a bright-star bleed trail, which
+the rule was never tested against; it is kept because the rule is the
+rule, and flagged here because the picture shows it.
+
+All five are the same mistake: hydrogen-alpha, the strongest line in a
+nearby galaxy, taken for an ultraviolet line - twice for Lyman-alpha and
+three times for magnesium two. Entry 12 said in advance that if the
+decided objects did not spread across the fingerprint the result would be
+called narrow. It is narrow, and that is the call.
+
+The clearest single case needs no statistics: at 340.306440 -1.352457
+there is a large, bright elliptical galaxy, r = 16.22, which SDSS
+measured twice and recorded at z = 0.0581 and at z = 4.7232, both with a
+clean flag. It publishes the 0.0581. The same is true of the other SDSS
+case. So on the two SDSS objects the rule decides, SDSS keeps the right
+one both times.
+
+List: [`data/self_decided.csv`](data/self_decided.csv). Code:
+[`code/selfphoto.py`](code/selfphoto.py).
 
 Files: [`data/self_disagree.csv`](data/self_disagree.csv) (all 198 DESI),
 [`data/sdss_self_disagree.csv`](data/sdss_self_disagree.csv) (all 1,048
