@@ -1,0 +1,170 @@
+# 353,062 quasars measured twice: where the two surveys disagree, and why
+
+Two sky surveys, DESI and SDSS, have both measured the distance of the
+same 353,062 quasars. They agree almost always. **2,675 times they do
+not, and 1,239 of those are not small differences but completely
+different answers.**
+
+This page says how often that happens, which objects they are, and -
+for nearly half of the serious cases - exactly which mistake was made.
+
+It also contains a failure. The question that started this was whether a
+telescope's own camera seams were to blame. They are not, and the test
+that shows they are not is on this page too, because a negative answer
+that took real work is worth as much as a positive one.
+
+![The seam test](figures/seam_test.png)
+
+## Why we asked about camera seams
+
+Every big spectrograph takes a spectrum with more than one camera at once
+and glues the pieces together. DESI uses three, SDSS splits its light in
+two. At the seams the noise changes and a small step can appear that
+belongs to the instrument and not to the sky.
+
+A distance is read by sliding template spectra along until their features
+sit on the features in the data. A step in the data is itself a feature.
+So a template whose strongest edge lands exactly on a seam could be
+rewarded for the instrument instead of for anything real.
+
+We came to this the hard way. On [our page about wrong quasar
+distances](../quasar_distances/README.md) there is one object, WEE 34,
+where our best single piece of evidence turned out to be a step at
+5,740 angstrom - exactly where DESI's blue and red cameras meet. A reader
+pointed out that our reading of it was wrong. He was right, and that page
+now says so. But if a seam can fool a careful person looking at one
+spectrum, what does it do to a program fitting twenty million?
+
+## The answer: nothing we can see
+
+Everything below was written down before the data were pulled, in
+[the log](code/RULES.md), with times.
+
+**First we looked for the sharpest possible version.** If a template edge
+on a seam pulls objects to one exact distance, SDSS's catalogue must
+spike at a short list of redshifts and nowhere else. It does not. No
+narrow spike at any predicted value, in quasars or galaxies, and none
+when the two SDSS spectrographs - whose seams are at different
+wavelengths - are each tested against their own. Planting extra objects
+into single bins shows the test is sharp: a pile-up as small as 0.007 to
+0.03 percent of the quasar survey would have been caught.
+
+**Then we found our own test was too narrow.** A seam is not a line, it
+is an overlap 270 angstrom wide, which in redshift is a band of 0.07 to
+0.10. A real effect would be a broad bump, and a broad bump cannot be
+told apart from real clustering of galaxies. So we replaced the test.
+
+**The replacement: let the two surveys check each other.** Two
+instruments, two different seams, the same quasars. If seams cause
+errors, the disagreements must follow the seams.
+
+The first run looked like a hit - disagreements were about 1.5 times more
+common when a feature sat in a seam, 6.8 sigma for DESI and 10.6 for
+SDSS. It was an illusion. That control did not go through the same steps
+as the test. Rebuilt so that 200 made-up seam positions run through the
+identical code, the real seams are beaten by 40 of 200 controls for DESI
+and 18 of 200 for SDSS. Nothing.
+
+The picture at the top settles it. It plots the disagreement rate against
+where the quasar's carbon line actually falls. A seam would make a step
+inside the shaded band and a drop outside it. Instead the rate climbs
+smoothly from 0.3 percent to about 4 percent straight through both seams
+and keeps climbing past the far edge. **The cause is redshift, not the
+instrument.** The idea is dropped.
+
+## What the disagreements actually are
+
+![The swap fingerprint](figures/swaps.png)
+
+When a program puts the wrong name on a line, it leaves a fingerprint.
+If one survey calls a feature Lyman alpha and the other calls the same
+feature carbon IV, the two distances are not random: the ratio of
+(1 + one distance) to (1 + the other) is exactly the ratio of those two
+line wavelengths, 1.2746, and it is the same number every time.
+
+So we took every disagreeing pair and asked which ratio it sits on.
+
+| | |
+|---|---|
+| Quasars measured by both surveys | 353,062 |
+| Disagree by more than 1 percent | 2,675 (0.76 %) |
+| Disagree by more than 10 percent | 1,239 |
+| Of those, sitting exactly on a line-swap ratio | **568 (45.8 %)** |
+| Of those differing by more than 30 percent | 51.6 % |
+
+The control: 500 made-up sets of the same number of ratios, none of them
+a real line pair, catch 25 pairs between them on average and at most 145.
+The real list of line ratios catches 600.
+
+### The named mistakes, and who made them
+
+A bluer line name gives a larger distance, so the fingerprint also says
+which survey went wrong.
+
+| The two lines confused | Serious cases | Who gives the larger distance |
+|---|---|---|
+| Carbon IV read as Lyman alpha | 135 | SDSS, in 128 of 135 (95 %) |
+| Magnesium II read as Lyman alpha | 115 | SDSS, in 106 of 115 (92 %) |
+| Hydrogen alpha read as [O III] | 63 | **DESI**, in 62 of 63 (98 %) |
+| [O II] read as helium II | 59 | SDSS, in 36 of 59 (61 %) |
+| Hydrogen alpha read as Lyman alpha | 21 | SDSS, in 21 of 21 |
+| [O III] read as magnesium II | 19 | SDSS, in 18 of 19 (95 %) |
+| Carbon III] read as carbon IV | 23 | SDSS, in 13 of 23 |
+
+Two different failures, pointing opposite ways:
+
+- **SDSS, at large distances.** It reads a redder line as Lyman alpha and
+  places the quasar much too far away. This is the bulk of the problem:
+  of all 1,239 serious disagreements, SDSS gives the larger distance in
+  915 (74 percent).
+- **DESI, at small distances.** In a smaller but very clean group it
+  reads hydrogen alpha as [O III] and places the quasar too far away.
+  63 cases, and it is DESI 62 times out of 63.
+
+Neither of these is a new idea - both surveys know that line confusion is
+their main catastrophic failure, and it is discussed in Redrock's own
+paper and in DESI's sample papers. What is here is the measurement: how
+many, which lines, which survey, and the list of objects.
+
+## The list
+
+[`data/disagree_list.csv`](data/disagree_list.csv) - all 2,675, sorted by
+how badly the two disagree. Columns: position, DESI's distance, SDSS's
+distance, the size of the difference, the pair of lines the fingerprint
+names (blank where no ratio fits), and which survey gives the larger
+value.
+
+Anyone using either catalogue can check an object against this list. A
+single new spectrum, or a careful look at an existing one, settles each
+case.
+
+## What this does not show
+
+- It does not say which survey is right in any single case. The
+  fingerprint says which lines were confused and which survey chose the
+  bluer name; it does not prove the other one is correct.
+- Over half the serious disagreements fit no line ratio at all. Those are
+  still unexplained.
+- Pairs that agree can still be wrong in the same way twice. This method
+  is blind to that.
+- Only quasars. Galaxies and stars were not tested this way.
+
+## How it was done, and with whose data
+
+- **DESI DR1** quasar redshifts through SPARCL (NOIRLab Astro Data Lab),
+  1,702,694 objects with `redshift_warning = 0`.
+- **SDSS DR18** quasar redshifts through the public SkyServer query
+  service, 751,762 objects with `zWarning = 0` and `sciencePrimary = 1`.
+- Matched within 1 arcsecond, and only where the match is the only object
+  within 3 arcseconds on both sides.
+- Line confusion as a failure mode of redshift fitting is described by
+  the DESI collaboration (Redrock, 2026, and the DESI sample papers) and
+  a worked example is *Low-redshift Interlopers in the SDSS DR16 z > 5
+  Quasar Catalog* (2026). The credit for the mechanism is theirs.
+- The reader whose correction started this gets the credit for it; he is
+  not named here without his agreement.
+- Code in [`code/`](code/), rules and the full log, including both
+  mistakes we made along the way, in [`code/RULES.md`](code/RULES.md).
+
+---
+*Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*

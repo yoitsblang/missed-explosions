@@ -1,0 +1,234 @@
+# JOINZ — do DESI redshifts pile up where a spectral break lands on a camera join?
+
+Rules written before the data were read. Frozen 30 December 2026, 08:52 ET.
+Any change below this line is written in the Log at the bottom, with its time
+and its reason.
+
+## Where the question comes from
+
+DESI takes every spectrum with three cameras at once: a blue one
+(about 3600 to 5930 angstrom), a red one (about 5660 to 7720) and a
+near-infrared one (about 7420 to 9824). The three are glued into one
+spectrum. At the two glue lines the noise changes and a small step can
+appear that belongs to the instrument, not to the sky.
+
+The redshift of a galaxy or quasar is read by sliding template spectra
+along in wavelength until the templates' features sit on the features in
+the data. A **step** in the data is itself a feature. So a template whose
+strongest edge (the 4000 angstrom break, the Lyman break, the blue edge of
+a broad line) lands exactly on a glue line can be rewarded for the
+instrument's step instead of for anything real.
+
+If that happens even rarely, the published redshifts must show narrow
+spikes at the handful of redshifts where a template edge falls on a glue
+line — and nowhere else.
+
+This came out of one object (WEE 34) where our own best evidence turned
+out to sit on the blue-red glue line. If it could fool us, it can fool a
+fitting program, and then it is not one object but a population.
+
+## The prediction, written before looking
+
+Glue lines: **5795 angstrom** (blue/red) and **7570 angstrom** (red/near-infrared),
+each taken as the middle of the overlap.
+
+For a rest-frame feature at wavelength L, the redshift that puts it on a
+glue line is z = (glue / L) - 1. The features that drive template fits:
+
+| Feature | Rest, angstrom | z at 5795 | z at 7570 |
+|---|---|---|---|
+| Lyman alpha | 1215.7 | 3.767 | 5.227 |
+| C IV | 1549.5 | 2.740 | 3.885 |
+| C III] | 1908.7 | 2.036 | 2.966 |
+| Mg II | 2799.1 | 1.071 | 1.705 |
+| [O II] | 3727.4 | 0.555 | 1.031 |
+| Ca H and K / 4000 break | 3950 | 0.467 | 0.916 |
+| H beta | 4861.3 | 0.192 | 0.557 |
+| [O III] | 5006.8 | 0.157 | 0.512 |
+| H alpha | 6562.8 | — | 0.153 |
+
+These 17 redshifts are the only places a spike is predicted. **No other
+value counts as a hit.**
+
+## What counts as a hit
+
+1. Build a histogram of published DESI DR1 redshifts in bins of 0.002,
+   keeping only rows the survey itself calls good (`zwarn = 0`) and
+   primary (`zcat_primary`).
+2. For each bin, compare its count with a smooth local background: the
+   median of the bins within +/-0.05 in redshift, leaving out the five
+   bins nearest the one being tested.
+3. A **hit** is a bin whose count is more than 5 sigma above that local
+   background, with sigma taken as the square root of the background
+   (Poisson), AND which sits within one bin of a predicted redshift.
+4. The test is only passed if hits cluster on the predicted list far more
+   often than chance allows (point 5).
+
+## Controls, decided in advance
+
+- **Chance.** Draw 10,000 sets of 17 redshifts at random from the same
+  range as the predictions and count how many land within one bin of a
+  5-sigma spike. The real set must beat the 99.9th percentile of that.
+- **Known spikes that are not ours.** Real astronomy also makes narrow
+  features in a redshift histogram: z near 0 (stars and the local
+  universe), and redshifts where a strong SKY line sits on a galaxy line.
+  Sky-line redshifts are computed from the bright night-sky lines
+  (5577.3, 5889.9, 5895.9, 6300.3, 6363.8, 6863, 7341, 7913, 8344, 8827
+  angstrom) crossed with the same feature list, and any hit that falls on
+  BOTH a glue-line prediction and a sky-line prediction is thrown away,
+  not counted for either.
+- **A different survey.** SDSS splits its light at about 6000 angstrom
+  with a different instrument. Its glue line predicts a different set of
+  redshifts. If the effect is real and instrumental, SDSS must spike at
+  ITS value and not at DESI's, and DESI must spike at DESI's and not at
+  SDSS's. This crossed test is the strongest single piece of evidence
+  available and is required before the claim may be called solid.
+- **Object type.** A glue-line fit should hurt the faint and the
+  featureless most. Objects in the hit bins must be fainter, or have
+  lower `deltachi2` (the margin by which the best fit beat the next one),
+  than objects in neighbouring bins. If they are not, the explanation is
+  probably something else.
+
+## What this cannot show
+
+It cannot show that any individual redshift is wrong. It can show that a
+set of redshifts contains more objects at certain values than physics
+allows, and point at which ones to re-measure.
+
+## Log
+
+1. **30 Dec, 08:52 ET.** Rules frozen before any histogram was pulled.
+   Astro Data Lab's query service was answering "too many clients
+   already"; the query waits and retries.
+
+2. **30 Dec, 09:10 ET.** SDSS done first, because its archive answered. No
+   narrow spike anywhere: 0 of its predicted redshifts show one, in
+   quasars or in galaxies, and the same holds when the two SDSS
+   spectrographs (dichroic 6000 and 6150 angstrom) are tested separately
+   against their own value. The finder was checked by planting extra
+   objects into single bins: in quasars an added pile of 56 to 255 objects
+   (0.007 to 0.034 percent of the survey) is caught, in galaxies 82 to
+   7,105 (0.005 to 0.27 percent), the range being wider there because real
+   clusters of galaxies make the background lumpy.
+
+3. **30 Dec, 09:20 ET. The first design was wrong and is replaced.** The
+   glue is not a line, it is an overlap 270 angstrom wide. A feature
+   anywhere inside it could be affected, which in redshift is a band about
+   0.07 to 0.10 wide, not a bin of 0.002. So a real effect would look like
+   a broad bump, and a broad bump cannot be told apart from clusters of
+   galaxies and from the way targets were picked. The narrow-spike test
+   above therefore only rules out the sharpest possible version of the
+   effect. It is kept and reported as that, no more.
+
+   **The replacement, decided now, before the data were pulled.** Use the
+   objects that both DESI and SDSS have measured. Two instruments, two
+   different glue lines, the same sky. For each object take
+   d = (z_DESI - z_SDSS) / (1 + z_SDSS) and call the pair a disagreement
+   when |d| > 0.01, which is far larger than either survey's stated error.
+   Then ask one question of each disagreeing pair: at its own redshift,
+   does one of the nine template features fall inside that instrument's
+   overlap, 5660 to 5930 or 7420 to 7720 angstrom for DESI, 5800 to 6350
+   for SDSS?
+
+   - **Hit:** disagreements are enriched in an instrument's own overlap
+     band compared with the agreeing pairs of the same survey, and the
+     enrichment is on the side whose value is the odd one out.
+   - **Chance:** the agreeing pairs give the base rate directly; a
+     binomial test on the same numbers gives the probability. In addition
+     the overlap bands are slid to 50 wavelengths that are not glue lines,
+     and the real bands must beat all of them.
+   - **Thrown away:** pairs where BOTH instruments have a feature in their
+     own overlap at that redshift, and pairs within one bin of a bright
+     night-sky line, counted for neither side.
+   - **What would kill it:** if the enrichment is the same for DESI and
+     SDSS bands regardless of which value is the odd one out, the cause is
+     astrophysics or target selection, not the instrument.
+
+4. **30 Dec, 09:33 ET. A shortcut that did not work, written down so
+   nobody tries it again.** While the archive was refusing, I tried the
+   same question inside SDSS alone, using the two redshifts it publishes
+   for every spectrum: the best fit over all templates, and the best fit
+   with quasar templates left out. They come from the same light, so the
+   sky and the targeting cancel. It is degenerate. For 1,776,821 BOSS
+   galaxies the two numbers are identical in every single case, so there
+   is no ambiguous population to test. For the older SDSS spectrograph the
+   second number is a placeholder, so they differ in 100 percent of cases.
+   For BOSS quasars they differ in 32 to 45 percent, but that is the
+   trivial effect of taking quasar templates away from a quasar, and the
+   control confirms it: sliding the band to 35 wavelengths that are not a
+   dichroic gives a stronger apparent signal (up to 175 sigma) than the
+   dichroic band itself (which is negative, -56 sigma). No information
+   about camera joins is in this comparison.
+
+5. **30 Dec, 09:50 ET. The pair test, settled in full before the match was
+   run.** Astro Data Lab is still refusing connections, so the pairs are
+   built here instead of by the archive: every DESI DR1 quasar with
+   `redshift_warning = 0` (through SPARCL) against every SDSS DR18 quasar
+   with `zWarning = 0` and `sciencePrimary = 1` (through SkyServer).
+   - **Match:** nearest neighbour within 1 arcsecond, and only where that
+     neighbour is unique within 3 arcseconds on both sides.
+   - **Disagreement:** |z_DESI - z_SDSS| / (1 + z_SDSS) > 0.01.
+   - **DESI bands:** a template feature inside 5660-5930 or 7420-7720
+     angstrom at z_DESI. **SDSS band:** inside 5650-6350 at z_SDSS.
+   - **The crossed test, which is the whole point.** If camera joins cause
+     redshift errors, the disagreement rate rises when the DESI value puts
+     a feature in a DESI band, AND rises when the SDSS value puts one in
+     the SDSS band, and each rise is carried by pairs where that
+     instrument is the odd one out. If instead both bands show the same
+     rise in the same pairs, the cause is astrophysics or target
+     selection and the claim fails.
+   - **Chance:** both bands slid to 50 wavelengths that are not a join;
+     the real bands must beat every one of them.
+   - **Thrown away:** pairs where both instruments have a feature in their
+     own band at their own redshift.
+   - Quasars only. They are where the effect should bite, their templates
+     have the broad features that a step can imitate, and the galaxy
+     histogram is too lumpy for a band this wide.
+
+6. **30 Dec, 09:54 ET. Result. The camera-seam idea is wrong, and the
+   data say what is right instead.**
+   - 1,702,694 DESI DR1 quasars against 751,762 SDSS DR18 quasars gave
+     **353,062 matched pairs**. **2,675 of them (0.76 percent) disagree**
+     by more than 1 percent; 1,239 by more than 10 percent.
+   - **First pass looked like a hit and was not.** Disagreements were
+     1.5 times more common when a feature sat in a seam band, 6.8 sigma
+     for DESI and 10.6 sigma for SDSS. But that first control did not go
+     through the same steps as the test. When the control was rebuilt to
+     mirror the procedure exactly - 200 made-up seam positions, each run
+     through the identical code - the real seams were beaten by 40 of 200
+     controls for DESI (p = 0.20) and 18 of 200 for SDSS (p = 0.095). The
+     binomial sigma was far too generous because the disagreement rate
+     changes strongly with redshift on its own.
+   - **The deciding picture.** Plot the disagreement rate against where
+     the carbon line actually falls, in steps of 100 angstrom. A seam
+     would make a step inside the band and a drop outside it. Instead the
+     rate climbs smoothly from 0.3 percent at 4,500 angstrom to about 4
+     percent at 7,000, straight through both seams, and keeps climbing
+     past the far edge of the SDSS seam. **So camera joins do not bias
+     these catalogues at the level this test can see.** The claim is
+     dropped.
+   - **What the disagreements really are.** A swapped line leaves a
+     fingerprint: the ratio (1 + z_one) / (1 + z_other) equals the ratio
+     of the two lines that were confused, the same number every time.
+     600 of the 2,675 disagreements (22 percent) land on one of those
+     ratios, and **of the 1,239 serious ones, 568 (45.8 percent)** do;
+     of the 750 that differ by more than 30 percent, 51.6 percent.
+     Biggest: C IV read as Lyman alpha (135), Mg II as Lyman alpha (115),
+     H alpha as [O III] (63), [O II] as He II (59).
+   - **Control for that.** 500 made-up sets of 54 ratios that are not a
+     line pair catch 25 pairs between them on average and at most 145.
+     The real list of line ratios catches 600.
+   - **Prior work.** Line confusion is a known failure of redshift
+     fitting and both surveys say so; Redrock's own paper (2026) and
+     DESI's sample papers discuss it, and Low-redshift Interlopers in the
+     SDSS DR16 z > 5 Quasar Catalog (2026) is a worked example. Searched
+     arXiv, Zenodo, Europe PMC, Crossref, OpenAlex and Skydex for a
+     camera-join test and for a measured breakdown of DESI-SDSS quasar
+     disagreements by which lines were swapped; found none.
+   - **What this does not show.** It does not say which of the two values
+     is right in any single case. It does not cover objects only one
+     survey observed. A pair that agrees can still be wrong in the same
+     way twice.
+
+---
+*Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
