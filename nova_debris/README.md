@@ -26,7 +26,7 @@ All sizes: [sizes.csv](sizes.csv).
 ## How it was tested
 - **Is it growing?** A growing ring fits much better than a ring of constant size, and far better than a second star that stands still. Misfit per measurement (1 is perfect): Delphini 1.19, 4.62 and 40.9. Sagittarii 1.27, 2.12 and 32.4. Centauri 1.43, 1.87 and 14.5.
 - **Does it know the date?** The growth was run backwards with the date of the explosion left open. Delphini: 2013.59 ± 0.04 (true: 2013.62). Sagittarii: 2014.97 ± 0.13 (true: 2015.20). Centauri: 2014.21 ± 0.11 (true: 2013.92, the poorest of the three, 2.6 times the error).
-- **Ordinary stars.** 64 normal stars went through the same steps as if they were novae. The largest false "cloud" had 4.6 percent of the light, half of them had none. In the three novae the cloud has a third to three quarters of it.
+- **Ordinary stars.** 128 normal stars went through the same steps as if they were novae. The largest false "cloud" had 4.6 percent of the light, half of them had none. In the three novae the cloud has a third to three quarters of it.
 - **Planted clouds.** Made-up rings, discs and blobs were put into the strips of a real star and came back with the right kind and size.
 
 ## What this does not show
