@@ -50,7 +50,7 @@ def look(C, mid, D, depth, eclipse):
     return 'unclear', len(v), mean, err
 
 def main(fc='forecast.csv', out='result.csv'):
-    # Fixed 30 December 2026, 11:50 ET, after the first eclipse whose
+    # Fixed 30 December 2026, 11:43 ET, after the first eclipse whose
     # window had closed came back with no measurement and before any
     # eclipse had been scored at all. The clock rule "two days after the
     # window closes" was wrong: Sky Patrol's public light curves run

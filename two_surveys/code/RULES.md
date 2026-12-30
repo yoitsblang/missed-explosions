@@ -526,7 +526,7 @@ not use the fingerprint.
     because objects chosen for a second look are not a random sample.
     Both limits are stated with the result.
 
-### Added to entry 11 at 11:57 ET, after seeing what the repeats are and before the cross-check is run
+### Added to entry 11 at 11:53 ET, after seeing what the repeats are and before the cross-check is run
 
 Checked three of the disagreeing positions against SPARCL's own fields.
 The two rows are not a coadd and its parts. They are two separate

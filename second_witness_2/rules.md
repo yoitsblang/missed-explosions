@@ -30,7 +30,7 @@ Hits, misses, unclear are all reported.
 
 **Change to part 2 (written 21:42 ET).** Sky Patrol V3 hands out TESS data too slowly (about two minutes per star, then "too many requests"). Six stars had been read that way: one hit (TIC 92026919), no miss. The test now runs for all 70 stars on NASA's own image cut-outs (TESScut, 11 x 11 pixels, own circular aperture, 1.6 pixels), and only for the months in which a calculated eclipse falls. Three details had to follow: (a) the baseline is a straight line through both sides, with at least 5 points on each side, not one median; (b) controls are places in the same months, at least 1.5 D away from the calculated middle, not moved periods; (c) the depth is measured in a small aperture and can come out smaller if a neighbour adds light. Limits for hit and miss are unchanged. This was written while the new run was at star 9 of 70.
 
-## Change to the scoring schedule, 30 December 2026, 11:52 ET (written before any eclipse had been scored)
+## Change to the scoring schedule, 30 December 2026, 11:44 ET (written before any eclipse had been scored)
 
 The first eclipse of the forecast fell on 28 December 2026 at 12:07 UT.
 Its window closed on 28 December, so by the rule in `score_asassn.py`
