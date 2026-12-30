@@ -559,5 +559,102 @@ better than a coin toss on these objects and some published values are
 wrong. If the non-primary is closer more often, that is a result about
 the choice rule itself. All three are reported as they come.
 
+### Third note on entry 11, 12:05 ET, before any SDSS repeat is pulled
+
+As entry 11 stands it tests one survey and names it. That is not fair
+unless the same test is run on the other one, so it is being run, and the
+rule is written here first.
+
+SDSS also observed many quasars more than once. `SpecObj` serves only the
+chosen spectrum per object; the repeats live in `SpecObjAll`, where
+`sciencePrimary = 0` marks the ones the catalogue does not publish.
+
+**The SDSS test, identical in every part that can be identical.** Pull
+every SDSS quasar spectrum with `zWarning = 0` that shares its
+`bestObjID` with another such spectrum. Pair them the same way, apply the
+same thresholds of 1, 10 and 30 per cent in (1 + z), the same eleven-line
+list, the same 0.4 per cent tolerance, the same 500 made-up sets drawn
+between 1.02 and 6.0 with the 1.2 per cent exclusion.
+
+**One difference, stated now because it cannot be removed.** DESI's
+repeats were found by identical coordinates; SDSS's are found by a shared
+object identifier, which is the survey's own statement that two spectra
+are the same object. The identifier is the better definition. If the two
+rates differ, that difference in method is named as a possible cause
+before any other explanation.
+
+**How the answer will be reported, decided now.** Both rates go in the
+same table, with the number of repeat pairs each rests on. If SDSS's rate
+is similar, the page says the problem belongs to the method of reading
+redshifts and not to either survey, and the section is renamed. If SDSS's
+is much lower, that is said plainly too, and so is the opposite. No
+outcome gets a softer word than another.
+
 ---
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
+
+### Fourth note on entry 11, 30 December 2026, 12:21 ET: a fault in my first SDSS run, and the answer
+
+The first time I ran the SDSS half of this test it said 7.405 per cent of
+SDSS's repeat pairs disagree by more than 1 per cent, against DESI's 0.328
+per cent. That number was wrong and nothing was published or posted from it.
+
+The fault. SDSS names each object with a 19 digit number (`bestObjID`, for
+example 1237663479262609487). My script read the file with `numpy.loadtxt`,
+which turns every column into a 64 bit floating point number. That kind of
+number holds about 16 digits exactly; past that it rounds. So neighbouring
+objects, whose identifiers differ only in the last few digits, were rounded
+to the same value and glued together into "repeat pairs" that are not
+repeats at all: two different quasars, at two different redshifts, counted
+as one object disagreeing with itself. That inflates the disagreement rate
+and nothing else.
+
+How it was caught. A separate, quickly written check that split the same
+file by spectrograph read the identifier as an integer and reported 519 and
+529 disagreements over 212,243 pairs. 519 + 529 = 1,048, which is 0.494 per
+cent, not 7.405 per cent, and the two runs read the same files. Two numbers
+that cannot both be right is the signal; the identifier was the only thing
+the two runs treated differently.
+
+The fix. Read the file with Python's `csv` module and keep `bestObjID` a
+64 bit integer. The rule for anyone repeating this: never let a catalogue
+identifier of more than 15 digits pass through a floating point number.
+
+The answer, by the rule written down before any SDSS number existed.
+
+| | DESI DR1 | SDSS DR18 |
+|---|---|---|
+| repeat spectra | 60,316 pairs on 56,833 positions | 212,243 pairs on 121,086 objects |
+| exactly the same redshift | 130 (0.22%) | 105 (0.05%) |
+| differ by more than 1% | 198 (0.328%) | 1,048 (0.494%) |
+| differ by more than 10% | 99 (0.164%) | 542 (0.255%) |
+| differ by more than 30% | 64 (0.106%) | 335 (0.158%) |
+| median difference | 0.000124 | 0.000237 |
+| of the >1% ones, on a named line swap | 66 (33.3%) | 224 (21.4%) |
+| of the >10% ones, on a named line swap | 60 (60.6%) | 206 (38.0%) |
+| made-up control beaten | 0 of 500 | 0 of 500 |
+
+The two rates are the same size. SDSS's is about one and a half times
+DESI's at every threshold, which is nothing like the 22 times the faulty
+run claimed. The rule said: "If SDSS's rate is similar, the page says the
+problem belongs to the method of reading redshifts and not to either
+survey, and the section is renamed." That is what happens. The section
+stops being about DESI.
+
+One extra thing the SDSS data can say and DESI's cannot. SDSS took its
+spectra with two different spectrographs (the original SDSS one and the
+later BOSS one), and the file names which. Splitting the pairs:
+
+| | pairs | differ >1% | >10% |
+|---|---|---|---|
+| both spectra from the same spectrograph | 178,465 | 519 (0.291%) | 362 (0.203%) |
+| one from each spectrograph | 33,778 | 529 (1.566%) | 180 (0.533%) |
+
+A pair observed twice on the same instrument disagrees 0.291 per cent of
+the time; a pair observed once on each disagrees 1.566 per cent of the
+time, five times as often, with a median 684 days between the two
+observations. Both halves come from one survey and one pipeline, so this
+is not a difference between teams. It says that a good part of what looks
+like a survey disagreeing with itself is really two instruments being
+compared, which is what a two-survey comparison does on every object. That
+belongs on the page next to the ten objects.

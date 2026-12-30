@@ -386,7 +386,7 @@ by the count.
 Working files: [`data/lya_crossings.csv`](data/lya_crossings.csv) (all
 1,242) and [`data/lya_decided.csv`](data/lya_decided.csv) (the ten).
 
-## One survey against itself
+## Each survey against itself
 
 Everything above needs two surveys and a position match, and a reader can
 always answer: maybe the two catalogues are not looking at the same
@@ -429,11 +429,77 @@ tolerance and the same control as the rest of this page:
   five bands of right ascension that hold 88 per cent of the repeats, the
   rate runs from 2.9 to 4.3 per thousand.
 
-**Why this is the strongest thing on the page.** There is no position
-match to doubt and no second pipeline to blame. A single survey, handed
-the same quasar twice, returns two answers that differ by a factor for 99
-objects - and marks both of them clean. Whatever a goodness-of-fit flag
-is measuring, it is not whether the line was given the right name.
+**Why this test is worth more than the rest of the page.** There is no
+position match to doubt and no second pipeline to blame. One survey,
+handed the same quasar twice, returns two answers that differ by a factor
+for 99 objects - and marks both of them clean. Whatever a goodness-of-fit
+flag is measuring, it is not whether the line was given the right name.
+
+### The same test on SDSS
+
+Everything above would be unfair if it stopped here, because the page
+would have measured one survey and left the other alone. So the identical
+test was run on SDSS: its repeat quasar spectra, paired the same way, the
+same thresholds, the same eleven lines, the same tolerance, the same 500
+made-up control sets. SDSS names its objects with an identifier instead of
+a position, which is the one unavoidable difference; it was written down
+in [`code/RULES.md`](code/RULES.md) before any SDSS number was computed,
+along with a promise that no outcome would get a softer word than another.
+
+| | DESI DR1 | SDSS DR18 |
+|---|---|---|
+| repeat quasar spectra | 60,316 pairs, 56,833 positions | 212,243 pairs, 121,086 objects |
+| exactly the same redshift | 130 (0.22 %) | 105 (0.05 %) |
+| **differ by more than 1 %** | **198 (0.328 %)** | **1,048 (0.494 %)** |
+| differ by more than 10 % | 99 (0.164 %) | 542 (0.255 %) |
+| differ by more than 30 % | 64 (0.106 %) | 335 (0.158 %) |
+| median difference | 0.000124 | 0.000237 |
+| of the >1 % ones, on a named swap | 66 (33.3 %) | 224 (21.4 %) |
+| of the >10 % ones, on a named swap | 60 (60.6 %) | 206 (38.0 %) |
+| control beaten | 0 of 500 | 0 of 500 |
+
+**The two rates are the same size.** SDSS disagrees with itself about one
+and a half times as often as DESI does, at every threshold. In both
+surveys the disagreements sit on named line swaps far more often than any
+made-up control can manage, and in neither does the clean flag catch them.
+
+So this is not a fault of one survey. Handing a spectrum to a redshift
+pipeline and asking which line is which is a step that fails for roughly
+three to five objects in a thousand, in both of the two largest surveys
+there are, with the answer still marked clean. The ten objects earlier on
+this page are examples of that step failing, not of one team being worse
+than another.
+
+One thing SDSS can say that DESI cannot. SDSS took its spectra with two
+different spectrographs - the original one and the later BOSS one - and
+its files name which. Splitting the pairs by that:
+
+| | pairs | differ >1 % | >10 % |
+|---|---|---|---|
+| both spectra from the same spectrograph | 178,465 | 519 (0.291 %) | 362 (0.203 %) |
+| one spectrum from each | 33,778 | **529 (1.566 %)** | 180 (0.533 %) |
+
+A quasar observed twice on the same instrument disagrees with itself 0.291
+per cent of the time. A quasar observed once on each instrument disagrees
+1.566 per cent of the time - **five times as often** - with a median 684
+days between the two observations. Both halves are one survey and one
+pipeline, so no difference between teams can explain it. Comparing two
+different instruments is exactly what a two-survey comparison does on
+every object, which is a plain reason to expect the rate in the main part
+of this page to sit nearer the higher figure.
+
+A fault worth naming, because it nearly went out. The first time the SDSS
+half was run it reported 7.4 per cent, twenty-two times DESI's rate, and
+that would have been the headline. It was wrong. SDSS identifies an object
+with a 19-digit number, the script read the file with a routine that turns
+every column into a floating point number, and that kind of number keeps
+only about 16 digits - so neighbouring objects were rounded onto the same
+identifier and glued into "repeats" that were two different quasars. It
+was caught because a second check, written to split the pairs by
+spectrograph, read the identifier as a whole number and returned 519 and
+529, which add to 1,048 and not to 16,961. Nothing was published or posted
+from the wrong figure. Anyone repeating this should never let a catalogue
+identifier longer than 15 digits pass through a floating point number.
 
 ### Which of the two does DESI publish, and is it the right one?
 
@@ -469,9 +535,11 @@ is a small number and the 20-to-13 split would move with a few more. And
 objects chosen for a second observation are not a random sample of the
 survey, so none of these rates can be read as a rate for DESI as a whole.
 
-Files: [`data/self_disagree.csv`](data/self_disagree.csv) (all 198),
-[`data/self_vs_sdss.csv`](data/self_vs_sdss.csv),
-[`data/self_primary.csv`](data/self_primary.csv).
+Files: [`data/self_disagree.csv`](data/self_disagree.csv) (all 198 DESI),
+[`data/sdss_self_disagree.csv`](data/sdss_self_disagree.csv) (all 1,048
+SDSS), [`data/self_vs_sdss.csv`](data/self_vs_sdss.csv),
+[`data/self_primary.csv`](data/self_primary.csv). Code:
+[`code/self.py`](code/self.py), [`code/self_sdss.py`](code/self_sdss.py).
 
 ## The list
 
