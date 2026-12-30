@@ -230,5 +230,71 @@ allows, and point at which ones to re-measure.
      survey observed. A pair that agrees can still be wrong in the same
      way twice.
 
+7. **30 December 2026, 10:05 ET. The flag test, written down before the
+   numbers exist.** Both surveys ship a quality flag with every redshift,
+   and everybody who builds a sample cuts on it. The question is whether
+   that flag catches these disagreements.
+
+   Already fixed by the earlier run: every DESI object in the sample has
+   redshift_warning = 0, because that was the condition of the pull. So
+   the whole DESI side is, by construction, flagged clean. The open side
+   is SDSS, and the SDSS sample was pulled WITHOUT a flag cut.
+
+   - **What is measured.** The fraction with SDSS zWarning = 0 in: all
+     matched pairs; the pairs that disagree by more than 1 percent in
+     (1+z); more than 10 percent; more than 30 percent; and the subset
+     with a named line swap.
+   - **The null, stated now.** The flag knows nothing about these cases,
+     so the clean fraction among serious disagreements is the same as
+     among all matched pairs. The alternative, if the flags work, is that
+     the disagreements are strongly enriched in zWarning != 0.
+   - **How it is decided.** A two-sided binomial comparison of the clean
+     fraction in the serious set against the clean fraction in the whole
+     matched set, with the number of pairs that survive every cut
+     reported first, before any rate.
+   - **What would make the answer uninteresting.** If almost all serious
+     disagreements turn out to be flagged, the finding is simply that the
+     flag works and the user should cut on it. That would be reported as
+     the result, not buried.
+   - **One thing I cannot do.** DESI's own confidence number
+     (deltachi2) is not served by SPARCL, so the DESI side cannot be
+     graded beyond its zero warning. Said here so it is not presented
+     later as a choice.
+   - **Matching is not redone.** The same positional match, the same
+     radius and loneliness, the same thresholds. Only a column is added.
+
+8. **30 December 2026, 10:08 ET. Correction to entry 7, before any
+   number was read.** The re-pull shows the earlier SDSS sample was
+   already the clean-flag subset: 1,105,286 SDSS quasar spectra exist,
+   753,228 of them have zWarning = 0, and the earlier sample held
+   751,762. So the question in entry 7 answers itself by construction -
+   every pair already passes both flags - and asking it that way would
+   have been a trick.
+
+   The question that is actually open, written down now:
+
+   - **Does the flag catch these errors at all?** Match the clean DESI
+     quasars against ALL 1,105,286 SDSS quasar spectra, flagged and not,
+     with the identical matcher. Then compare the disagreement rate among
+     pairs whose SDSS side is clean with the rate among pairs whose SDSS
+     side is flagged.
+   - **The null.** The two rates are the same: the flag carries no
+     information about this failure.
+   - **If the flag works** the flagged pairs disagree far more often, and
+     the useful number is then the catch rate: of every serious
+     disagreement in the combined set, what fraction slips through with
+     both flags clean. That fraction is what a person who cuts on the
+     flags still inherits.
+   - **Also measured, same run.** The line-swap fingerprint separately
+     inside the clean and the flagged halves, because a swap is the one
+     failure a goodness-of-fit flag is blind to by design: the wrong line
+     fits the data beautifully.
+   - **Honest about the sample.** Every rate in this entry is computed on
+     the new pull, not spliced onto the old numbers. The earlier page's
+     counts stay as they are and are not restated.
+   - **Pre-registered guard.** The new matched count must land within a
+     few percent of the old 353,062 on the clean half, or the pull
+     changed something and the whole entry is void.
+
 ---
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*

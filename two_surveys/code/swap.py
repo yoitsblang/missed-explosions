@@ -89,4 +89,6 @@ def main():
                  100.0 * (hit & big).sum() / max(big.sum(), 1)))
 
 
-main()
+if __name__ == "__main__":
+    main()
+

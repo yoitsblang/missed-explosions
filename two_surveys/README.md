@@ -7,6 +7,10 @@ different answers.**
 
 This page says how often that happens, which objects they are, and -
 for nearly half of the serious cases - exactly which mistake was made.
+It also asks whether the surveys' own quality flags catch any of it. They
+catch a great deal, 46 times more often than chance, **and they still
+leave 1,343 serious disagreements standing with both flags clean, with
+exactly the same mix of mistakes in them.**
 
 It also contains a failure. The question that started this was whether a
 telescope's own camera seams were to blame. They are not, and the test
@@ -125,6 +129,73 @@ Neither of these is a new idea - both surveys know that line confusion is
 their main catastrophic failure, and it is discussed in Redrock's own
 paper and in DESI's sample papers. What is here is the measurement: how
 many, which lines, which survey, and the list of objects.
+
+## Does the quality flag catch them? Partly, and not selectively
+
+Everything above was measured on spectra that both surveys call good.
+That raises the obvious question, so on 30 December we went back and
+asked it properly: both surveys ship a quality flag with every redshift,
+and everybody who builds a sample cuts on it. **Does the flag catch
+this?**
+
+The first pull of the SDSS side had already thrown away the flagged
+spectra, which would have made the question answer itself. So the whole
+SDSS quasar sample was pulled again, flagged spectra included:
+**1,105,286 spectra, of which 753,228 carry a clean flag**. Matched
+against the same clean DESI quasars, that gives **370,406 pairs**:
+353,152 where SDSS says its redshift is fine, and 17,254 where SDSS has
+already raised a hand. The clean half comes out within 0.03 percent of
+the 353,062 used above, so nothing about the sample changed.
+
+![What a quality cut removes and what it leaves](figures/flag_test.png)
+
+**The flag works, and it works well.** Among the spectra SDSS flags, 17.4
+percent disagree with DESI by more than 10 percent, against 0.38 percent
+among the clean ones. That is a factor of 46. Nobody should ignore that
+flag.
+
+**And it still leaves a third of the problem standing.** Of all 4,340
+serious disagreements in the matched set, **1,343 - 30.9 percent -
+survive with both surveys' flags clean.** At the one-percent level it is
+2,790 of 6,722, which is 41.5 percent.
+
+| Disagreement | Flag says fine | Flag says look again | How much worse | Serious cases a flag cut leaves |
+|---|---|---|---|---|
+| more than 1 % | 2,790 of 353,152 (0.790 %) | 3,932 of 17,254 (22.8 %) | 29 times | 2,790 of 6,722 (41.5 %) |
+| more than 10 % | 1,343 of 353,152 (0.380 %) | 2,997 of 17,254 (17.4 %) | 46 times | 1,343 of 4,340 (30.9 %) |
+| more than 30 % | 858 of 353,152 (0.243 %) | 1,670 of 17,254 (9.68 %) | 40 times | 858 of 2,528 (33.9 %) |
+
+The part that matters most is the part the flag cannot help with. Run the
+line-swap fingerprint separately inside each half:
+
+- flag says fine: **621 of 1,343 serious cases sit on a line ratio, 46.2
+  percent** (95 % interval 43.6 to 48.9)
+- flag says look again: 1,296 of 2,997, **43.2 percent** (41.5 to 45.0)
+
+Those two numbers are the same. So are the directions: DESI gives the
+larger distance in 24 percent of serious cases on both sides. The flag
+removes a great many bad spectra, but among the ones it passes, the mix
+of mistakes is unchanged.
+
+That is what you would expect, and it is worth saying out loud. A quality
+flag measures how well the fitted model matches the data. A line swap
+matches the data beautifully - that is the whole problem. The wrong line
+sits exactly on a real, strong, well-shaped emission peak, the fit is
+excellent, and the flag has nothing to complain about. **A
+goodness-of-fit flag is blind to line confusion by construction, and here
+is the number that shows it.**
+
+Both chance controls were run again inside each half, the same way: 500
+made-up sets of 54 ratios, drawn over the same range, with any fake that
+lands on a real line ratio thrown out. In the clean half they catch 55
+cases on average and 178 at worst, against 621 real. In the flagged half,
+159 on average and 435 at worst, against 1,296. Neither set was beaten
+once in 500 tries.
+
+The rules for this test, including the correction after we noticed the
+first version of the question answered itself, are entries 7 and 8 in
+[`code/RULES.md`](code/RULES.md), written before any of these numbers
+existed.
 
 ## The list
 
