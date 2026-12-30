@@ -50,14 +50,33 @@ def look(C, mid, D, depth, eclipse):
     return 'unclear', len(v), mean, err
 
 def main(fc='forecast.csv', out='result.csv'):
-    now = time.time() / 86400 + 40587; F = [r for r in csv.DictReader(open(fc, encoding='utf8')) if float(r['window_end_mjd']) < now - 2]; CUR = {}; R = []; ctrl = {}
+    # Fixed 30 December 2026, 11:50 ET, after the first eclipse whose
+    # window had closed came back with no measurement and before any
+    # eclipse had been scored at all. The clock rule "two days after the
+    # window closes" was wrong: Sky Patrol's public light curves run
+    # behind. Measured on the first seven stars of the forecast, the last
+    # published point was 2.3, 9.4, 12.2, 18.7, 42.7, 60.7 and 81.9 days
+    # old, median 18.7. So an eclipse is scored when THAT STAR's own curve
+    # actually reaches past it, not when the calendar says so. Nothing
+    # about what counts as dark, normal or unclear is touched.
+    now = time.time() / 86400 + 40587
+    F = [r for r in csv.DictReader(open(fc, encoding='utf8')) if float(r['window_end_mjd']) < now - 2]
+    CUR = {}; R = []; ctrl = {}; waiting = []
     for r in F:
         g = r['gaia_dr4']; CUR.setdefault(g, None); CUR[g] = curve(g) if CUR[g] is None else CUR[g]; mid, D, d = float(r['mid_mjd_utc']), float(r['length_h']) / 24, float(r['depth_asassn_mag'])
+        reach = max((c[0] for c in CUR[g]), default=0.0)
+        if reach < float(r['window_end_mjd']) + 2:
+            waiting.append((r['gaia_dr4'], r['mid_ut'], round(float(r['window_end_mjd']) + 2 - reach, 1)))
+            continue
         k, n, m, e = look(CUR[g], mid, D, d, mid); R.append(dict(tic=r['tic'], grade=r['grade'], mid_ut=r['mid_ut'], result=k, measurements=n, fainter_by_mag=round(m, 3), error=round(e, 3), listed_mag=d))
         for s in (-9, -7, -5, -3, 2, 4, 6, 8): c = look(CUR[g], mid + s * D, D, d, mid)[0]; ctrl[c] = ctrl.get(c, 0) + 1
     if R:
         with open(out, 'w', newline='', encoding='utf8') as h: w = csv.DictWriter(h, list(R[0])); w.writeheader(); w.writerows(R)
-    print(len(F), 'eclipses are over'); print('wrong times:', ctrl)
+    print(len(F), 'eclipse windows have closed;', len(R), 'of them the data reaches,',
+          len(waiting), 'still waiting for Sky Patrol to publish')
+    for g, mid, short in waiting:
+        print('   waiting: %s  eclipse %s  the curve is %.1f days short' % (g, mid, short))
+    print('wrong times:', ctrl)
     for g in 'ABC':
         a = [r['result'] for r in R if r['grade'] == g]; dk, nm = a.count('dark'), a.count('normal')
         print('grade', g, {k: a.count(k) for k in ('dark', 'normal', 'unclear', 'none')}, '->', 'too few' if dk + nm < 5 else 'GOOD' if dk >= .8 * (dk + nm) else 'BAD' if dk < .5 * (dk + nm) else 'between')

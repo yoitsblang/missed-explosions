@@ -56,6 +56,8 @@ Grade A (27 stars): confirmed by a third source (TESS, plates or Snowstar38). B 
 
 **How it will be judged:** [score_asassn.py](score_asassn.py) asks ASAS-SN after each eclipse. The forecast is good if at least 80 % of the looks that decide show a dark star, bad if under 50 %. Tried on 735 eclipses of the last three years (the same data that made the clocks, so this tests only the program): 68 dark, 0 normal, 5 unclear, 662 without a look. So expect about one eclipse in ten to be caught.
 
+**First score, 30 December 2026.** The first eclipse of the forecast (28 December, 12:07 UT) came back with no measurement, and the reason turned out to be that ASAS-SN's public light curves run behind: on the first seven stars of the forecast the last published point was 2 to 82 days old, median 19. The scoring now waits for each star's own curve to reach past its eclipse instead of counting days on a calendar, and says how many days short each waiting eclipse is. What counts as a hit is unchanged, and the change was made before any eclipse had been scored. Both the measurement and the change are written out in [rules.md](rules.md).
+
 ## What this does not say
 
 - The stars and their first eclipse are the finds of Snowstar38. 35 of the 63 are also in the unvetted list of Kostov and others ([2025](https://arxiv.org/abs/2506.05631)). New here are the second eclipse, the period and the dates.

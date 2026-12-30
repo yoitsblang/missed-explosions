@@ -29,3 +29,46 @@ For every calculated eclipse (cycle not 0) that falls into a TESS sector: middle
 Hits, misses, unclear are all reported.
 
 **Change to part 2 (written 21:42 ET).** Sky Patrol V3 hands out TESS data too slowly (about two minutes per star, then "too many requests"). Six stars had been read that way: one hit (TIC 92026919), no miss. The test now runs for all 70 stars on NASA's own image cut-outs (TESScut, 11 x 11 pixels, own circular aperture, 1.6 pixels), and only for the months in which a calculated eclipse falls. Three details had to follow: (a) the baseline is a straight line through both sides, with at least 5 points on each side, not one median; (b) controls are places in the same months, at least 1.5 D away from the calculated middle, not moved periods; (c) the depth is measured in a small aperture and can come out smaller if a neighbour adds light. Limits for hit and miss are unchanged. This was written while the new run was at star 9 of 70.
+
+## Change to the scoring schedule, 30 December 2026, 11:52 ET (written before any eclipse had been scored)
+
+The first eclipse of the forecast fell on 28 December 2026 at 12:07 UT.
+Its window closed on 28 December, so by the rule in `score_asassn.py`
+("every eclipse whose window closed more than two days ago") it was
+scored today, 30 December. The answer came back **none**: no measurement
+at all.
+
+The reason is not the star and not the forecast. **Sky Patrol's public
+light curves run behind.** Measured just now on the first seven stars of
+the forecast, the age of the last published point was:
+
+| star (Gaia DR4) | declination | last point | days behind |
+|---|---|---|---|
+| 1253131857651613568 | +20.90 | MJD 61392.52 | 12.2 |
+| 4248704901894307584 | +5.74 | 61386.04 | 18.7 |
+| 3934125244965340928 | +15.66 | 61402.35 | 2.3 |
+| 4105700426765386752 | -12.55 | 61344.01 | 60.7 |
+| 5354298031573453312 | -53.61 | 61362.05 | 42.7 |
+| 4122582293933893504 | -18.69 | 61322.76 | 81.9 |
+| 1994266810051406976 | +54.04 | 61395.26 | 9.4 |
+
+Median 18.7 days, worst 81.9. A clock rule of two days was never going to
+work, and it would have turned almost every eclipse into a "none" that
+somebody could later mistake for a failed prediction.
+
+**The new rule, and exactly what it does and does not change.** An
+eclipse is scored when **that star's own published light curve reaches at
+least two days past the end of the eclipse window** - a condition on the
+data, not on the calendar, checked per star. Until then the eclipse is
+listed as waiting, with how many days short its curve is. The scoring is
+re-run monthly. An eclipse whose curve has still not reached it 180 days
+after the window closes is reported as **not covered**, and counted
+nowhere.
+
+**Nothing about what counts as a hit is touched.** The definitions of
+dark, normal and unclear, the quarter-length window, the 400-day
+baseline, the eight wrong times and the 80 / 50 per cent thresholds all
+stand exactly as written on 27 December. This is a change to *when we
+look*, made at a moment when **no eclipse had been scored at all**, so no
+result could have influenced it. The only outcome seen before the change
+was "no measurement", and that is the thing being fixed.

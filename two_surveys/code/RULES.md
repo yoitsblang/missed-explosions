@@ -416,5 +416,57 @@ is a real count.
 
 No number in the test was looked at before this was fixed.
 
+### Second note, 30 Dec 2026, 11:43 ET, still before any galaxy result
+
+A dry run of the galaxy code on a made-up stand-in file (built from SDSS
+rows with swaps planted by hand, so no real galaxy answer was seen)
+turned up something that matters more than a bug, and it is written here
+before the real run.
+
+**The fingerprint may not transfer from quasars to galaxies at all, and
+the reason is geometry, not data quality.** A quasar's strong lines run
+from Lyman-alpha at 1,216 angstrom to H-alpha at 6,563: a factor of
+five. A galaxy's run from [O II] at 3,727 to [S II] at 6,716: a factor
+of 1.8. The ratios a swap can produce are therefore squeezed into a far
+shorter stretch, and they crowd.
+
+Measured, with the same 0.4 per cent tolerance the test uses:
+
+| | ratios | span | separable groups | share of the span within tolerance of some ratio |
+|---|---|---|---|---|
+| quasar list, 11 lines | 54 | 1.030 to 5.399 | 44 | **23.6 per cent** |
+| galaxy list, 14 lines | 91 | 1.003 to 1.802 | 25 | **66.5 per cent** |
+
+For quasars, a ratio that lands on a named swap has landed on something
+that occupies under a quarter of the available room, and 91 of the 91
+ratios can be told apart into 44 distinct positions. For galaxies, two
+thirds of the room is already covered, and the 91 ratios collapse into
+25 positions that the tolerance cannot separate. A galaxy disagreement
+has a two-in-three chance of "sitting on a named swap" for no reason at
+all.
+
+**What follows from that, decided now:**
+- The headline fraction for galaxies is reported **next to the 66.5 per
+  cent**, never alone. A bare "x per cent sit on a line swap" would be
+  close to meaningless.
+- Only the set-level control decides anything. If the real list does not
+  beat 500 made-up lists of the same size drawn over the same span, the
+  galaxy fingerprint is reported as **not working**, and that is the
+  result.
+- The per-swap table is printed one row per group of ratios that cannot
+  be told apart, with the number of alternatives named, instead of
+  repeating the same pairs under four headings.
+- The control draws over the span the galaxy ratios actually occupy,
+  1.003 to 1.802, not over the 1.02 to 6.0 of the quasar run. Drawing
+  over the wider range would scatter the fakes where no real ratio can
+  sit and make the control far too easy. This is what "the same range"
+  in entry 10 was meant to say.
+- If the exclusion rule leaves too little room to place 500 sets of
+  fakes, that is itself reported, with the share of the span that is
+  free.
+
+The colour verdict rule of entry 10 is untouched by any of this: it does
+not use the fingerprint.
+
 ---
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
