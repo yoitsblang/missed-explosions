@@ -354,6 +354,25 @@ of magnesium two, which lands the object a little under redshift 2. The
 error rate of the rule that decided them is 0.074 per cent, measured on
 25,747 objects the two surveys agree about.
 
+**Both can be checked by hand in a few minutes.** For
+J210200.43+000501.9 the SDSS spectrum is plate 985, MJD 52431, fibre 352,
+classified QSO / BROADLINE at z = 0.32938 plus or minus 0.00008. H-alpha
+at that redshift lands at 6562.8 x 1.32938 = 8,725 angstrom, in the red
+end of the DESI z camera. Call that peak magnesium two at 2799.1 instead
+and the redshift becomes 8725 / 2799.1 - 1 = 2.117, which is 0.16 per
+cent from DESI's 2.1219 - inside the 0.4 per cent the fingerprint allows.
+Both DESI spectra are public:
+
+- J210200.43+000501.9, DESI targetid 39627790022082713:
+  [spectrum](https://www.legacysurvey.org/viewer/desi-spectrum/dr1/targetid39627790022082713)
+- J134748.07+404632.6, DESI targetid 39633091077083046:
+  [spectrum](https://www.legacysurvey.org/viewer/desi-spectrum/dr1/targetid39633091077083046)
+
+Note what SDSS says about the first one: not a galaxy, a broad-line
+quasar - but a nearby one, at 0.33, sitting in a host galaxy big enough
+to see. That is exactly the object the shape rule is built to catch, and
+exactly the object a redshift of 2.12 turns into something it is not.
+
 **What this does not say.** The published forest catalogue is not
 "everything above 1.77". It applies further cuts - part of the sample is
 inspected by eye, there are signal-to-noise conditions, and spectra with
