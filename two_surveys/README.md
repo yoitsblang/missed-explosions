@@ -508,56 +508,45 @@ spectrograph, read the identifier as a whole number and returned 519 and
 from the wrong figure. Anyone repeating this should never let a catalogue
 identifier longer than 15 digits pass through a floating point number.
 
-### Correction: for 41 of them, both answers are marked as the good one
+### Withdrawn: "for 41 of them, both answers are marked as the good one"
 
-An earlier version of this page said: "DESI publishes one of the two: the
-row it marks `specprimary`, usually the longer exposure. So the 99 are
-not 99 wrong published redshifts." That was checked on 33 objects and was
-true for those 33. It is not true in general, and the check that caught
-it is written up in [`code/RULES.md`](code/RULES.md) entry 13.
+For about an hour and a half on 30 December 2026 this section said that
+for 41 objects the SPARCL service marks two contradictory redshifts as
+the primary one, inside one survey phase and one program. **That was our
+mistake, and it is withdrawn.**
 
-All 198 positions were asked of SPARCL again, this time for the primary
-flag, the survey phase, the program, the exposure time and the spectrum
-id. 191 answered. No object has all its rows at one exposure time, so
-these are genuinely different observations. But:
+Our query did not say which data release it wanted. The service holds two
+of them, DESI-EDR and DESI-DR1. DR1 reduced the survey validation data
+again, so the same spectra came back twice, once from each release, and
+each release had marked its own primary. That is how it should be. The
+team that runs the service pointed this out when we asked them, and we
+thank them for it.
 
-| | objects |
+The same 41 positions asked again for DESI-DR1 alone: 40 of the 41
+disappear. The one left (149.156917 +1.876969) has two spectra with two
+different exposure times, and nothing about it is odd.
+
+**What still stands.** The list of 60,316 repeats and the 198
+disagreements was built from DESI-DR1 alone from the start. To be sure,
+all the positions of the 198 (191 of them, some hold more than one pair)
+were asked again with the release fixed:
+
+| DESI-DR1 only, clean quasar rows | positions |
 |---|---|
-| have two or more rows marked `specprimary = True` whose redshifts differ by more than 1 % | **97 of 191** |
-| of those, the two primary rows are in different survey phases or programs | 56 |
-| of those, the two primary rows are in the **same** phase and the **same** program | **41** |
+| the two disagreeing rows have different exposure times, so they are two observations | **191 of 191** |
+| one of the two is marked primary | 167 |
+| both are marked primary, and they come from different phases or programs | 24 |
 
-In 48 of the 51 same-phase pairs the two rows carry **the same spectrum
-id and the same exposure time to the last decimal**, and both carry
-`redshift_warning = 0`. The median disagreement is 0.66 in (1 + z) and
-the largest is 3.33; 41 of the 51 differ by more than 10 per cent. One
-example: at 39.149421 +0.161197, survey sv1, program dark, exposure
-9,265.9 seconds, spectrum id 39627791422985075, two rows marked primary
-at z = 2.9716 and z = 1.6962.
+So for 167 of 191 there is one published answer and one that is not, and
+for 24 there is one from each program or phase. The 99 serious ones are
+therefore not 99 wrong published redshifts.
 
-**All 51 of these pairs are in survey validation - 30 in sv3, 21 in sv1 -
-and none are in the main survey.** By program: 42 dark, 8 other, 1
-bright. That narrows it a long way, and it should be said first:
-somebody working only with DESI's main survey is not affected by this.
-It also suggests where to look, which is why it is here rather than only
-in a note: the validation phases were reduced more than once, and a flag
-that is unique per target within a phase need not be unique inside a
-phase that has more than one reduction behind it.
-
-What it means in practice for the rest: keeping `specprimary = True` is
-the obvious way to get one spectrum per object out of this service, and
-for these 41 survey-validation targets it returns two contradictory
-redshifts instead of one.
-
-What it does not mean: this is SPARCL's `specprimary`. It is not proof
-that DESI's own `ZCAT_PRIMARY` column in the zall files behaves the same
-way - those files were not read here, and the flag may well be defined
-per survey phase there, which would explain the 56 but not the 41. It is
-a question for the DESI team and for the people who run SPARCL, and it
-has been put to them as a question.
-
-The list is [`data/double_primary.csv`](data/double_primary.csv); the
-code that made it is [`code/selfmeta.py`](code/selfmeta.py).
+The new answers are in [`data/self_meta_dr1.csv`](data/self_meta_dr1.csv),
+made by [`code/dr1all.py`](code/dr1all.py) and counted by
+[`code/dr1sum.py`](code/dr1sum.py). `data/double_primary.csv`,
+`data/self_meta.csv` and `code/selfmeta.py` are the faulty ones. They stay
+here so that the mistake can be followed, and should not be used. The log
+is in [`code/RULES.md`](code/RULES.md), entries 13 and 14.
 
 ### On the objects that do have a single primary, is it the right one?
 

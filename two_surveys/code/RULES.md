@@ -830,3 +830,52 @@ the people who run the service can check quickly: the survey validation
 phases were reduced more than once, and a flag that is unique per
 (target, phase) in the main survey need not be unique inside a phase
 that has more than one reduction behind it.
+
+## Entry 14, 30 December 2026, 14:25 ET: entry 13 is WRONG and is withdrawn
+
+The team that runs the service at NOIRLab answered the e-mail at 1:24 PM ET and
+asked whether DESI-EDR and DESI-DR1 rows had been mixed, because DR1
+re-reduced the survey validation data, so two versions of the redshift
+code would sit at the same position.
+
+They are right. `selfmeta.py` sent a search of `[["ra", lo, hi],
+["dec", lo, hi]]` with **no `data_release` constraint**, so SPARCL
+returned EDR rows and DR1 rows together. Each release marks its own
+primary. Two rows "both marked primary in the same survey phase" were
+two different reductions of the same validation data, one from each
+release, which is correct behaviour and not a fault.
+
+The test: the 41 positions re-asked with
+`["data_release", "DESI-DR1", "DESI-DR1"]` added and nothing else
+changed. **40 of the 41 disappear.** The one that remains,
+149.156917 +1.876969, is one of the three that never shared a specid in
+the first place; its two rows have exposure times 22,884 s and 20,621 s,
+so they are two different spectra and nothing about it is surprising.
+
+So entry 13's finding is withdrawn in full. The page says so, the
+Discoveries app says so, and the engine claim is retracted.
+
+**What is NOT affected, checked before writing this.** `pull_desi.py`,
+which built `desi_qso.csv` and therefore the whole two-survey page, the
+60,316 repeat pairs and the 198 disagreements, **does** pin
+`["data_release", "DESI-DR1"]`. So does `self3.py`. Only `selfmeta.py`
+was unpinned, and only entry 13 rests on it. The self-test numbers
+(198 / 99 / 64, 0.328 per cent against SDSS's 0.494) stand.
+
+**The lesson, for every SPARCL query from now on.** Always pin
+`data_release`. A service that holds more than one release of the same
+survey will hand you both, and a per-release flag then looks like a
+contradiction. Added to the SPARCL row of the systems map.
+
+**How this was caught.** Not by us. It was caught because the e-mail
+asking the question was sent to the people who run the service instead
+of the finding being published and left. About an hour between
+their reply and this entry. That is the argument for writing to people.
+
+**Addition to entry 14, 30 December 2026, 14:33 ET.** The unpinned file
+`self_meta.csv` also held rows of SDSS and eBOSS, so its other counts (97
+of 191 with two primaries, 56 across phases) are withdrawn too. All 191
+positions were asked again with the release fixed (`dr1all.py`,
+`dr1sum.py`): in 191 of 191 the two disagreeing clean quasar rows have
+different exposure times, in 167 exactly one of them is primary, in 24
+both are, always from different phases or programs.
