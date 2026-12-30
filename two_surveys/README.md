@@ -458,8 +458,15 @@ along with a promise that no outcome would get a softer word than another.
 | of the >10 % ones, on a named swap | 60 (60.6 %) | 206 (38.0 %) |
 | control beaten | 0 of 500 | 0 of 500 |
 
+![Both surveys in the same ratio space](figures/both_self.png)
+
 **The two rates are the same size.** SDSS disagrees with itself about one
-and a half times as often as DESI does, at every threshold. In both
+and a half times as often as DESI does, at every threshold. The shape is
+the same too: 40.9 per cent of DESI's disagreements and 40.7 per cent of
+SDSS's are between 1 and 2 per cent, which is ordinary measuring noise
+just over the threshold, and both surveys then pile up at the same two
+ratios - 1.27 and 2.30, carbon four read as Lyman-alpha and magnesium two
+read as Lyman-alpha. In both
 surveys the disagreements sit on named line swaps far more often than any
 made-up control can manage, and in neither does the clean flag catch them.
 
