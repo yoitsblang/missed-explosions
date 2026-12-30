@@ -296,5 +296,53 @@ allows, and point at which ones to re-measure.
      few percent of the old 353,062 on the clean half, or the pull
      changed something and the whole entry is void.
 
+9. **30 December 2026, 10:30 ET. Which survey is right? The picture
+   test, written down before the photometry is pulled.**
+
+   So far the work says the two surveys disagree and names the mistake.
+   It does not say who is wrong. The pictures can, for a part of the
+   list, and here is the rule for how, fixed in advance.
+
+   **The physics.** A quasar at redshift above 1.5 is so far away that
+   its host galaxy cannot be separated from the bright middle in
+   ground-based imaging: it is a point source. A galaxy at redshift below
+   0.5 that is bright enough to have an SDSS spectrum is resolved. So the
+   shape of the object in the imaging votes for one of the two
+   redshifts.
+
+   **The measurement.** For every disagreeing pair, take from SDSS
+   PhotoObj: `type` (3 = extended, 6 = point), `psfMag_r`, `modelMag_r`,
+   and the u-g and g-i colours. Resolved means `type = 3` AND
+   `psfMag_r - modelMag_r > 0.3`. Point means `type = 6` OR
+   `psfMag_r - modelMag_r < 0.1`. Anything between is undecided and is
+   reported as undecided, not forced.
+
+   **The verdict rule, fixed now.** Consider only pairs where one survey
+   says z > 1.5 and the other says z < 0.5, which is where the shape test
+   has any power.
+   - resolved and `modelMag_r < 19.5` -> the nearer redshift is favoured
+   - point and `modelMag_r > 18.0` -> the farther redshift is favoured
+   - otherwise undecided
+
+   **The control, which is the whole point.** The same rule is run on
+   pairs where the two surveys AGREE, split into two groups:
+   - agreeing at z > 1.5: how often does the rule call them resolved?
+     That is the false-positive rate for "the nearer answer is right".
+   - agreeing at z < 0.5: how often does the rule call them point? That
+     is the false-positive rate the other way.
+   Both error rates are reported with the verdicts, in the same table. A
+   verdict is only worth stating if its error rate is small, and if it is
+   not small, the whole test is reported as having failed.
+
+   **What is not allowed.** No redshift, no survey name and no line-swap
+   label may enter the shape rule. The photometry is pulled for the
+   disagreeing and the agreeing sets with the same query, and the rule is
+   applied blind to which set a row came from.
+
+   **What this cannot do.** It cannot settle a pair where both answers
+   are above 1.5 or both below 0.5. It cannot settle a faint resolved
+   object, because a faint blend looks resolved. It gives a vote from the
+   picture, not a measurement from a spectrum.
+
 ---
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*

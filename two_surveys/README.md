@@ -10,7 +10,9 @@ for nearly half of the serious cases - exactly which mistake was made.
 It also asks whether the surveys' own quality flags catch any of it. They
 catch a great deal, 46 times more often than chance, **and they still
 leave 1,343 serious disagreements standing with both flags clean, with
-exactly the same mix of mistakes in them.**
+exactly the same mix of mistakes in them.** And for ten objects the
+imaging settles the argument outright: eight of them sit in SDSS's
+catalogue at redshift 4 to 6.6 and are plainly nearby galaxies.
 
 It also contains a failure. The question that started this was whether a
 telescope's own camera seams were to blame. They are not, and the test
@@ -233,6 +235,71 @@ The rules for this test, including the correction after we noticed the
 first version of the question answered itself, are entries 7 and 8 in
 [`code/RULES.md`](code/RULES.md), written before any of these numbers
 existed.
+
+## Which survey is wrong? For ten of them the picture says
+
+Everything above says the two surveys disagree and names the mistake. It
+does not say who made it. For a small number, the imaging does.
+
+The physics is simple. A quasar at redshift above 1.5 is so far away
+that its host galaxy cannot be told apart from the bright middle in a
+ground-based picture: it is a point of light. A galaxy at redshift below
+0.5 that is bright enough to have a spectrum is a visible smudge. So the
+shape of the object votes for one of the two redshifts.
+
+The rule was written down before the imaging was pulled (entry 9 in
+[`code/RULES.md`](code/RULES.md)) and it never sees a redshift or a
+survey name - only SDSS's `type`, `psfMag_r` and `modelMag_r`. Resolved
+means type 3 and `psfMag_r - modelMag_r` greater than 0.3. Point means
+type 6, or that difference below 0.1.
+
+**Half the rule works and half of it fails, and the controls said so
+before the answers were read.**
+
+| Direction | Control | Error rate |
+|---|---|---|
+| resolved and brighter than 19.5 means the **far** value is wrong | pairs that AGREE at z > 1.5 and are that bright | **19 of 25,747 = 0.074 %** |
+| point and fainter than 18.0 means the **near** value is wrong | pairs that AGREE at z < 0.5 and are that faint | 5,087 of 9,718 = **52 %** |
+
+The second half is useless: more than half of the real low-redshift
+quasars look like points at that depth, so "it is a point" says nothing.
+That half of the test is dead and its 141 would-be verdicts are thrown
+away. The first half is as sharp as a test gets: a bright resolved
+object is essentially never a real quasar above redshift 1.5.
+
+So the only verdicts kept are the ones the working half gives.
+
+![Ten quasars the picture decides](figures/decided.png)
+
+**Ten objects, listed in [`data/decided.csv`](data/decided.csv).** The
+control's error rate predicts 0.3 of them by chance. Eight are in SDSS's
+catalogue at redshift 4.02 to 6.59 and are plainly resolved galaxies;
+DESI puts them at 0.06 to 0.40, and in seven of the eight the ratio is
+exactly hydrogen alpha read as Lyman alpha. Two are the other way round:
+DESI has them near redshift 2 and SDSS near 0.3, with hydrogen alpha read
+as magnesium two, and the picture backs SDSS.
+
+Above redshift 3 the control is cleaner still: 0 of 1,894 agreeing pairs
+are called resolved, and 8 disagreeing ones are.
+
+Every one of the ten is a single object in the imaging, not a blend: a
+search of SDSS's photometric catalogue within 4.8 arcseconds finds
+exactly one object brighter than r = 22 for nine of them, and for the
+tenth a second galaxy 3.5 arcseconds away, outside either survey's
+fibre.
+
+**Credit, and what is new here.** For redshifts above 5 this kind of
+mistake is already documented: Jha, Harikumar and Wadadekar
+([arXiv:2609.08290](https://arxiv.org/abs/2609.08290), 2026) went through
+the SDSS DR16 z > 5 quasar catalogue and found **125 low-redshift
+interlopers by eye**, 11 through hydrogen alpha and 114 through
+magnesium two. Their paper publishes a count and one example, not a list,
+so I cannot say which of my six objects above redshift 5 are among their
+125; the safe assumption is that most are. What this page adds is a rule
+instead of an eye - with a measured error rate of 0.074 per cent, which
+their visual pass does not quote - two objects below redshift 5, which
+their sample excludes, and two errors on the DESI side, which nobody has
+looked for this way.
 
 ## The list
 
