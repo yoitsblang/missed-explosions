@@ -343,6 +343,11 @@ sit inside DESI's own forest range:
 | SDSS J210200.43+000501.9 | 2.1219 | 0.3294 | resolved, model r 18.66 | H-alpha read as magnesium two |
 | SDSS J134748.07+404632.6 | 1.9870 | 0.2708 | resolved, model r 17.75 | H-alpha read as magnesium two |
 
+![The two objects inside DESI's forest range](figures/forest_two.png)
+
+*Both objects, 29 arcseconds across, from the DESI Legacy Imaging Surveys
+(NOIRLab/NSF/AURA). Each sits at the centre of its frame.*
+
 Both are bright, both are clearly extended in the imaging, and both have
 the same fingerprint: the H-alpha line of a nearby galaxy given the name
 of magnesium two, which lands the object a little under redshift 2. The
