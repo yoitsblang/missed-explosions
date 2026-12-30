@@ -386,6 +386,93 @@ by the count.
 Working files: [`data/lya_crossings.csv`](data/lya_crossings.csv) (all
 1,242) and [`data/lya_decided.csv`](data/lya_decided.csv) (the ten).
 
+## One survey against itself
+
+Everything above needs two surveys and a position match, and a reader can
+always answer: maybe the two catalogues are not looking at the same
+object, or maybe one survey is simply the worse one. There is a way to
+remove both objections.
+
+**DESI observed many quasars twice.** In the file this page is built on -
+every DESI DR1 quasar spectrum with `redshift_warning = 0` - **60,316
+rows share a position with another row to the last decimal place**, on
+56,833 distinct positions. Same object, same telescope, same pipeline,
+passed clean by the same flag both times. Checked against DESI's own
+fields, these are not a stacked spectrum and its parts: they are separate
+observations, usually one long exposure from the dark program and one
+shorter one from the bright program, each with its own redshift.
+
+Only 130 of the 60,316 pairs give exactly the same number, so these are
+two measurements and not one served twice. Then:
+
+| | pairs | share |
+|---|---|---|
+| differ by more than 1 per cent in (1 + z) | 198 | 0.328 % |
+| differ by more than 10 per cent | **99** | 0.164 % |
+| differ by more than 30 per cent | 64 | 0.106 % |
+| median difference over all 60,316 | 0.000124 | |
+
+![Where the 198 ratios fall](figures/self_test.png)
+
+Those three counts were computed before the rule below was written down,
+and [`code/RULES.md`](code/RULES.md) entry 11 says so. What had not been
+run is the fingerprint, with the same eleven lines, the same 0.4 per cent
+tolerance and the same control as the rest of this page:
+
+- **66 of the 198 (33.3 per cent) sit on a named line swap.** Of the 99
+  serious ones, 60 (60.6 per cent). Of the 64 worst, 37 (57.8 per cent).
+- **Control: 500 made-up sets of 54 ratios catch a median of 1 and at
+  most 10. The real list catches 66. Beaten 0 times in 500.**
+- Commonest: C IV read as Lyman-alpha (22), H-alpha read as magnesium
+  two (17), oxygen two read as helium two (9).
+- The disagreements are not piled in one corner of the sky. Across the
+  five bands of right ascension that hold 88 per cent of the repeats, the
+  rate runs from 2.9 to 4.3 per thousand.
+
+**Why this is the strongest thing on the page.** There is no position
+match to doubt and no second pipeline to blame. A single survey, handed
+the same quasar twice, returns two answers that differ by a factor for 99
+objects - and marks both of them clean. Whatever a goodness-of-fit flag
+is measuring, it is not whether the line was given the right name.
+
+### Which of the two does DESI publish, and is it the right one?
+
+DESI publishes one of the two: the row it marks `specprimary`, usually
+the longer exposure. So the 99 are not 99 wrong published redshifts. The
+fair question is whether the one it keeps is the better one, and an
+outside survey can answer it.
+
+Of the 198 disagreeing repeats, 39 also have a clean SDSS quasar spectrum
+within 1 arcsecond, alone inside 3; 33 of those have both a published and
+an unpublished DESI row. For each, which DESI value is SDSS nearer to?
+
+| | objects |
+|---|---|
+| SDSS is nearer **the published value** | **20** |
+| SDSS is nearer the observation DESI did not publish | **13** |
+
+Twenty out of thirty-three. For a coin toss that is p = 0.30 - **no
+better than chance.** Median exposure was 1,748 seconds for the published
+row and 1,150 for the other, so the longer exposure is not winning. The
+pre-registration said what each outcome would mean before the count was
+made, and this is the middle one: on the objects where DESI disagrees
+with itself, its choice of which answer to publish carries no visible
+information, and for about four in ten of them the published number is
+the one an independent survey contradicts.
+
+The sharpest single case: a quasar DESI publishes at z = 1.0041 whose
+other DESI observation and SDSS both put near 2.63 - 44.8 per cent away.
+
+**What this does not show.** SDSS is not the truth; it is a second
+opinion, and in 6 of the 39 it agrees with neither DESI value. 33 objects
+is a small number and the 20-to-13 split would move with a few more. And
+objects chosen for a second observation are not a random sample of the
+survey, so none of these rates can be read as a rate for DESI as a whole.
+
+Files: [`data/self_disagree.csv`](data/self_disagree.csv) (all 198),
+[`data/self_vs_sdss.csv`](data/self_vs_sdss.csv),
+[`data/self_primary.csv`](data/self_primary.csv).
+
 ## The list
 
 [`data/disagree_list.csv`](data/disagree_list.csv) - all 2,675, sorted by

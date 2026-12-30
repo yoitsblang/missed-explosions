@@ -468,5 +468,96 @@ all.
 The colour verdict rule of entry 10 is untouched by any of this: it does
 not use the fingerprint.
 
+11. **30 December 2026, 11:53 ET. One survey against itself.**
+
+    Every comparison so far needed two surveys and a position match, and
+    a reader can always answer: maybe the two catalogues are not pointing
+    at the same object, or maybe one survey is simply worse. There is a
+    way to remove both objections at once.
+
+    DESI observed many targets more than once. The file already on disk,
+    `desi_qso.csv`, is every DESI DR1 quasar spectrum with
+    `redshift_warning = 0`, and **60,316 of its rows share a position
+    with another row to the last decimal place** - the same object,
+    measured again, by the same telescope, reduced by the same pipeline,
+    and passed clean by the same flag both times.
+
+    **What I have already seen, before writing this, and must say so.**
+    Of those 60,316 repeated-position pairs, 198 (0.328 per cent) differ
+    by more than 1 per cent in (1 + z), 99 differ by more than 10 per
+    cent, and the median difference is 0.000124. Those three numbers were
+    computed before this entry existed. They are reported as what they
+    are: a count I looked at first. **The test below has not been run.**
+
+    **The test, fixed now.** Take the pairs that differ by more than 1
+    per cent. Form the ratio (1 + z_a) / (1 + z_b), larger over smaller.
+    Ask how many sit within 0.4 per cent of a ratio from the SAME eleven
+    line list used for the quasar page - Lyman-beta + O VI 1033.8, Lyman
+    alpha 1215.67, Si IV 1399.8, C IV 1549.5, He II 1640.4, C III] 1908.7,
+    Mg II 2799.1, [O II] 3727.4, H-beta 4861.3, [O III] 5006.8, H-alpha
+    6562.8 - ratios above 1.0 and at most 6.0. Nothing added, nothing
+    dropped.
+
+    **Control, identical to the published one.** 500 made-up sets of the
+    same number of ratios, drawn between 1.02 and 6.0, with any fake
+    landing within 1.2 per cent of a real ratio thrown away. The real
+    list must beat the made-up ones.
+
+    **What would make this fail, written now:**
+    - If the real line list does not clearly beat the 500 made-up sets,
+      the repeats carry no line-swap signal and that is the answer.
+    - If almost every repeated position has a difference of exactly zero,
+      the repeats are the same spectrum served twice rather than two
+      measurements, and the whole thing is void. The count of
+      exactly-zero differences is reported.
+    - If the repeated positions turn out to be concentrated in one part
+      of the sky or one program, that is reported too, because then they
+      are not a fair sample of the survey.
+
+    **Why this matters more than the crossed test.** There is no position
+    match to doubt, no second pipeline to blame and no question of which
+    survey is better. If a survey gives one object two answers that
+    differ by a factor, and marks both answers clean, the flag cannot be
+    doing the job people use it for. The crossed test argued that from
+    outside. This argues it from inside.
+
+    **What it still cannot do.** It cannot say which of the two answers
+    is right. It cannot be turned into a rate for the survey as a whole,
+    because objects chosen for a second look are not a random sample.
+    Both limits are stated with the result.
+
+### Added to entry 11 at 11:57 ET, after seeing what the repeats are and before the cross-check is run
+
+Checked three of the disagreeing positions against SPARCL's own fields.
+The two rows are not a coadd and its parts. They are two separate
+observations of the same target: one from the **dark** program with a
+long exposure (850 to 1,250 seconds), one from the **bright** program
+with a short one (500 to 630 seconds). The long one is the row DESI marks
+`specprimary`, which is the value its published catalogue carries; the
+short one is not published as the answer.
+
+That changes what the result means, and the change is written here before
+anything else is computed. **It is not a claim that DESI's published
+redshift is wrong 99 times.** It is a measurement of how often the same
+pipeline, handed the same object twice, returns two answers that differ
+by a factor - while passing both.
+
+**The cross-check, fixed now.** For every one of the 198 disagreeing
+repeats, look for an SDSS quasar spectrum within 1 arcsecond, alone
+inside 3 arcseconds, with `zWarning = 0`, in the same file already used
+for the published test. Then:
+- compute which of DESI's two values is closer to SDSS's, in (1 + z);
+- report three counts: the primary (long exposure) is closer, the
+  non-primary (short exposure) is closer, no SDSS spectrum;
+- no threshold, no tuning, no object dropped for any other reason.
+
+**What each outcome would mean, decided now.** If the primary is closer
+far more often than the non-primary, the published catalogue is mostly
+taking the right one of the two and the short exposures are the weak
+link. If the two are close to even, then the pipeline's choice is no
+better than a coin toss on these objects and some published values are
+wrong. If the non-primary is closer more often, that is a result about
+the choice rule itself. All three are reported as they come.
+
 ---
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
