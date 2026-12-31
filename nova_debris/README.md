@@ -8,14 +8,18 @@ The Gaia satellite passed over these stars dozens of times between 2014 and 2020
 
 | Nova | Gaia DR4 number | Growth of the radius, per year | Debris ring in the last usable year | What others measured |
 |---|---|---|---|---|
-| **Nova Delphini 2013** (V339 Del) | 1817026669528976768 | **29.4 ± 0.3** thousandths of an arcsecond (mas) | 155 ± 2 mas, end of 2018 | 28.5 ± 0.5 for the core of the fireball in the first six weeks of 2013 (CHARA telescopes, [Schaefer and others 2014](https://arxiv.org/abs/1505.04852), 0.156 mas a day across) |
-| **Nova Sagittarii 2015** (V5668 Sgr) | 4048328906465571328 | **65 to 67** | 255 ± 5 mas, 2019 | 67, from Hubble's size in July 2017 ([Takeda and others 2022](https://arxiv.org/abs/2201.04179)) |
-| **Nova Centauri 2013** (V1369 Cen) | 5870613848610810880 | **about 90 to 130**, depending on the shape | 447 ± 5 mas, middle of 2018 | I found no published picture of this debris |
+| **Nova Delphini 2013** (V339 Del) | 1817026669528976768 | **29.4 ± 0.3** thousandths of an arcsecond (mas) | 162 ± 2 mas, early 2019 | 28.5 ± 0.5 for the core of the fireball in the first six weeks of 2013 (CHARA telescopes, [Schaefer and others 2014](https://arxiv.org/abs/1505.04852), 0.156 mas a day across) |
+| **Nova Sagittarii 2015** (V5668 Sgr) | 4048328906465571328 | **65 to 67** | 263 ± 3 mas, 2019 | 67, from Hubble's size in July 2017 ([Takeda and others 2022](https://arxiv.org/abs/2201.04179)) |
+| **Nova Centauri 2013** (V1369 Cen) | 5870613848610810880 | **about 90 to 130**, depending on the shape | 447 ± 4 mas, middle of 2018 | I found no published picture of this debris |
 
 All sizes: [sizes.csv](sizes.csv).
 
+> **Corrected on 31 December 2026.** Until today this page said that the earliest size of Nova Delphini was a fifth larger than the line (65 mas). A good part of that was my own mistake. Each size comes from many visits put together, and I had fitted one fixed ring to them although the ring kept growing in between. For the first group that is 16 months. I then built artificial rings with a known size of about 56 mas and measured them in the same way. The old method was off by 7 to 11 mas, nearly always too large. The new one, which lets the ring grow inside each group, was off by at most 4. All sizes on this page have been measured again this way. The growth per year in the table had already been fitted with a growing ring and does not change.
+>
+> The errors in the lists say only how much the sizes scatter from visit to visit. How thick the ring is assumed to be can shift the earliest size of Nova Delphini by about 4 mas more.
+
 ## What is new here
-- **Nova Delphini has not braked.** The growth of its first six weeks, measured in 2013, still fits five years later within about 3 percent. (My earliest size, 1.9 years after the explosion, is a fifth larger than that line; the later five sit on it.) I found no published size of its debris after 2013.
+- **Nova Delphini has not braked.** The growth of its first six weeks, measured in 2013, still fits five years later: the growth agrees within about 3 percent, the single sizes within 3 to 7 percent. The earliest size, 1.9 years after the explosion, is about 60 ± 4 mas where 54 is expected. I found no published size of its debris after 2013.
 - **Nova Centauri's debris seems to be seen here for the first time.** Its shape had been worked out from spectra. If you know a picture, please open an issue.
 - **Nova Sagittarii is a check, not a discovery.** Hubble, Keck and ALMA have seen it. Gaia gives Hubble's size, and also Hubble's direction: the debris is a little longer from south-east to north-west (position angle 119 degrees, 7 percent longer; Hubble has 21 to 28 percent).
 
@@ -39,7 +43,7 @@ Sizes: [sizes_faint.csv](sizes_faint.csv).
 - **Ordinary stars do not do this.** 26 normal stars, 18 of them from the same three fields, fit as plain points (misfit 1.3 to 2.3). A cloud improves that by 0.17 at most. In the three novae it improves it by 1.9 to 4.4.
 - **They are round, not double stars.** A second star would show along one direction only.
 - **V5579 has a faint neighbour 1 arcsecond away.** Without the visits in which its light could spill in, the growth is 15.3 a year: the same.
-- **V5579 does not follow the line smoothly.** Its three sizes scatter around it by more than their errors. It is larger later than earlier, but the exact rate should not be trusted beyond about 20 percent.
+- **V5579 does not follow the line smoothly.** Its middle size lies above it by more than its error. It is larger later than earlier, but the exact rate should not be trusted beyond about 20 percent.
 - **V2659 Cygni:** the cloud is certain, that it grows is not. In 2015 it was still too small to see.
 - **The fits are not perfect** (misfit 1.8 to 2.5, where 1.4 would be good). A thin even ring is too simple for them, and the true errors are larger than those given. The dates from the backwards test miss by one to two errors for two of them and by three for V5592.
 - **V1047 Centauri (2005)** also looks wider than a star, about 170 mas, but its size stays the same. I do not understand that and claim nothing.
