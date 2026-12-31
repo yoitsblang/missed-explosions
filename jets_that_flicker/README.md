@@ -29,7 +29,25 @@ Radio telescopes linked across the Earth measure the place of the bright core of
 - **The stronger the shift, the better.** Within 30 degrees of the jet go 26 % of the weakest clear shifts (2 to 2.5 errors), 34 % at 2.5 to 3, 40 % at 3 to 3.5, 5 of 8 at 3.5 to 4, and 9 of the 12 above 4.
 - **Single black holes.** Of those 12, eight passed every check: J0654+4247, J0141+3923, J1423+5055, J0957+5522, J1518+0613, J0806+5931, J1332+0200 and J2215+2902. The checks: even and odd visits agree, early and late years agree, the second program sees the shift too, no neighbor within 3 arcseconds, and none of 20 scrambled runs is as strong. The other four are in the picture with the check they failed.
 - **The size does not fit in general.** I had predicted a ratio of 1 between the measured offset and the predicted one for the shifts above 3 errors. It came out as 0.27 (95 % range 0.06 to 0.69). That choice favors shifts that look too big by luck, so I added a fairer test afterwards, with all 1,095 black holes that have good positions: the flicker accounts for **0.21 ± 0.05** of the measured offset. The control, turned sideways, gives 0.00 ± 0.02. So the flicker does predict the offset, but the simple picture with all the flickering at the core is not enough. For most of them something else must add to it.
-- **One runs backwards.** When J0806+5931 fades, its dot moves toward the radio core, not away from it. That would fit flares about 4.5 thousandths of an arcsecond out in the jet. It is only a candidate: among 1,507 objects, luck alone can make one such shift.
+- **One runs backwards.** When J0806+5931 fades, its dot moves toward the radio core, not away from it. That would fit flares out in the jet. See the next section.
+- **How much of this is luck?** With all scan angles scrambled, 12 times for each of the 1,507 black holes, luck makes 0.4 shifts above 4 errors. The real data have 12. Above 3 errors it is 9 against 50.
+
+## J0806+5931: flares out in the jet? (strong candidate)
+![Radio map of the jet with Gaia's dot and the place of the flares, and the place of the dot against brightness](j0806.png)
+
+If the flickering light sits in one place, the moving dot tells where: 4.5 ± 0.6 thousandths of an arcsecond from the radio core, at 326 degrees. I worked that out first. Then I fixed what a radio map would have to show, and only then opened the public maps. There is a bright knot in the jet right there: at 4.2, 4.3 and 4.7 thousandths of an arcsecond and 325 to 327 degrees in the three sharpest maps (2017, 2018, 2024). Five of the seven maps I checked show light at that place. A short one from 2017 and one from 2021 do not.
+
+What speaks for it:
+- The brighter it gets, the closer the dot is to the knot, from the lowest of four brightness levels to the highest.
+- None of 1,500 scrambled runs of this black hole is as strong as the real data (4.4 errors).
+- The chance that luck makes such a shift somewhere among the 1,507, and against its jet, is about 1 in 70.
+
+What speaks against calling it proven:
+- If the dot may also drift steadily, the shift drops from 4.4 to 2.96 errors. I had asked for 3. The flares then come out at 4.4 ± 0.7, still at the knot, but 14 of 1,000 scrambled runs are as strong.
+- It rests on 83 visits and mostly on one long fading from 2017 to 2019.
+- A radio position can be pulled a little toward a bright knot. That would move Gaia's dot and the flares by the same amount on this map.
+
+What would settle it: a sharp radio map during the next flare, to see if the knot brightens too. In the nearby galaxy M87, a knot far out in the jet has flared like that ([HST-1](https://arxiv.org/abs/astro-ph/0511755)), so such things exist.
 
 ## Where the effect comes from
 The second sample has two parts, and they do not look the same:
@@ -61,4 +79,4 @@ So the result comes from the ones that flicker strongly. In the calm ones I see 
 
 Values for each object: [jets.csv](jets.csv) (first test), [jets_second.csv](jets_second.csv) (second test), [radio_check.csv](radio_check.csv) (predicted and measured offsets from the radio core).
 
-*Data: ESA/Gaia/DPAC (Gaia DR4); jet directions from [Plavin, Kovalev and Pushkarev 2022](https://arxiv.org/abs/2203.13750); radio positions from the [Radio Fundamental Catalog](https://doi.org/10.3847/1538-4365/ad8c36) (Petrov and Kovalev 2025, release rfc_2026d). 30 and 31 December 2026.*
+*Data: ESA/Gaia/DPAC (Gaia DR4); jet directions from [Plavin, Kovalev and Pushkarev 2022](https://arxiv.org/abs/2203.13750); radio maps of J0806+5931 from the [Astrogeo VLBI image database](http://astrogeo.org/vlbi_images/) (maps by Leonid Petrov and Alexander Pushkarev); radio positions from the [Radio Fundamental Catalog](https://doi.org/10.3847/1538-4365/ad8c36) (Petrov and Kovalev 2025, release rfc_2026d). 30 and 31 December 2026.*
