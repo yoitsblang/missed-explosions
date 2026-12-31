@@ -1,4 +1,4 @@
-# The debris of three novae, growing year by year
+# The debris of six novae, growing year by year
 
 A nova is an explosion on the surface of a white dwarf. The debris flies off for years, but from Earth it is so small that it normally takes Hubble or a giant telescope to see it.
 
@@ -23,6 +23,27 @@ All sizes: [sizes.csv](sizes.csv).
 
 *The film is a reconstruction. Trust the size, the growth and the empty middle. **Do not trust the bright knots and the corners:** they come from the few directions in which Gaia scanned. Years without data are filled in by calculation, and all three clouds are assumed to grow evenly.*
 
+## Three fainter ones (added in the evening of 30 December)
+These are 5 to 12 times fainter than Nova Delphini. I found no published picture of the debris of any of them.
+
+![Size against time for the fainter three](growth_faint.png)
+
+| Nova | Gaia DR4 number | Growth of the radius, per year | Misfit as a plain star / with a ring | Explosion date, worked out backwards (true) |
+|---|---|---|---|---|
+| **V5579 Sagittarii**, April 2008 | 4063044976214568064 | **15.5 ± 0.3** mas | 6.9 / 2.5 | 2009.6 ± 0.7 (2008.3) |
+| **V5592 Sagittarii**, July 2012 | 4052263504534995072 | **19.4 ± 0.5** mas | 3.8 / 1.8 | 2011.4 ± 0.4 (2012.5) |
+| **V2659 Cygni**, March 2014 | 1861652994654889856 | about 14, if it grows evenly | 6.0 / 2.3 | 2011.4 ± 1.8 (2014.2) |
+
+Sizes: [sizes_faint.csv](sizes_faint.csv).
+
+- **Ordinary stars do not do this.** 26 normal stars, 18 of them from the same three fields, fit as plain points (misfit 1.3 to 2.3). A cloud improves that by 0.17 at most. In the three novae it improves it by 1.9 to 4.4.
+- **They are round, not double stars.** A second star would show along one direction only.
+- **V5579 has a faint neighbour 1 arcsecond away.** Without the visits in which its light could spill in, the growth is 15.3 a year: the same.
+- **V5579 does not follow the line smoothly.** Its three sizes scatter around it by more than their errors. It is larger later than earlier, but the exact rate should not be trusted beyond about 20 percent.
+- **V2659 Cygni:** the cloud is certain, that it grows is not. In 2015 it was still too small to see.
+- **The fits are not perfect** (misfit 1.8 to 2.5, where 1.4 would be good). A thin even ring is too simple for them, and the true errors are larger than those given. The dates from the backwards test miss by one to two errors for two of them and by three for V5592.
+- **V1047 Centauri (2005)** also looks wider than a star, about 170 mas, but its size stays the same. I do not understand that and claim nothing.
+
 ## How it was tested
 - **Is it growing?** A growing ring fits much better than a ring of constant size, and far better than a second star that stands still. Misfit per measurement (1 is perfect): Delphini 1.19, 4.62 and 40.9. Sagittarii 1.27, 2.12 and 32.4. Centauri 1.43, 1.87 and 14.5.
 - **Does it know the date?** The growth was run backwards with the date of the explosion left open. Delphini: 2013.59 ± 0.04 (true: 2013.62). Sagittarii: 2014.97 ± 0.13 (true: 2015.20). Centauri: 2014.21 ± 0.11 (true: 2013.92, the poorest of the three, 2.6 times the error).
@@ -35,7 +56,7 @@ All sizes: [sizes.csv](sizes.csv).
 - **Nova Centauri after 2018 cannot be used.** The cloud became wider than Gaia's strips. In the usable years its ring grows a little faster than a simple even growth allows, so its real shape is more complicated than a ring.
 - **One published number disagrees.** The same paper that gives Hubble's size for Nova Sagittarii also gives a faster growth from the Keck telescope (100 a year for the radius). I cannot explain that.
 - **No distances are given.** They need the speed of the same part of the cloud, and which part that is, is not clear.
-- **Other novae.** I looked at the strips of 38 novae. For 12 more the test ran and gave nothing I would stand behind. For the fainter ones a first try gave clouds everywhere, and ordinary stars next to them had the same "clouds". It was leftover sky light, so none of them is listed here.
+- **Other novae.** I looked at the strips of 38 novae. For 12 more the test ran and gave nothing I would stand behind. For the fainter ones a first try gave clouds everywhere, and ordinary stars next to them had the same "clouds". It was leftover sky light. With that light taken out, only the three fainter novae above and V1047 Centauri are clearly wider than a star.
 
 The strips are public (Gaia DR4, `EPOCH_IMAGE`), so anyone can check these numbers. The program that puts them together is my own and is not released yet.
 
