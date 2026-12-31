@@ -879,3 +879,111 @@ positions were asked again with the release fixed (`dr1all.py`,
 `dr1sum.py`): in 191 of 191 the two disagreeing clean quasar rows have
 different exposure times, in 167 exactly one of them is primary, in 24
 both are, always from different phases or programs.
+
+15. **30 December 2026, 14:38 ET. When DESI gives one quasar two answers, which one is
+    right? Written before any of these spectra is fetched.**
+
+    Input: the 191 positions of entry 14, DESI-DR1 only, first pair of
+    clean quasar rows that disagree by more than 1 per cent in (1 + z).
+    Data: DESI's own co-added spectra of both observations.
+
+    Judge: a set of average quasar shapes (weighted principal components,
+    5 of them) learned from 360 main-survey quasars, 30 in each of 12
+    redshift slices from 0.1 to 4.2, none of them at any of the 191
+    positions. Both observations are fitted together at each of the two
+    redshifts (free to move by 0.005 in (1 + z)), each observation with
+    its own amplitudes. Score = chi-square at the one answer minus
+    chi-square at the other.
+
+    **The bar.** 240 other quasars, 20 per slice, get a planted false
+    answer: their redshift times or divided by a ratio drawn from the
+    real list of the 191. The margin is the smallest score per which at
+    most 1 per cent of the planted cases above it are decided wrongly. If
+    fewer than half of the planted cases pass that margin the judge is
+    too weak and nothing is reported. Objects below the margin are
+    "undecided" and are counted.
+
+    **Outside check, fixed now.** 39 of the objects have a clean SDSS
+    redshift, which the judge never sees. For decided objects where SDSS
+    agrees with one of the two DESI answers within 1 per cent, the judge
+    must pick the same one in at least 90 per cent. If it does not, the
+    verdicts are not published.
+
+    **What is reported.** How often the right answer is (a) the one from
+    the longer exposure, (b) the one marked primary, where exactly one
+    is. A half is what a coin gives. And the list with a verdict each.
+
+    **What may spoil it.** The judge works in the same family as DESI's
+    own fitter, so it can share its blind spots; that is why the SDSS
+    check decides. The planted cases are ordinary quasars, the real ones
+    were hard enough to fail once, so the true error is larger than 1 per
+    cent.
+
+### Result of entry 10, and two faults in it, 30 December 2026, 14:52 ET
+
+856,705 galaxies matched. Two faults were found while trying to break the
+result, before anything was published:
+
+- **The control was worthless.** Only 5.0 per cent of the span was free
+  for the made-up lists, so they were squeezed into the gaps. "Beaten 0
+  of 500" says nothing. Fair version (gal_fair.py): slide the real ratio
+  list as a whole, which keeps its crowding.
+- **SDSS entries that SDSS itself flags (zWarning not 0) were in the
+  run.** 16,741 of the 856,705 pairs, but 4,052 of the 6,312
+  disagreements. The question was about clean entries. Clean on both
+  sides: 839,964 pairs, 2,260 differ by more than 1 per cent (0.27 per
+  cent), 1,631 by more than 10, 898 by more than 30.
+
+On the clean pairs the named swaps catch 1,443, slid lists a median of
+1,336 and at most 1,442 of 146 tries. That is a small excess. Only one
+swap stands out by itself: H-alpha against [O II], 108 pairs where 3.4
+are expected. The colour rule prefers DESI in 170 and SDSS in 399 of the
+clean pairs. With the flagged ones in, it had looked like the opposite.
+
+16. **30 December 2026, 14:52 ET. Two galaxies in one line of sight? Written before any of
+    these galaxy spectra is fetched.**
+
+    A clean disagreement need not be a mistake. If two galaxies lie
+    behind each other, each survey may have measured another one, and
+    both are right. Such pairs are candidates for gravitational lenses.
+
+    Input: the 2,260 clean pairs. Data: the DESI and the SDSS spectra,
+    from SPARCL.
+
+    Test: each spectrum minus a running median. Emission score at a
+    redshift: summed signal over noise at [O II], H-beta, both [O III],
+    H-alpha, [N II], [S II], as far as they are in range. Absorption
+    score: the match with an average red galaxy, learned from agreeing
+    pairs, over 3,800 to 6,000 angstrom at rest. Both scores are turned
+    into a chance by scoring the same spectrum at 400 other redshifts,
+    none of them within 1 per cent of either answer or of a named line
+    swap of either answer.
+
+    A pair is "both real" if in ONE and the same spectrum both redshifts
+    score higher than all 400 others (each in emission or absorption).
+    One line alone never counts as a second redshift: the emission score
+    must hold without its strongest line, or the line must be a resolved
+    [O II] pair.
+
+    Check by false pairs: the second redshift is swapped with that of
+    another pair of the list. The number of "both real" among those is
+    the expected number of false ones. If it is more than a fifth of the
+    real count, nothing is claimed.
+
+    Every candidate is then looked at in the picture and compared with
+    the published lens lists before a word is said.
+
+### Result of entry 15: the judge fails, 30 December 2026, 14:58 ET
+
+All 191 pairs were judged. On planted false answers in ordinary quasars
+it erred in 2 of 240. On the real objects it picked the same answer as
+SDSS in **22 of 31, where the bar was 90 per cent**. So no verdict is
+published, no list and no rate, as fixed in advance. It is not tried again
+with other settings, because the SDSS answers have now been seen and
+could be fitted to.
+
+What can be learned: a judge that is nearly perfect on ordinary quasars
+is right in only about seven of ten of the hard ones. The objects that
+get two answers are not ordinary quasars, and an error rate measured on
+ordinary ones says little about them. The same warning applies to any
+quality flag that was tuned on ordinary objects.

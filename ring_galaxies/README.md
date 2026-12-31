@@ -93,6 +93,10 @@ None of the six is in these ring lists (within 60 arcseconds): Chen 2025, Buta 1
 
 **Not checked yet:** SIMBAD (its server did not answer on 27 December 2026), and the table of the new catalogue of galaxies with polar structures (Bahr 2026, arXiv 2601.02579), which I could not find for download. Nearly nine in ten of its galaxies come from the Siena Galaxy Atlas, and Lang's Eye is not in that atlas. If you know an earlier mention of any of these rings, it belongs here and the credit goes there.
 
+## Simpler explanations (added 30 December 2026)
+- **Two things that only line up.** A round galaxy could stand in front of, or behind, an unrelated faint spiral, and together they would look like a golden ball in a blue ring. For the Eye and the golden egg I cannot rule that out: only the distance of the middle is measured. One spectrum of the ring decides it.
+- **A gravitational lens (Einstein ring).** Very unlikely for the Eye. A ring 17 to 23 arcseconds wide needs a mass in which stars move at 770 to 890 kilometres per second or more. That is a big cluster of galaxies. Single galaxies reach about 300 to 400, and their rings are a few arcseconds wide at most.
+
 ## What would make it more convincing
 
 One spectrum of the middle and one of the ring. That would give the exact distance and show whether the ring belongs to the golden ball and turns around it.
