@@ -49,6 +49,8 @@ What speaks against calling it proven:
 
 What would settle it: a sharp radio map during the next flare, to see if the knot brightens too. In the nearby galaxy M87, a knot far out in the jet has flared like that ([HST-1](https://arxiv.org/abs/astro-ph/0511755)), so such things exist.
 
+**A prediction, written down now.** The data I used end in January 2020, when it was faint. In the [ZTF](https://irsa.ipac.caltech.edu/Missions/ztf.html) survey it has been getting brighter since the end of 2022, with a peak in early 2025. Gaia's next release will cover that. If the flares come from the knot, the dot will then sit about 2.9 thousandths of an arcsecond from the core. If they come from the core, it will be about 1.4. The rules are in [prediction_j0806.md](prediction_j0806.md).
+
 ## Where the effect comes from
 The second sample has two parts, and they do not look the same:
 
