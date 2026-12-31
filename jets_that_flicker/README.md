@@ -20,6 +20,17 @@ If the flickering part sits close to the black hole and a steady glow sits farth
 - With the jets swapped between the 1,176 black holes, none of 20,000 tries gave a shift as large.
 - The shift is tiny. Seen from the Earth, it is like something on the Moon moving by about 24 centimetres.
 
+## A check with radio telescopes: the flicker tells where the dot should be
+Radio telescopes linked across the Earth measure the place of the bright core of a jet to a fraction of a thousandth of an arcsecond. If the light that flickers sits at that core, then the way the dot moves when the black hole flickers tells how far the dot should be from the core. No radio position goes into that prediction, so it can be tested.
+
+![Predicted and measured place of the dot for the 12 strongest cases](radio_check.png)
+
+- **The direction fits.** In 173 black holes with a clear shift and good positions, 64 predictions point within 30 degrees of the measured offset; by chance it would be 29. None of 20,000 shuffled tries was as good. It stays that way when every black hole is first turned so that all jets point the same way. So the flicker says more than the jet direction alone.
+- **The stronger the shift, the better.** Within 30 degrees of the jet go 26 % of the weakest clear shifts (2 to 2.5 errors), 34 % at 2.5 to 3, 40 % at 3 to 3.5, 5 of 8 at 3.5 to 4, and 9 of the 12 above 4.
+- **Single black holes.** Of those 12, eight passed every check: J0654+4247, J0141+3923, J1423+5055, J0957+5522, J1518+0613, J0806+5931, J1332+0200 and J2215+2902. The checks: even and odd visits agree, early and late years agree, the second program sees the shift too, no neighbor within 3 arcseconds, and none of 20 scrambled runs is as strong. The other four are in the picture with the check they failed.
+- **The size does not fit in general.** I had predicted a ratio of 1 between the measured offset and the predicted one for the shifts above 3 errors. It came out as 0.27 (95 % range 0.06 to 0.69). That choice favors shifts that look too big by luck, so I added a fairer test afterwards, with all 1,095 black holes that have good positions: the flicker accounts for **0.21 ± 0.05** of the measured offset. The control, turned sideways, gives 0.00 ± 0.02. So the flicker does predict the offset, but the simple picture with all the flickering at the core is not enough. For most of them something else must add to it.
+- **One runs backwards.** When J0806+5931 fades, its dot moves toward the radio core, not away from it. That would fit flares about 4.5 thousandths of an arcsecond out in the jet. It is only a candidate: among 1,507 objects, luck alone can make one such shift.
+
 ## Where the effect comes from
 The second sample has two parts, and they do not look the same:
 
@@ -32,6 +43,7 @@ So the result comes from the ones that flicker strongly. In the calm ones I see 
 
 ## What was known
 - **The effect itself is not my discovery.** In spring 2026 [a study](https://arxiv.org/abs/2603.26662) showed it for 74 blazars from their average motion over years. Its authors wrote that single visits from the new Gaia release would allow a direct test. This is such a test, with 1,507 objects that were not picked by their motion.
+- The same study worked out from averages that most flares sit close to the radio core, and asked for the test with single visits. The idea of the radio check comes from there. That Gaia's dots tend to sit along the jet as seen from the radio core has been known [since 2017](https://arxiv.org/abs/1611.02632).
 - Another [study of the new data](https://arxiv.org/abs/2612.07042) looked at slow drifts of 3,113 such objects, not at the link with their brightness.
 - I found no earlier test visit by visit (last looked on 31 December 2026). If you know one, please open an issue.
 
@@ -41,12 +53,12 @@ So the result comes from the ones that flicker strongly. In the calm ones I see 
 - **A control that was not empty at first.** With the scan directions of the visits shuffled, the shift should be gone. In the second test the numbers were small (0.033 ± 0.025), but the directions still leaned towards the jets a little. The reason: this control swaps only visits of similar brightness. Those often lie close together in time and have nearly the same scan direction, so about 28 % of a real shift survives. That predicts 0.036, and 20 such shuffles give 0.038 on average. When all visits are swapped, it is 0.010 ± 0.004, of which 0.004 is expected.
 
 ## What this does not show
-- **It is an average.** For single black holes the shift is mostly not proven.
+- **It is mostly an average.** Eight single black holes stand on their own (see above). For most of the others the shift is not proven.
 - **Not all of them obey.** 18 of the 166 go the opposite way, 8 of the 56 in the first test. That is no more than chance gives.
-- **Some are probably matched to the wrong radio source**, because the list of jets gives only rough positions: about 9 of the 331 and about 98 of the 1,176. That can only weaken the result.
+- **94 were matched to the wrong radio source**, because the list of jets gives only rough positions: 7 of the 331 and 87 of the 1,176. The radio positions showed which. They are still in the numbers above, as the rules said; without them the shift along the jet is the same, 0.129 ± 0.020.
 - The Gaia list of flickering black holes seems to leave out objects with untidy dots. So the strongest movers may be missing here.
 - It does not say how far out the steady glow sits. The shift is a lower limit.
 
-Values for each object: [jets.csv](jets.csv) (first test), [jets_second.csv](jets_second.csv) (second test).
+Values for each object: [jets.csv](jets.csv) (first test), [jets_second.csv](jets_second.csv) (second test), [radio_check.csv](radio_check.csv) (predicted and measured offsets from the radio core).
 
-*Data: ESA/Gaia/DPAC (Gaia DR4); jet directions from [Plavin, Kovalev and Pushkarev 2022](https://arxiv.org/abs/2203.13750). 30 and 31 December 2026.*
+*Data: ESA/Gaia/DPAC (Gaia DR4); jet directions from [Plavin, Kovalev and Pushkarev 2022](https://arxiv.org/abs/2203.13750); radio positions from the [Radio Fundamental Catalog](https://doi.org/10.3847/1538-4365/ad8c36) (Petrov and Kovalev 2025, release rfc_2026d). 30 and 31 December 2026.*
