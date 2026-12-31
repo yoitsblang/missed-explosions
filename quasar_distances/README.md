@@ -68,6 +68,14 @@ In the 1970s to 1990s many quasars were found with a thin glass prism in front o
 
 "Proven" means: the new distance clearly beats the published one, and the hydrogen line is seen at the new place or a modern spectrum confirms it. "Likely" means only the first. I made this split at the end; it can only move names from proven to likely.
 
+## A fresh list checked: AllBRICQS, 28 of 28 right (30 December 2026)
+In October 2026 the [AllBRICQS survey](https://arxiv.org/abs/2610.34069) published its last 122 bright quasars and active galaxies of the southern sky. 55 of them have a redshift that this infrared test can reach (0.2 to 4.4). The rules were written down first, and the program searched all distances without using the published one.
+
+- **28 gave a clear answer, and all 28 agree** with the published redshift (typical difference 0.2 percent, largest 1.2 percent). They run from redshift 0.21 to 4.35.
+- **27 gave no clear answer.** That says nothing against them.
+
+So I found no mistake in this list. It is also a fair test of the method itself. All values: [allbricqs_check.csv](allbricqs_check.csv).
+
 ## Who knew it before
 
 - **Gaia and Quaia** (Storey-Fisher and others 2024) had roughly the right distance for nearly all of them. That is how the suspects were chosen. SIMBAD shows Gaia's automatic value for many, and it is right. New here is the proof with another telescope and another kind of light, and the list of which old values are wrong.
