@@ -1,0 +1,65 @@
+# One quasar seen twice, or two quasars?
+
+**11 close pairs of quasars flicker so alike that they are almost certainly one quasar seen twice. Two of them had been left undecided after other people took their spectra. One, J0131+3624, I found on no list of lenses I could search.**
+
+![Brightness of both dots over five years for three pairs](flicker.png)
+
+## The idea in plain words
+
+Sometimes two quasars stand almost on top of each other in the sky. There are two explanations. Either there really are two, or a galaxy in front bends the light and we see **one quasar twice**. Spectra often can't tell, because two quasars can look nearly the same.
+
+But quasars flicker, each in its own way. Two pictures of one quasar must flicker alike. For pairs this close (about one arcsecond) the detour of the light makes a difference of days or weeks, and the flicker takes months, so it has to match almost on the same day.
+
+ESA's Gaia satellite measured both dots of such pairs again and again from 2014 to 2020, and published it in December 2026.
+
+## Who was first
+
+- **Gaia's own team** (Galluccio and others 2026, [arXiv 2612.05683](https://arxiv.org/abs/2612.05683)) made these measurements and searched 2.6 million pairs for shared flicker with a delay.
+- **Varun Mathur** (December 2026, [Gaia DR4 Light Curves Tell Lensed Quasars From Look-Alike Pairs](https://www.alphaxiv.org/abs/2612.gaia-light-curves-lensed-quasars)) published the same test as mine before me, with more pairs and wider gaps. I found that paper only after my first results. J2244-0550, J1529-0348 and J0332-6608 flicker alike in that paper too.
+
+**What this page adds:** that paper says the test stops working below 1 arcsecond, because light of one dot leaks into the other. I measured the leak. A star doesn't flicker, so if a star next to a flickering quasar seems to flicker along, that is the leak. In 197 such pairs it is **typically under 1 percent, at every gap from 0.4 to 1.3 arcseconds**, with a scatter of about 3 percent that is mostly measuring error. That is far too little to make two different quasars look alike. So the test does work for close pairs, and that is where most of my results are.
+
+## Results
+
+| Pair | Gap (arcsec) | Likeness | Known before |
+|---|---|---|---|
+| J1529-0348 | 0.84 | 1.00 | candidate of the Gaia team |
+| J0346+2154 | 0.98 | 0.99 | two spectra, called a likely lens |
+| J0058+2524 | 0.82 | 0.97 | **undecided** (blended spectrum) |
+| J0943+3532 | 0.81 | 0.96 | candidate from pictures |
+| J2244-0550 | 1.02 | 0.95 | **undecided** (two nearly equal spectra) |
+| J0045-3937 | 1.12 | 0.95 | known lens |
+| J0332-6608 | 0.94 | 0.95 | known lens |
+| J2343+0435 | 1.23 | 0.94 | reported in 2019 |
+| J0232-2117 | 0.73 | 0.94 | known lens HE 0230-2130 |
+| J1806+2128 | 1.06 | 0.93 | candidate of the Gaia team |
+| **J0131+3624** | 1.25 | 0.93 | **nothing found** |
+
+Likeness 1 means the same flicker, 0 means nothing in common. Values can come out slightly off because the noise is taken out.
+
+**Four more are likely:** J0636-4638, J0146-6510 (undecided after spectra), J2035-2256 (nothing found) and J0116+4052 (known lens).
+
+**A hint of two real quasars:** J0909-0749 and J1449-2025, both undecided after spectra, and J0240-0208, J2259-7405 and J1732+0406. This side is weaker. Stars in the lens galaxy can brighten one image alone and spoil the likeness of a true lens.
+
+## Why I believe it
+
+- **The rules were written down before I opened the real pairs,** and the limits were set on pairs of stars and on quasars next to stars.
+- **Blind check.** A saved copy (2022) of the Cambridge database of lensed quasars has six of the pairs with a likeness over 0.9, and all six are real lenses. None of the 14 pairs that flickered independently is in it.
+- **Chance.** For every pair I made 20,000 pairs of different quasars with the same dates, errors and flicker, with the measured leak, and also with very slow drifts that look alike by accident. "Firm" means that fewer than 1 in 200 came out so alike, in the whole curve **and** in the steps from one date to the next. For most it is fewer than 1 in 1,000.
+- **Scan direction.** Gaia crosses an object in changing directions, and that can fake a flicker. I took this out and the likeness stayed. One pair (J0921+2938) failed this check and is not counted.
+
+## What it doesn't say
+
+- This is strong evidence, not proof. Proof is a picture of the galaxy in front, or two spectra that match in every detail.
+- **J0131+3624 is a candidate.** I looked in about ten papers, the 2022 copy of the Cambridge database and the lists named here. I could not search every database (SIMBAD and NED are closed to programs like mine). Pan-STARRS pictures show both dots, but are too coarse to show a galaxy between them.
+- 53 of the 74 pairs that flicker strongly enough stay open. That means "can't tell".
+- The leak was measured on stars next to quasars. I assume it is the same for two quasars.
+
+## The tables
+
+- **[pairs.csv](pairs.csv)**: all 74 pairs with positions, brightness, flicker, likeness, all chance values and the verdict.
+- **[leak.csv](leak.csv)**: the leak for each of the 197 quasar and star pairs.
+
+Data: ESA Gaia DR4 (tables grav_lens_component and grav_lens_observation), Pan-STARRS. Spectra by others: Lemon and others 2023 ([arXiv 2206.07714](https://arxiv.org/abs/2206.07714)), [arXiv 2501.08541](https://arxiv.org/abs/2501.08541). Picture candidates: He and others 2023 (A&A 672, A123).
+
+*Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
