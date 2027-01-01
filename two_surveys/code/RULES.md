@@ -987,3 +987,66 @@ is right in only about seven of ten of the hard ones. The objects that
 get two answers are not ordinary quasars, and an error rate measured on
 ordinary ones says little about them. The same warning applies to any
 quality flag that was tuned on ordinary objects.
+
+## Entry 17, 1 January 2027, 13:02 ET: the galaxy result finished, and the one mistake it found
+Entry 10's galaxy run finished on 30 December at 14:49 and was corrected at
+14:52 (the worthless control and the flagged SDSS entries). It was never
+published. Everything below is that run, checked again today from the saved
+pairs, plus one new test.
+
+**The numbers, reproduced today.** 856,705 galaxies measured by both surveys
+within 1 arcsecond and alone inside 3; clean on both sides 839,964; **2,260
+disagree by more than 1 per cent (0.27 per cent)**, against 0.35 per cent for
+the quasars.
+
+**The fingerprint, with the fair control (gal_fair.py, slide the whole ratio
+list so its crowding is kept).** Named swaps catch 1,443 of the 1,941 in
+span; 146 slid lists catch a median of 1,336 and at most 1,442, so none is as
+good as the real list. The blanket fraction still means nothing on its own
+(the galaxy ratios cover 66.5 per cent of their span), and the excess is only
+about a hundred pairs. **The excess is not spread out: it is three peaks.**
+
+| ratio | what it is | found | expected | |
+|---|---|---|---|---|
+| 1.7612 | [O II] 3727 read as H-alpha 6563 | **108** | 3.4 | 57 sigma |
+| 1.0121 | [O III] 4959 against 5007 | 36 | 10.2 | 8.1 sigma |
+| 1.3425 | [O II] against [O III] 5007 | 21 | 5.2 | 6.9 sigma |
+
+**The big one is one-sided.** In **108 of 108** it is DESI that gives the
+higher redshift, so DESI calls the line [O II] and SDSS calls it H-alpha. One
+of them is wrong in every one of these galaxies.
+
+**Which one.** The colour rule of entry 10 (written before any galaxy was
+pulled, unchanged) judged 56 of the 108: **54 for the DESI value, 2 for the
+SDSS value.** On all clean disagreements together it backs SDSS 394 to 160,
+so it is not a rule that simply likes DESI.
+
+**The attack, run today before the result was written anywhere (gal_oii_control.py).**
+A colour rule could simply be biased towards the higher of two redshifts that
+sit a factor 1.7608 apart. Measured on 40,000 agreeing galaxies whose
+redshift both surveys confirm, with a false answer planted at exactly that
+factor:
+- false answer BELOW the truth: the rule falls for it in **1.00 per cent**;
+- false answer ABOVE the truth: the rule falls for it in **27.28 per cent**.
+
+So the bias is real and it is large, and it points the wrong way for us.
+Even so it cannot produce what we see. If these galaxies were really at the
+SDSS value, the rule would have picked DESI about 27 per cent of the time,
+roughly 15 of 56, not 54. Working it out: P(54 of 56 for DESI) is 0.09 if the
+galaxies are really at the DESI value and 2.8 times 10 to the minus 28 if
+they are really at the SDSS value. **Odds of 10^26.5 to one for the DESI
+value.**
+
+**So: in 108 clean SDSS galaxy spectra, SDSS read the [O II] line as
+H-alpha and put the galaxy at the wrong distance. DESI has them right.**
+"Clean" means SDSS's own zWarning is 0, so nothing in the SDSS entry says
+anything is amiss. Table `gal_oii_halpha.csv`, 108 rows with both redshifts,
+the colour verdict and the two colours.
+
+**What this does not show.** The 52 pairs the colours could not judge are not
+counted either way. The other two peaks are not resolved this way: the
+[O III] 4959/5007 pairs shift the redshift by only 1.2 per cent, which the
+colours cannot see at all, so nothing is claimed about who is wrong there.
+Nothing here says how often SDSS makes this mistake overall, only that it
+made it in these 108 of 839,964 clean pairs; galaxies SDSS measured where
+DESI never looked are not in the count.
