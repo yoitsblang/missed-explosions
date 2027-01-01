@@ -31,6 +31,8 @@ NASA's space telescope SPHEREx has photographed the whole sky in 102 infrared co
 
 All of them are in [corrected_quasars.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/corrected_quasars.csv).
 
+**New, 1 January 2027:** I have now compared [the whole catalogue with the SDSS and DESI surveys](whole_catalogue/README.md), not only suspects. That gives 544 more corrections, a list of every difference, and new spectra for 21,561 of the 66,026 unproven candidates.
+
 **If you use Milliquas version 8:** [milliquas_update.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/milliquas_update.csv) is the short form for replacing the old values: name, position, old and new redshift, and what the new one rests on. It holds the 239 settled cases. WEE 34 and the 21 "probably wrong" ones are left out.
 
 ![Five examples](examples.jpg)
