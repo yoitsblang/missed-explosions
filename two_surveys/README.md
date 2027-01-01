@@ -700,6 +700,14 @@ Code: [code/gal.py](code/gal.py), [code/gal_fair.py](code/gal_fair.py),
 [code/gal_colour.py](code/gal_colour.py),
 [code/gal_oii_control.py](code/gal_oii_control.py).
 
+**This mistake is not a new idea.** A single emission line that could be
+[O II] or H-alpha is one of the oldest known traps in redshift work, with
+papers devoted to it since the Canada-France Redshift Survey in 1995 and the
+DEEP2 survey in 2007. What is new here is not the trap but the list: 108
+named SDSS entries it caught, each with its position, where SDSS's own
+warning flag says nothing is wrong, and each decided against SDSS by a
+measurement that is neither survey's redshift.
+
 **What it does not show.** The 52 pairs the colours could not judge are
 counted for neither side. The other two spikes are not settled: an [O III]
 4959-against-5007 mix-up moves the redshift by 1.2 per cent, which no colour
