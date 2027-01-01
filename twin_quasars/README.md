@@ -39,7 +39,7 @@ Likeness 1 means the same flicker, 0 means nothing in common. Values can come ou
 
 **Four more are likely:** J0636-4638, J0146-6510 (undecided after spectra), J2035-2256 (nothing found) and J0116+4052 (known lens).
 
-**A hint of two real quasars:** J0909-0749 and J1449-2025, both undecided after spectra, and J0240-0208, J2259-7405 and J1732+0406. This side is weaker. Stars in the lens galaxy can brighten one image alone and spoil the likeness of a true lens.
+**A hint of two real quasars:** J0909-0749 and J1449-2025, both undecided after spectra, and J0240-0208, J2259-7405 and J1732+0406. This side is weaker, but Hubble supports J1449-2025 (see below). Stars in the lens galaxy can brighten one image alone and spoil the likeness of a true lens.
 
 ## J0131+3624: the galaxy in between
 
@@ -56,6 +56,21 @@ The flicker said "one quasar". If that is right, a galaxy has to stand in front.
 **What doesn't fit neatly:** in the simplest lens the galaxy stands closer to the fainter dot. Here it stands near the middle, a little closer to the brighter one. A lopsided galaxy, a neighbour, or stars in it that brighten one image could do that. So could a small error in my star template.
 
 **What is missing:** a spectrum of each dot and the distance of the galaxy. Until then it is a strong candidate, not a proven lens. All numbers are in [galaxy.csv](galaxy.csv).
+
+## The Hubble exam
+
+After this page was public I found that the Hubble telescope had photographed many of these pairs, mostly in a program led by Cameron Lemon and one led by Yue Shen. So I wrote down what the pictures should show before I opened them. One quasar: a galaxy between the dots. Two quasars: none.
+
+![Hubble pictures of three pairs](hubble.png)
+
+- **J0943+3532, called one quasar: right.** Two dots, the galaxy between them and a glowing ring.
+- **J0346+2154, called one quasar: right.** A large galaxy lies between the dots. The 2023 paper looked for it in pictures from the ground and could not tell.
+- **J1449-2025, a hint of two quasars: it looks that way.** In 2023 it was left open. There is no neat galaxy in the middle. Each dot sits in its own disturbed galaxy, and a faint tail runs off to the side. Together with the separate flicker that points to **two feeding black holes in two galaxies that are colliding**, about 26,000 light-years apart (redshift 0.594, distance from the 2023 paper).
+- **J1732+0406, a hint of two quasars:** nothing between the dots. That fits, but proves little.
+- **J2244-0550 and J2343+0435, called one quasar: not settled.** Both show a little extra light in a fitting place, but less than my limit.
+- **What the flicker missed:** in J2122-1621 Hubble shows a galaxy between the dots, so it is probably a lens. The flicker could not tell (likeness 0.23).
+
+**An honest word about the method.** I wanted to decide by numbers alone. The first version failed its own test, because cosmic ray hits had slipped in among my comparison stars. The repaired version is still too coarse for most pictures. So the three pairs in the picture are judged by eye, where the light is plain to see. The people who took the pictures may well know all this already. I found no paper about it yet. All values are in [hubble.csv](hubble.csv).
 
 ## Why I believe it
 
@@ -75,8 +90,9 @@ The flicker said "one quasar". If that is right, a galaxy has to stand in front.
 
 - **[pairs.csv](pairs.csv)**: all 74 pairs with positions, brightness, flicker, likeness, all chance values and the verdict.
 - **[leak.csv](leak.csv)**: the leak for each of the 197 quasar and star pairs.
+- **[hubble.csv](hubble.csv)**: the Hubble exam, picture by picture.
 - **[galaxy.csv](galaxy.csv)**: the galaxy in front of J0131+3624, picture by picture, with the star-pair controls.
 
-Data: ESA Gaia DR4 (tables grav_lens_component and grav_lens_observation), Pan-STARRS, CFHT MegaCam pictures of the PAndAS survey (PI Alan McConnachie) from the Canadian Astronomy Data Centre. Spectra by others: Lemon and others 2023 ([arXiv 2206.07714](https://arxiv.org/abs/2206.07714)), [arXiv 2501.08541](https://arxiv.org/abs/2501.08541). Picture candidates: He and others 2023 (A&A 672, A123).
+Data: ESA Gaia DR4 (tables grav_lens_component and grav_lens_observation), Pan-STARRS, CFHT MegaCam pictures of the PAndAS survey (PI Alan McConnachie) from the Canadian Astronomy Data Centre, NASA/ESA Hubble pictures from MAST (programs 17308, 17455, 9744, 14254, 15320, 15652). Spectra by others: Lemon and others 2023 ([arXiv 2206.07714](https://arxiv.org/abs/2206.07714)), [arXiv 2501.08541](https://arxiv.org/abs/2501.08541). Picture candidates: He and others 2023 (A&A 672, A123).
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*

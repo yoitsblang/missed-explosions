@@ -1,0 +1,30 @@
+name,filter,flicker_likeness,flicker_verdict,known_before,misfit_two_dots,misfit_with_galaxy,pixels,share_of_third_light,star_pair_share,star_pair_scatter,number_test,seen_by_eye
+J0221+0555,F160W,0.85,open,picture candidate (He and others 2023),5301,1292,166,0.227,-0.002,0.078,too coarse,extended light between the dots
+J0221+0555,F814W,0.85,open,picture candidate (He and others 2023),5526,4024,1190,0.045,0.004,0.018,not seen,extended light between the dots
+J0246-0825,F814W,0.58,open,picture candidate (He and others 2023),120172,75275,3120,0.071,-0.050,0.717,too coarse,
+J0246-1845,F814W,0.95,open,known lens,7751,5344,1713,0.040,0.009,0.113,too coarse,extra light near the fainter dot
+J0259-1635,F160W,0.92,open,known lens (four images),16242,7429,210,0.231,0.009,0.042,too coarse,four images
+J0259-1635,F814W,0.92,open,known lens (four images),40676,25347,2367,0.093,-0.001,0.294,too coarse,four images
+J0346+2154,F160W,0.99,"one quasar, firm",likely lens (Lemon and others 2023; Krone-Martins and others 2019),7903,2135,230,0.202,0.021,0.042,too coarse,galaxy between the dots: lens
+J0530-3730,F160W,0.03,open,picture candidate (He and others 2023),2130,1473,84,0.125,0.074,0.135,too coarse,several images
+J0530-3730,F814W,0.03,open,picture candidate (He and others 2023),39114,32038,1022,0.095,0.030,0.033,too coarse,several images
+J0734+1914,F814W,0.54,open,picture candidate (He and others 2023),28438,12465,2416,0.076,0.016,0.044,too coarse,galaxy around the fainter dot
+J0818+0601,F160W,0.91,open,known lens,4556,2370,342,0.126,0.021,0.034,too coarse,galaxy near the fainter dot
+J0818+0601,F814W,0.91,open,known lens,5579,4316,2236,0.044,0.002,0.013,seen,galaxy near the fainter dot
+J0833-0721,F814W,0.34,open,picture candidate (He and others 2023),5502,4402,2476,0.041,-0.020,0.042,too coarse,
+J0943+3532,F814W,0.96,"one quasar, firm",picture candidate (He and others 2023),31188,6703,1070,0.350,0.037,0.063,too coarse,galaxy between the dots and a ring: lens
+J1008+1944,F814W,0.80,open,picture candidate (He and others 2023),9186,7350,2733,0.054,-0.005,0.069,too coarse,
+J1122+2326,F814W,-0.17,open,lens candidate of the Gaia team 2026,2744,2487,814,0.037,-0.003,0.031,too coarse,
+J1131-1231,F814W,0.76,open,,198845,135223,2344,0.108,0.005,0.262,too coarse,several images and a ring
+J1131-1231,F814W,0.80,open,,228391,153081,2614,0.113,-0.032,1.332,too coarse,several images and a ring
+J1226-0006,F814W,0.45,open,picture candidate (He and others 2023),70894,23880,2578,0.140,-0.034,0.337,too coarse,galaxy next to one dot
+J1251+2935,F160W,0.63,open,,2069,1004,42,0.398,0.283,0.458,too coarse,several images and a galaxy
+J1251+2935,F814W,0.63,open,,13597,12568,656,0.023,0.018,0.024,not seen,several images and a galaxy
+J1449-2025,F814W,-0.31,hint of two quasars,undecided after spectra (Lemon and others 2023),31877,20096,2350,0.343,0.001,0.092,too coarse,"no single galaxy; two disturbed galaxies, one around each dot, and a tail"
+J1732+0406,F814W,-0.29,hint of two quasars,,4539,3780,1028,0.062,0.005,0.158,too coarse,nothing between the dots; faint light around one dot
+J1913+5059,F814W,-0.07,open,picture candidate (He and others 2023),2703,2202,524,0.016,0.004,0.024,not seen,
+J2122-1621,F814W,0.23,open,,18798,8210,2418,0.057,-0.005,0.160,too coarse,galaxy between the dots: probably a lens
+J2213-2652,F814W,0.93,open,known lens,26024,15352,2783,0.033,-0.003,0.148,too coarse,galaxy between the dots
+J2244-0550,F160W,0.95,"one quasar, firm",undecided after spectra (Lemon and others 2023),3031,2161,252,0.023,0.020,0.040,too coarse,"faint extra light between the dots in both filters, below my limit"
+J2244-0550,F814W,0.95,"one quasar, firm",undecided after spectra (Lemon and others 2023),13639,11806,1760,0.011,-0.002,0.024,not seen,"faint extra light between the dots in both filters, below my limit"
+J2343+0435,F814W,0.94,"one quasar, firm",listed by Krone-Martins and others 2019,15621,10948,2532,0.052,0.011,0.038,too coarse,"extra light beside the second dot, below my limit"
