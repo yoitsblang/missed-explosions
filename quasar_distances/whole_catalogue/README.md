@@ -14,6 +14,7 @@ Milliquas version 8 is the largest hand-kept list of quasars, with 1,021,800 ent
 
 | File | What is in it | Rows |
 |---|---|---|
+| [milliquas_update_complete.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/whole_catalogue/milliquas_update_complete.csv) | **The short form to use:** all settled corrections from this check and the first one in a single table | 784 |
 | [corrections.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/whole_catalogue/corrections.csv) | Settled corrections: old and new redshift, every reading, and what the new one rests on. The column `in_first_table` marks the 107 already listed before | 651 |
 | [all_discrepancies.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/whole_catalogue/all_discrepancies.csv) | Every entry with a measured redshift where SDSS or DESI differs by more than 0.01, with a status | 12,886 |
 | [candidates_with_spectra.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/whole_catalogue/candidates_with_spectra.csv) | Entries without a measured redshift that now have a spectrum | 22,694 |
