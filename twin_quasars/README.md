@@ -1,6 +1,6 @@
 # One quasar seen twice, or two quasars?
 
-**11 close pairs of quasars flicker so alike that they are almost certainly one quasar seen twice. Two of them had been left undecided after other people took their spectra. One, J0131+3624, I found on no list of lenses I could search.**
+**11 close pairs of quasars flicker so alike that they are almost certainly one quasar seen twice. Two of them had been left undecided after other people took their spectra. One, J0131+3624, I found on no list of lenses I could search, and sharp old pictures show a red galaxy standing between its two dots.**
 
 ![Brightness of both dots over five years for three pairs](flicker.png)
 
@@ -41,6 +41,22 @@ Likeness 1 means the same flicker, 0 means nothing in common. Values can come ou
 
 **A hint of two real quasars:** J0909-0749 and J1449-2025, both undecided after spectra, and J0240-0208, J2259-7405 and J1732+0406. This side is weaker. Stars in the lens galaxy can brighten one image alone and spoil the likeness of a true lens.
 
+## J0131+3624: the galaxy in between
+
+The flicker said "one quasar". If that is right, a galaxy has to stand in front. So I looked for it, in public pictures that the Canada-France-Hawaii Telescope took in 2009 and 2010 for a survey of the Andromeda galaxy.
+
+![Top: near-infrared. Bottom: green. Right: what is left when the two dots are taken away](galaxy.png)
+
+- **Take the two dots away and a fuzzy red patch stays behind, right between them.** It gives about 7 percent of the near-infrared light, about magnitude 21.2. In green light I don't find it (under about 3 percent). Old, distant galaxies are red like that.
+- **It is in all five single near-infrared pictures I could use,** from two seasons nine months apart, always in the same place. A sixth could not be lined up.
+- **Made-up pairs don't show it.** I added two real stars from the same picture at the same distance and brightness and did the same. In the stacked picture that gives 0 within about 1 percent.
+- **A wrong gap or a slight blur doesn't explain it.** I let both vary freely. The misfit of the stacked picture falls from 508 to 266 with the galaxy, for about 300 pixels.
+- **The weight fits.** Gaia puts the quasar at redshift 2.37. To bend its light this far, a galaxy halfway needs roughly 100 billion suns inside the ring, a normal large galaxy.
+
+**What doesn't fit neatly:** in the simplest lens the galaxy stands closer to the fainter dot. Here it stands near the middle, a little closer to the brighter one. A lopsided galaxy, a neighbour, or stars in it that brighten one image could do that. So could a small error in my star template.
+
+**What is missing:** a spectrum of each dot and the distance of the galaxy. Until then it is a strong candidate, not a proven lens. All numbers are in [galaxy.csv](galaxy.csv).
+
 ## Why I believe it
 
 - **The rules were written down before I opened the real pairs,** and the limits were set on pairs of stars and on quasars next to stars.
@@ -51,7 +67,7 @@ Likeness 1 means the same flicker, 0 means nothing in common. Values can come ou
 ## What it doesn't say
 
 - This is strong evidence, not proof. Proof is a picture of the galaxy in front, or two spectra that match in every detail.
-- **J0131+3624 is a candidate.** I looked in about ten papers, the 2022 copy of the Cambridge database and the lists named here. I could not search every database (SIMBAD and NED are closed to programs like mine). Pan-STARRS pictures show both dots, but are too coarse to show a galaxy between them.
+- **J0131+3624 may be known to somebody.** I looked in more than ten papers, the 2022 copy of the Cambridge database and the lists named here. I could not search every database (SIMBAD and NED are closed to programs like mine), and I could not read the full table of 364 confirmed lenses of the GraL team ([arXiv 2603.12810](https://arxiv.org/abs/2603.12810)). If you know it from there, please tell me.
 - 53 of the 74 pairs that flicker strongly enough stay open. That means "can't tell".
 - The leak was measured on stars next to quasars. I assume it is the same for two quasars.
 
@@ -59,7 +75,8 @@ Likeness 1 means the same flicker, 0 means nothing in common. Values can come ou
 
 - **[pairs.csv](pairs.csv)**: all 74 pairs with positions, brightness, flicker, likeness, all chance values and the verdict.
 - **[leak.csv](leak.csv)**: the leak for each of the 197 quasar and star pairs.
+- **[galaxy.csv](galaxy.csv)**: the galaxy in front of J0131+3624, picture by picture, with the star-pair controls.
 
-Data: ESA Gaia DR4 (tables grav_lens_component and grav_lens_observation), Pan-STARRS. Spectra by others: Lemon and others 2023 ([arXiv 2206.07714](https://arxiv.org/abs/2206.07714)), [arXiv 2501.08541](https://arxiv.org/abs/2501.08541). Picture candidates: He and others 2023 (A&A 672, A123).
+Data: ESA Gaia DR4 (tables grav_lens_component and grav_lens_observation), Pan-STARRS, CFHT MegaCam pictures of the PAndAS survey (PI Alan McConnachie) from the Canadian Astronomy Data Centre. Spectra by others: Lemon and others 2023 ([arXiv 2206.07714](https://arxiv.org/abs/2206.07714)), [arXiv 2501.08541](https://arxiv.org/abs/2501.08541). Picture candidates: He and others 2023 (A&A 672, A123).
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
