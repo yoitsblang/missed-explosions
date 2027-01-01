@@ -31,6 +31,8 @@ NASA's space telescope SPHEREx has photographed the whole sky in 102 infrared co
 
 All of them are in [corrected_quasars.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/corrected_quasars.csv).
 
+**If you use Milliquas version 8:** [milliquas_update.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/milliquas_update.csv) is the short form for replacing the old values: name, position, old and new redshift, and what the new one rests on. It holds the 239 settled cases. WEE 34 and the 21 "probably wrong" ones are left out.
+
 ![Five examples](examples.jpg)
 
 *Five examples. Blue: the light in SPHEREx. Grey dashes: where the lines should be if the published distance were right. Orange: where they should be at the new distance.*
