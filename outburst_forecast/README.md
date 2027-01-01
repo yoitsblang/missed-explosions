@@ -22,7 +22,7 @@ I let the same program forecast 57 past dates (2022 to 2026), each time only wit
 
 ## The forecast
 
-**[forecast_2026-12-27.csv](forecast_2026-12-27.csv)**. The columns that matter: `p_14d` and `p_30d`, the chances; `rate_only_14d` and `rate_only_30d`, what the average rate alone would say (the opponent); `limit_mag`, how bright the new light must be to count.
+**[forecast_2026-12-27.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/outburst_forecast/forecast_2026-12-27.csv)**. The columns that matter: `p_14d` and `p_30d`, the chances; `rate_only_14d` and `rate_only_30d`, what the average rate alone would say (the opponent); `limit_mag`, how bright the new light must be to count.
 
 If all goes as forecast, about **498 of the 1,412** stars start an outburst within 30 days. Because of weather and the Sun, ZTF will probably watch only 300 to 800 of them well enough to tell.
 

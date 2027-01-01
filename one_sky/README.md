@@ -26,7 +26,7 @@ So here is a test where every single brightness comes from **one telescope that 
 
 - Because I had promised myself an answer either way, in rules written before the first look. The record with every change and time is in [RULES.md](RULES.md).
 - Because it shows what is missing. The 167 supernovae with a well-known date and a measured galaxy scatter by only 0.18 magnitudes. The 132 that Gaia saw on two nights only, with no date from anyone else, scatter by 0.54. With good dates for all of them, or a few hundred more, this method can settle the largest claim.
-- Because the table may help others: [one_sky.csv](one_sky.csv) has 416 type Ia supernovae with Gaia DR4 brightness, date, colour, redshift and how much each one is too bright or too faint.
+- Because the table may help others: [one_sky.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/one_sky/one_sky.csv) has 416 type Ia supernovae with Gaia DR4 brightness, date, colour, redshift and how much each one is too bright or too faint.
 
 ## How it was done
 
@@ -34,7 +34,7 @@ So here is a test where every single brightness comes from **one telescope that 
 2. Brightness, speed and colour with the standard model SALT3. The date of the peak came from public ZTF alerts, the Pantheon+ table or the Open Supernova Catalog where they had it. The brightness is always Gaia's.
 3. Distances from measured galaxies where possible (NED, DESI, SDSS).
 4. All choices were made while the directions were hidden. I hid fake leans in shuffled skies 900 times: the program gave them back within 2 per cent, with honest errors.
-5. One look at the real sky. All numbers it printed: [result.txt](result.txt). [Programs](code/).
+5. One look at the real sky. All numbers it printed: [result.txt](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/one_sky/result.txt). [Programs](code/).
 
 ## What went wrong on the way
 

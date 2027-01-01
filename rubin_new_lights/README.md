@@ -12,7 +12,7 @@ All 37 were in the public files of the register the same evening. They are **pro
 
 ## The list
 
-[rubin_new_lights.csv](rubin_new_lights.csv): name, Rubin number, place, first and brightest measurement, how often it was seen, and what was at that spot before.
+[rubin_new_lights.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/rubin_new_lights/rubin_new_lights.csv): name, Rubin number, place, first and brightest measurement, how often it was seen, and what was at that spot before.
 
 - **31 from 19 to 27 December.** All but one were seen only two to four times. That is thin, and some may turn out to be something else.
 - **9 of 29 December** (AT 2026asre to asrm). Four of them have nothing at all at their place in Rubin's older picture.

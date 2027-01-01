@@ -36,7 +36,7 @@ I played the finished recipe through the past, every 30 days from 19 August 2022
 
 ## The forecast
 
-**[forecast_2026-12-27b.csv](forecast_2026-12-27b.csv)**. If all goes as forecast, about **249 of the 1,112** stars start an outburst within 14 days and about **409** within 30 days. ZTF will probably watch about 420 of them well enough for the 30-day score, and about 150 of those should flare up.
+**[forecast_2026-12-27b.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/outburst_forecast/forecast_2026-12-27b.csv)**. If all goes as forecast, about **249 of the 1,112** stars start an outburst within 14 days and about **409** within 30 days. ZTF will probably watch about 420 of them well enough for the 30-day score, and about 150 of those should flare up.
 
 Some bright ones that amateurs can check:
 

@@ -64,7 +64,7 @@ A galaxy like ours makes one or two supernovae in a hundred years. Sometimes two
 | [SN 2021do](https://www.wis-tns.org/object/2021do) | Ic | [SN 2021hpr](https://www.wis-tns.org/object/2021hpr) | Ia | 90 | 77.5″ | NGC 3147 | G. Masi, Virtual Telescope 2021 |
 | [SN 2025dzq](https://www.wis-tns.org/object/2025dzq) | II | [SN 2025nxd](https://www.wis-tns.org/object/2025nxd) | Ia | 96 | 26.2″ | UGC 2104 | none found |
 
-NGC 5605 counts three times: it had three supernovae in eight days (AstroNote 2022-5). As tables: [both_types_known.csv](both_types_known.csv) and [second_one_never_typed.csv](second_one_never_typed.csv), 26 more pairs in which at least one light has no type (10 of them well measured).
+NGC 5605 counts three times: it had three supernovae in eight days (AstroNote 2022-5). As tables: [both_types_known.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_at_once/both_types_known.csv) and [second_one_never_typed.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_at_once/second_one_never_typed.csv), 26 more pairs in which at least one light has no type (10 of them well measured).
 
 ## How it was done
 

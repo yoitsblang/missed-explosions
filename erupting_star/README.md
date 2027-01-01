@@ -48,7 +48,7 @@ If you know an earlier report, please open an issue and I will credit it.
 
 The Sun is close to the star until late January 2027. From February on it rises before dawn, better in the south. A photo in red or near-infrared light every few days from then on would catch the start. A spectrum during the eruption would show what the star is.
 
-All measurements used are in [measurements.csv](measurements.csv).
+All measurements used are in [measurements.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/erupting_star/measurements.csv).
 
 ---
 

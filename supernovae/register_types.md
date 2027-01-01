@@ -16,7 +16,7 @@ But the Gaia satellite had looked at many of them while they shone, and each tim
 
 On 28 December 2026 I sent 127 of these types to the register, with Brandon Lang as the reporter, and the register accepted all of them: 91 type Ia and 36 type II. Those entries changed their name from "AT" to "SN". The report says how the type was found and that an AI did the work. **The discoverers stay the discoverers.** Only the type is new.
 
-Not sent: every type Ib or Ic, everything with a doubt, everything that already had a type in the register, and 15 more that I held back after looking at them one by one. The column `official_type_reported` in the [table](register_types.csv) shows which ones went in.
+Not sent: every type Ib or Ic, everything with a doubt, everything that already had a type in the register, and 15 more that I held back after looking at them one by one. The column `official_type_reported` in the [table](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/register_types.csv) shows which ones went in.
 
 ## Does it hold up?
 
@@ -37,7 +37,7 @@ Not sent: every type Ib or Ic, everything with a doubt, everything that already 
 - Three type Ia look too faint for their type (2018gfd, 2019cch, 2016ggt). They stay in the list with a mark.
 - 19 answers lie within 1.5 arcseconds of a galaxy's centre, where an [earlier test](types.md) showed that the program can be fooled. 5 have a redshift below 0.004, three of them are known novae. In 2 the galaxy disagrees. All left out, by rules I had written before the run.
 
-All 33 that I took out are at the end of the [table](register_types.csv), each with the reason.
+All 33 that I took out are at the end of the [table](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/register_types.csv), each with the reason.
 
 ## What is new, and what is not
 
@@ -56,7 +56,7 @@ All 33 that I took out are at the end of the [table](register_types.csv), each w
 
 A. Delgado (166), J. Tonry (34), Deepnil Ray (23), K. C. Chambers (11), K. Z. Stanek (9), Noel McDermott (4), Stuart Parker (4), Simonluca Landi (3), David Young (3), M. Kasliwal (2), R. Gagliano (2), N. Castro (2) and others. The name is the first one in the register's list of reporters; the surveys behind them are mostly Gaia, ATLAS, ASAS-SN, Pan-STARRS and MASTER.
 
-The rules, the program and all checks: [code_types](code_types) (T3_rules.md). More columns: [register_types.csv](register_types.csv). Spectra: ESA/Gaia/DPAC, Gaia DR4. Galaxy distances: NED. Dust: Schlafly and Finkbeiner 2011 through IRSA.
+The rules, the program and all checks: [code_types](code_types) (T3_rules.md). More columns: [register_types.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/register_types.csv). Spectra: ESA/Gaia/DPAC, Gaia DR4. Galaxy distances: NED. Dust: Schlafly and Finkbeiner 2011 through IRSA.
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*
 

@@ -12,7 +12,7 @@ The Gaia satellite passed over these stars dozens of times between 2014 and 2020
 | **Nova Sagittarii 2015** (V5668 Sgr) | 4048328906465571328 | **65 to 67** | 263 ± 3 mas, 2019 | 67, from Hubble's size in July 2017 ([Takeda and others 2022](https://arxiv.org/abs/2201.04179)) |
 | **Nova Centauri 2013** (V1369 Cen) | 5870613848610810880 | **about 90 to 130**, depending on the shape | 447 ± 4 mas, middle of 2018 | I found no published picture of this debris |
 
-All sizes: [sizes.csv](sizes.csv).
+All sizes: [sizes.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/nova_debris/sizes.csv).
 
 > **Corrected on 31 December 2026.** Until today this page said that the earliest size of Nova Delphini was a fifth larger than the line (65 mas). A good part of that was my own mistake. Each size comes from many visits put together, and I had fitted one fixed ring to them although the ring kept growing in between. For the first group that is 16 months. I then built artificial rings with a known size of about 56 mas and measured them in the same way. The old method was off by 7 to 11 mas, nearly always too large. The new one, which lets the ring grow inside each group, was off by at most 4. All sizes on this page have been measured again this way. The growth per year in the table had already been fitted with a growing ring and does not change.
 >
@@ -38,7 +38,7 @@ These are 5 to 12 times fainter than Nova Delphini. I found no published picture
 | **V5592 Sagittarii**, July 2012 | 4052263504534995072 | **19.4 ± 0.5** mas | 3.8 / 1.8 | 2011.4 ± 0.4 (2012.5) |
 | **V2659 Cygni**, March 2014 | 1861652994654889856 | about 14, if it grows evenly | 6.0 / 2.3 | 2011.4 ± 1.8 (2014.2) |
 
-Sizes: [sizes_faint.csv](sizes_faint.csv).
+Sizes: [sizes_faint.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/nova_debris/sizes_faint.csv).
 
 - **Ordinary stars do not do this.** 26 normal stars, 18 of them from the same three fields, fit as plain points (misfit 1.3 to 2.3). A cloud improves that by 0.17 at most. In the three novae it improves it by 1.9 to 4.4.
 - **They are round, not double stars.** A second star would show along one direction only.

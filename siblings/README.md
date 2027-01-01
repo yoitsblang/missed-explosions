@@ -63,7 +63,7 @@ A light with the name AT is not proven to be a supernova.
 | ZTF19aavnzpv | 11:16:11.62 +71:26:49.0 | 2019-06 | 19.6 | [AT 2025aceu](https://www.wis-tns.org/object/2025aceu) | 2025-10 | 5″ |
 | ZTF23aagwfum | 22:26:44.37 +17:19:19.3 | 2023-04 | 20.0 | [AT 2019ubu](https://www.wis-tns.org/object/2019ubu) | 2019-11 | 7″ (34,000 ly) |
 
-Everything is in [families.csv](families.csv), also the galaxy names, distances and the true brightness where a redshift is known. The redshifts come from NED. "About" means that the redshift is estimated from colours and not measured from a spectrum.
+Everything is in [families.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/siblings/families.csv), also the galaxy names, distances and the true brightness where a redshift is known. The redshifts come from NED. "About" means that the redshift is estimated from colours and not measured from a spectrum.
 
 - **Three were on none of my lists before.** ZTF22abyotcf (December 2022, magnitude 18.4), ZTF19aavnzpv (June 2019, 19.6) and ZTF23aagwfum (April 2023, 20.0) had not passed my first search. A registered neighbour made me look again. I measured all three on ZTF's own photos: the light is there, about half an arcsecond or less from the place of the alerts, and it fades over the following months.
 - **S104 is a pair of galaxies, not one.** VII Zw 285 and its small neighbour 2MASX J09363187+5924184 pull at each other, 25″ (about 66,000 light-years) apart. S104 went off in the big one in 2015, SN 2020axk (type Ia) and AT 2024dtt in the small one. Strictly, only those two share a galaxy.

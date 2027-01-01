@@ -28,4 +28,4 @@
 
 A radio source (NVSS J183157-072119, 4.6 mJy) lies 13″ away. It was there before the explosion.
 
-The numbers behind the plot are in [light_curve.csv](light_curve.csv).
+The numbers behind the plot are in [light_curve.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/nova-scuti-2013-14/light_curve.csv).

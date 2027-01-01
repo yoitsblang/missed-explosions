@@ -22,7 +22,7 @@ What the data do show: the beat of 35.85 minutes is there in every year, at the 
 
 What they do not show: that it is speeding up. I also fitted all nine years together. **That was not part of the exam and does not count as one.** It gives 0.61 ± 0.32 times the predicted curve, which is 1.9 errors away from a steady clock and 1.2 away from the prediction. It leans towards speeding up, no more.
 
-The forecast for 2030 in [forecast.csv](forecast.csv) stays as it is.
+The forecast for 2030 in [forecast.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/speeding_star/forecast.csv) stays as it is.
 
 Data: ASAS-SN Sky Patrol (Shappee and others 2014, Kochanek and others 2017, Hart and others 2023).
 

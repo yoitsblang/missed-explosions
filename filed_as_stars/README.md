@@ -67,9 +67,9 @@ If one of these is on a list I did not check, please open an issue. Corrections 
 
 | File | What is in it |
 |---|---|
-| [list.csv](list.csv) | the 82 events: place, date, brightness, galaxy, the name and period it has as a "star" |
-| [light_curves.csv](light_curves.csv) | the public ZTF measurements, 2018 to early 2021 |
-| [not_in_the_list.csv](not_in_the_list.csv) | 437 that dropped out, and why |
+| [list.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/filed_as_stars/list.csv) | the 82 events: place, date, brightness, galaxy, the name and period it has as a "star" |
+| [light_curves.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/filed_as_stars/light_curves.csv) | the public ZTF measurements, 2018 to early 2021 |
+| [not_in_the_list.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/filed_as_stars/not_in_the_list.csv) | 437 that dropped out, and why |
 
 | Name | Filed as | Place (J2000) | Brightest about | Explosion alone, brightest | From the centre | True brightness |
 |---|---|---|---|---|---|---|

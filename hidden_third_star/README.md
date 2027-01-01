@@ -30,7 +30,7 @@ So it would be a small orange or red star. And because we see its path from the 
 
 ## The forecast, fixed now
 
-[forecast.csv](forecast.csv) lists **all 401 eclipses from 1 January 2027 to the end of 2032**. It was made on 28 December 2026; the date of the commit is the proof. **It will not be changed.** Results go into new files. A small mistake in my TESS times (seconds, not minutes) is explained in [corrections.md](corrections.md).
+[forecast.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_third_star/forecast.csv) lists **all 401 eclipses from 1 January 2027 to the end of 2032**. It was made on 28 December 2026; the date of the commit is the proof. **It will not be changed.** Results go into new files. A small mistake in my TESS times (seconds, not minutes) is explained in [corrections.md](corrections.md).
 
 "Straight clock" means: middle of main eclipse = BJD(TDB) 2459985.54294 + 10.935715 × round.
 
@@ -51,7 +51,7 @@ For the next ones, middle of the main eclipse, time at the Earth: 6 July 2027 14
 ## What speaks against it, and what is open
 
 - **The two columns do not agree well.** The satellites alone predict that the eclipses of 1903 came 4.0 ± 1.2 hours early, the plates say 8.0 ± 0.6. Same direction, but about three errors apart. Adding the old data makes the joint fit only a little worse (chi-square + 5.7 for 5 more points), so one third star still works. But a further, slower change is possible.
-- **Single plates are weak.** Their usual scatter is 0.08 mag. One plate of 1931 is dark at the wrong time (0.25 mag, some neighbours are darker there too), and one of 1938 is almost normal where it should be dark. Only all plates together carry weight. All of them are in [plates.csv](plates.csv), the normal ones too.
+- **Single plates are weak.** Their usual scatter is 0.08 mag. One plate of 1931 is dark at the wrong time (0.25 mag, some neighbours are darker there too), and one of 1938 is almost normal where it should be dark. Only all plates together carry weight. All of them are in [plates.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_third_star/plates.csv), the normal ones too.
 - Two stars of similar brightness stand 38 and 65 arcseconds away. On some plates their light may run into this one. TESS pixels are 21 arcseconds wide; Ryan (below) checked in the pixels that the eclipse comes from this star.
 - The third star itself has not been seen. Its weight rests on an assumed weight of the pair.
 - That Gaia's bent path and the satellite timing agree is weaker proof than it looks. In a later check on five other stars, the path of a *wrong* star could be fitted just as well. The weight rests on the timing, the old plates and the exam below.
@@ -65,7 +65,7 @@ For the next ones, middle of the main eclipse, time at the Earth: 6 July 2027 14
 
 ## Files
 
-[eclipse_times.csv](eclipse_times.csv) (the 21 TESS eclipses), [plates.csv](plates.csv) (every usable plate within 12 hours of a calculated eclipse), [forecast.csv](forecast.csv), [code](code).
+[eclipse_times.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_third_star/eclipse_times.csv) (the 21 TESS eclipses), [plates.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_third_star/plates.csv) (every usable plate within 12 hours of a calculated eclipse), [forecast.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_third_star/forecast.csv), [code](code).
 
 ## Sources
 

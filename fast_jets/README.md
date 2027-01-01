@@ -65,6 +65,6 @@ I had written down a forecast: one to four more wrong distances among the 81 fas
 
 ## Data and credit
 
-Speeds: [Lister and others 2021](https://arxiv.org/abs/2108.13358), MOJAVE XVIII. Light: Sloan Digital Sky Survey DR20, DESI Data Release 1 through NOIRLab's SPARCL, SPHEREx (NASA/JPL-Caltech), Gaia DR3 (ESA). Photos: DESI Legacy Imaging Surveys. Old redshifts: NED. The list is in [jets.csv](jets.csv), the rules, forecasts and failed tests in the order they were written in [RULES.md](RULES.md), the code in [code](code).
+Speeds: [Lister and others 2021](https://arxiv.org/abs/2108.13358), MOJAVE XVIII. Light: Sloan Digital Sky Survey DR20, DESI Data Release 1 through NOIRLab's SPARCL, SPHEREx (NASA/JPL-Caltech), Gaia DR3 (ESA). Photos: DESI Legacy Imaging Surveys. Old redshifts: NED. The list is in [jets.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/fast_jets/jets.csv), the rules, forecasts and failed tests in the order they were written in [RULES.md](RULES.md), the code in [code](code).
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*

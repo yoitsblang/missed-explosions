@@ -4,7 +4,7 @@ A supernova is the explosion of a whole star, bright enough to see from other ga
 
 There are two lists. 123 events sit on the larger galaxies of the 2MASS catalogue (S1 to S127, S216 and S217), and 88 on smaller or fainter galaxies (S128 to S215).
 
-**[Both lists, with places and dates](LIST.md)** · as table files: [large galaxies](list.csv), [small galaxies](small_galaxies.csv), [photos by a second telescope](chance_photos.csv) · every single visit: [large](light_curves.csv), [small](small_galaxies_light_curves.csv)
+**[Both lists, with places and dates](LIST.md)** · as table files: [large galaxies](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/list.csv), [small galaxies](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/small_galaxies.csv), [photos by a second telescope](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/chance_photos.csv) · every single visit: [large](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/light_curves.csv), [small](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/small_galaxies_light_curves.csv)
 
 First 47 events: 25 December 2026, early morning. The rest were added later the same day, after every candidate had been compared with the full public list of the Transient Name Server (the official register, 217,852 objects, its file of 25 December 2026, 00:00 UT) and with everything reported there up to 13:00 that day (New York time), except the hour from 00:00 to 01:00 UT, whose file was not available.
 
@@ -37,7 +37,7 @@ Each row of three: during the event, another year, the difference. Pictures are 
 - **Not clear:** S17 (2015-08-18, in a long gap between two Gaia visits); S31 (2017-06-19, before Gaia saw it); S54 (2016-12-31, Gaia had it at G 20.1); S77 (2015-09-12, Gaia had it at G 22.2); S81 (2016-08-28, in a long gap between two Gaia visits); S96 (2016-06-07, Gaia had it at G 21.1); S144 (2016-08-26, Gaia had it at G 21.2); S159 (2018-07-17, Gaia had it at G 20.4); S169 (2015-11-05, Gaia had it at G 21.7); S181 (2016-09-25, Gaia had it at G 21.7); S192 (2016-02-06, Gaia had it at G 21.6); S198 (2015-11-08, in a long gap between two Gaia visits). There the bright core of the galaxy does not subtract cleanly, or the light was already very faint.
 - **How often this fools itself:** the same steps with two photos that were both taken outside the event gave 0 false points in 32 tries.
 
-A point counts as seen when it stands out by more than 8 times the noise, lies within 0.5″ of Gaia's place in both directions, at least 8 stars line the two photos up, and there is no dark spot right beside it (that would mean the core moved or blurred between the two photos). S2 and S59 are judged by eye: the point is plain to see, but only 6 and 7 stars line their photos up. All measurements: [chance_photos.csv](chance_photos.csv).
+A point counts as seen when it stands out by more than 8 times the noise, lies within 0.5″ of Gaia's place in both directions, at least 8 stars line the two photos up, and there is no dark spot right beside it (that would mean the core moved or blurred between the two photos). S2 and S59 are judged by eye: the point is plain to see, but only 6 and 7 stars line their photos up. All measurements: [chance_photos.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/chance_photos.csv).
 
 ## Missing light: 6 explosions frozen into a master picture
 
@@ -52,7 +52,7 @@ S60, S168, S206, S209, S216 and S217 have such a hole. Every one of the 2,950 de
 - **Two got in this way: S216 and S217.** I had put them aside as too faint to be sure. Then I ran the same test on 19 such leftovers from those months, and three have a clear hole; of 20 leftovers from earlier years, none has. Two of the three sit on a galaxy and are now in the list. The third (Gaia DR4 2456989784605136512) is a lone blue point that was there before, with no galaxy to be seen: it may be a flaring star or a quasar, so it stays out.
 - **Not counted: S173.** It has 10 negative detections, but all within a few days of October 2024, and its master picture shows no extra light.
 
-Numbers: [frozen_light.csv](frozen_light.csv).
+Numbers: [frozen_light.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/frozen_light.csv).
 
 
 ## The special one: S190 hardly faded for a year
@@ -124,7 +124,7 @@ Red circles mark the place. Pictures are 79″ wide, from surveys taken at other
 - **An older star at the spot.** Pan-STARRS pictures north of -30° were searched for a star that had always been there. Three candidates fell out.
 - **Glow in the infrared.** Explosions in dusty places can heat the dust, which then glows for years. Of the 54 galaxies that the NEOWISE satellite measured well enough, 5 got brighter in both infrared colours in the two years after the explosion: S34, S49, S73, S89 and S101. The same test at three made-up dates per galaxy gave 0 hits in 163 tries. In S89 the infrared was already bright and fading before Gaia saw the flash, so there something started earlier. The other four rise after it, stay up for two to three years and go back down. That is what a supernova running into thick gas and dust does, and also what a star torn apart by a black hole does; S101 is 5.6″ from its galaxy's centre, which speaks for the supernova there.
 
-**Gaia already had a hunch about many of them.** Gaia DR4 comes with the results of an automatic classifier, a program that sorts all variable sources. It gives 64 of these 123 the label "SN"; the other 59 have no label. None is labelled as anything else. An older version of that classifier already gave 55 of them the label "SN" in Gaia DR3, public since June 2022. So for those the kind of object has been in a public table for up to four years, as one line among millions, without a report, a name or a galaxy. What is added here is the check of each one, its galaxy, and the comparison with what was announced. The labels are in the columns `gaia_automatic_label` and `gaia_dr3_label_2022` of [list.csv](list.csv).
+**Gaia already had a hunch about many of them.** Gaia DR4 comes with the results of an automatic classifier, a program that sorts all variable sources. It gives 64 of these 123 the label "SN"; the other 59 have no label. None is labelled as anything else. An older version of that classifier already gave 55 of them the label "SN" in Gaia DR3, public since June 2022. So for those the kind of object has been in a public table for up to four years, as one line among millions, without a report, a name or a galaxy. What is added here is the check of each one, its galaxy, and the comparison with what was announced. The labels are in the columns `gaia_automatic_label` and `gaia_dr3_label_2022` of [list.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/list.csv).
 
 ## The four looked at hardest
 

@@ -82,11 +82,11 @@ Data: [Sloan Digital Sky Survey](https://www.sdss.org), public releases 17 and 2
 
 ## Files
 
-- [height_profile.csv](height_profile.csv): the violet light at each height, five storm passages
-- [twilight_control.csv](twilight_control.csv): all exposures at dusk and dawn, quiet and stormy
-- [bands.csv](bands.csv) and [bands.png](bands.png): the shape of the nitrogen bands in the storm, measured (black) and calculated (red)
-- [lamps_per_year.csv](lamps_per_year.csv): the street lamps
-- [sky_lines.csv](sky_lines.csv): 13 lines and 6 pieces of background for all 8,276 observations, free for anyone to use
+- [height_profile.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/thrown_away_sky/height_profile.csv): the violet light at each height, five storm passages
+- [twilight_control.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/thrown_away_sky/twilight_control.csv): all exposures at dusk and dawn, quiet and stormy
+- [bands.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/thrown_away_sky/bands.csv) and [bands.png](bands.png): the shape of the nitrogen bands in the storm, measured (black) and calculated (red)
+- [lamps_per_year.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/thrown_away_sky/lamps_per_year.csv): the street lamps
+- [sky_lines.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/thrown_away_sky/sky_lines.csv): 13 lines and 6 pieces of background for all 8,276 observations, free for anyone to use
 - [code](code): the programs
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*

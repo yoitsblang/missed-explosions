@@ -29,7 +29,7 @@ NASA's space telescope SPHEREx has photographed the whole sky in 102 infrared co
 | Q 0141-4155B | 1.34 | **0.29** | 8.9 | **3.3** | Drinkwater 1987, thesis |
 | Q 0041-4024 | 2.14 | **0.49** | 10.4 | **5.0** | Iovino, Clowes, Shaver 1996 |
 
-All of them are in [corrected_quasars.csv](corrected_quasars.csv).
+All of them are in [corrected_quasars.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/corrected_quasars.csv).
 
 ![Five examples](examples.jpg)
 
@@ -74,7 +74,7 @@ In October 2026 the [AllBRICQS survey](https://arxiv.org/abs/2610.34069) publish
 - **28 gave a clear answer, and all 28 agree** with the published redshift (typical difference 0.2 percent, largest 1.2 percent). They run from redshift 0.21 to 4.35.
 - **27 gave no clear answer.** That says nothing against them.
 
-So I found no mistake in this list. It is also a fair test of the method itself. All values: [allbricqs_check.csv](allbricqs_check.csv).
+So I found no mistake in this list. It is also a fair test of the method itself. All values: [allbricqs_check.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/allbricqs_check.csv).
 
 ## Who knew it before
 
@@ -93,7 +93,7 @@ So I found no mistake in this list. It is also a fair test of the method itself.
 
 ## What this does not say
 
-- 158 suspects stay open, because SPHEREx does not see their lines well enough. For 44 of these, Sloan or DESI already has a spectrum that speaks against the published value. For 200 suspects the published value is the right one and the rough one was wrong. Both groups are in [other_suspects.csv](other_suspects.csv).
+- 158 suspects stay open, because SPHEREx does not see their lines well enough. For 44 of these, Sloan or DESI already has a spectrum that speaks against the published value. For 200 suspects the published value is the right one and the rough one was wrong. Both groups are in [other_suspects.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/other_suspects.csv).
 - The new values are good to about one percent. For exact work a normal spectrum is still needed.
 - "Distance" here means the redshift. The billions of years follow from it with the usual model of the universe (H0 = 70, 30 percent matter).
 - The published values are those of Milliquas version 8 in VizieR. A newer private version may have changed some.
@@ -102,7 +102,7 @@ So I found no mistake in this list. It is also a fair test of the method itself.
 
 ## Files
 
-- [corrected_quasars.csv](corrected_quasars.csv), [fair_sample.csv](fair_sample.csv), [other_suspects.csv](other_suspects.csv)
+- [corrected_quasars.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/corrected_quasars.csv), [fair_sample.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/fair_sample.csv), [other_suspects.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_distances/other_suspects.csv)
 - [code](code/): the programs, and [the rules and the log](code/RULES.md)
 
 ## Data and thanks

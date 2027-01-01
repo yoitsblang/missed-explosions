@@ -63,7 +63,7 @@ The spot is not new to every catalogue. Gaia's own computer put it on its lists 
 
 Light curve and spectra: Gaia Data Release 4 (epoch photometry and epoch spectra, visits with at least 5 good chips). Photos: Dark Energy Camera, NOIRLab archive. SkyMapper Southern Survey DR4. Infrared: NEOWISE single exposures, IRSA. Lists checked for an earlier report: the Transient Name Server (217,852 entries, file of 25 December 2026) and the Open Supernova Catalog, nothing within 15 arcminutes at any date; CBAT, OGLE, MASTER, Rochester 2013 to 2018, and published tables of tidal disruptions and infrared outbursts, no match.
 
-Files: [visits.csv](visits.csv), [infrared.csv](infrared.csv), scripts in [code](code).
+Files: [visits.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/slow/visits.csv), [infrared.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/slow/infrared.csv), scripts in [code](code).
 
 This work has made use of data from the European Space Agency (ESA) mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC). It also uses data from NOIRLab's Astro Data Archive, the SkyMapper Southern Survey, NEOWISE (NASA/JPL-Caltech) and the DESI Legacy Imaging Surveys.
 

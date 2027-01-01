@@ -34,7 +34,7 @@ A rock only gives back sunlight. Twice as far from the Sun it gets a quarter of 
 
 The same number should also betray comets in disguise (they brighten faster). That half did not work: known comets did not come out right (9 of 54 clearly above 2), nor did the two active distant bodies I had chosen as tests, Chiron (1.15 ± 0.74) and Echeclus (2.38 ± 0.29). So I claim nothing there.
 
-**[asteroids_light_law.csv](asteroids_light_law.csv)** has the measured power for all 37,968 asteroids: number, visits, range of distance, `n` and its error, scatter, brightness. Only errors under 0.2 or so are useful for a single asteroid. **Take the errors times 1.5:** the values scatter that much more than the errors say. And a single odd value means little: a rock with a tilted axis shows Gaia different sides on different parts of its path. So (2) Pallas comes out at 1.51 and (3) Juno at 1.73, without any lamps.
+**[asteroids_light_law.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/seti/asteroids_light_law.csv)** has the measured power for all 37,968 asteroids: number, visits, range of distance, `n` and its error, scatter, brightness. Only errors under 0.2 or so are useful for a single asteroid. **Take the errors times 1.5:** the values scatter that much more than the errors say. And a single odd value means little: a rock with a tilted axis shows Gaia different sides on different parts of its path. So (2) Pallas comes out at 1.51 and (3) Juno at 1.73, without any lamps.
 
 ## What would change my mind
 

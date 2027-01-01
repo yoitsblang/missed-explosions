@@ -45,6 +45,6 @@ The first two could fail for a good reason: Rubin does not mind the Moon as much
 
 ## Check it yourself
 
-[nights.csv](nights.csv) holds the number of new lights for every night. The code is in [code](code), and the rules, guesses and failures in the order they were written are in [RULES.md](RULES.md). The full list comes from the [Transient Name Server](https://www.wis-tns.org) of the International Astronomical Union. Thanks to everyone who reports there: ATLAS, ZTF, Gaia, Pan-STARRS, GOTO, ALeRCE and many others.
+[nights.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/moon_eye/nights.csv) holds the number of new lights for every night. The code is in [code](code), and the rules, guesses and failures in the order they were written are in [RULES.md](RULES.md). The full list comes from the [Transient Name Server](https://www.wis-tns.org) of the International Astronomical Union. Thanks to everyone who reports there: ATLAS, ZTF, Gaia, Pan-STARRS, GOTO, ALeRCE and many others.
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*

@@ -45,6 +45,6 @@ SPHEREx keeps scanning the sky, so the first two could be settled with its next 
 ## Who did what
 The nine objects were found and first observed by the AllBRICQS team: [Onken and colleagues 2023](https://arxiv.org/abs/2209.09342) and [Choi and colleagues 2025](https://arxiv.org/abs/2508.06028). Using SPHEREx to find the distances of quasars is not my idea either: [Davies and colleagues](https://arxiv.org/abs/2603.10135) did it for 290 of them in March 2026. What is new here is the answer for these five.
 
-Data: SPHEREx (NASA/JPL-Caltech), read exposure by exposure. Photos: Legacy Surveys (DESI, NOIRLab, LBNL) and Pan-STARRS. Table: [nine_riddles.csv](nine_riddles.csv). Programs: [code](code).
+Data: SPHEREx (NASA/JPL-Caltech), read exposure by exposure. Photos: Legacy Surveys (DESI, NOIRLab, LBNL) and Pan-STARRS. Table: [nine_riddles.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/nine_riddles/nine_riddles.csv). Programs: [code](code).
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed.*

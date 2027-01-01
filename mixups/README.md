@@ -47,8 +47,8 @@ If a published distance comes from a single line, the fingerprint gives a short 
 
 ## The tables
 
-* **[misread_distances.csv](misread_distances.csv)**: all 6,443 wrong distances, one per row: who read it, name, position, Sloan plate-date-fiber, right redshift, redshift that was read, the factor between them, and the two elements that were mixed up (empty if it sits on no pair).
-* **[mixup_counts.csv](mixup_counts.csv)**: how often each pair of elements was mixed up, for people, program and neural network.
+* **[misread_distances.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/mixups/misread_distances.csv)**: all 6,443 wrong distances, one per row: who read it, name, position, Sloan plate-date-fiber, right redshift, redshift that was read, the factor between them, and the two elements that were mixed up (empty if it sits on no pair).
+* **[mixup_counts.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/mixups/mixup_counts.csv)**: how often each pair of elements was mixed up, for people, program and neural network.
 
 An object that both the program and the neural network got wrong has two rows. The right redshift is a person's confident look (Sloan) or the corrected value from [quasar_distances](../quasar_distances/README.md).
 

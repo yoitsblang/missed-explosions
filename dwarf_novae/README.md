@@ -32,7 +32,7 @@ In 1968 Lukas Plaut published variable stars found on photographic plates. One o
 
 ## The table
 
-**[stars.csv](stars.csv)**: place, Gaia numbers (fourth and third release), brightness, number of outbursts seen, usual gap, parallax, earlier lists. `sure` says "probable" for 48 stars and "unclear" for five, which I would not call dwarf novae without a spectrum: ZTF19aayrfpq, ZTF18abjhatv, ZTF18abignug, ZTF18aagqibq and ZTF18aapsloa.
+**[stars.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/dwarf_novae/stars.csv)**: place, Gaia numbers (fourth and third release), brightness, number of outbursts seen, usual gap, parallax, earlier lists. `sure` says "probable" for 48 stars and "unclear" for five, which I would not call dwarf novae without a spectrum: ZTF19aayrfpq, ZTF18abjhatv, ZTF18abignug, ZTF18aagqibq and ZTF18aapsloa.
 
 A star is in the table if ZTF saw at least two outbursts of at least one magnitude, not red, rising and fading within 40 days, and if it was not in VSX. Nine of them had a longer bright phase too, of 59 to 179 days (column `longest_days`). All 53 light curves were also looked at one by one.
 

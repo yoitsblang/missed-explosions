@@ -54,7 +54,7 @@ Year of the explosion: 2014: 23, 2015: 74, 2016: 23, 2017: 28, 2018: 220, 2019: 
 | [AT 2017kmb](https://www.wis-tns.org/object/2017kmb) | 11:08:02.75 +57:26:30.4 | 2017-09-21 | 17.5 (G) | [supernovae](../supernovae/README.md) |
 | [AT 2017kmc](https://www.wis-tns.org/object/2017kmc) | 08:26:39.34 -75:03:28.5 | 2017-03-30 | 17.6 (G) | [supernovae](../supernovae/README.md) |
 
-All of them, with places and dates: [register.csv](register.csv).
+All of them, with places and dates: [register.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/register/register.csv).
 
 Twelve finds of this project were registered first by Noel McDermott. They are not counted here.
 

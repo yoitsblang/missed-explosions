@@ -29,7 +29,7 @@ It is a known trap, and the surveys filter for it. 94 among 218,000 entries is v
 | Gaia DR3 6281432246412503424 |  | 56.1 | 3.5″ | [AT 2016cii](https://www.wis-tns.org/object/2016cii), [AT 2021fdj](https://www.wis-tns.org/object/2021fdj), [AT 2022lzx](https://www.wis-tns.org/object/2022lzx), [AT 2023jjz](https://www.wis-tns.org/object/2023jjz), [AT 2024cxy](https://www.wis-tns.org/object/2024cxy) | 12 |
 | Gaia DR3 777395029106166272 |  | 113.7 | 1.8″ | [AT 2020ddn](https://www.wis-tns.org/object/2020ddn), [AT 2022aelj](https://www.wis-tns.org/object/2022aelj), [AT 2023zxk](https://www.wis-tns.org/object/2023zxk) | 5 |
 
-All of them, with the slower ones, are in [list.csv](list.csv).
+All of them, with the slower ones, are in [list.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/moving_stars/list.csv).
 
 ## How sure is it?
 
@@ -49,7 +49,7 @@ Who sent them in: ZTF 54, MASTER 18, Pan-STARRS 11, ATLAS 5, others 6. This is n
 
 ## The same mistake elsewhere
 
-The second check also wound the fast stars to the dates of other public lists. A few examples (all in [other_catalogues.csv](other_catalogues.csv)):
+The second check also wound the fast stars to the dates of other public lists. A few examples (all in [other_catalogues.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/moving_stars/other_catalogues.csv)):
 
 - **Quasars that are neighbours.** 12 X-ray or radio sources in the quasar list Milliquas 7.2 are nearby red dwarfs that have since moved up to 30″ away, among them UV Ceti (9 light-years) and EQ Pegasi (20 light-years). The list gave them a 62 to 95 % chance of being a quasar. Version 8 has already dropped them.
 - **A dwarf nova that is not one.** AT 2021kzb, one of the 94 above, went on into the variable-star index VSX as an erupting star ("UG"). It is an ordinary star that moves 2.2″ a year.
@@ -59,7 +59,7 @@ The second check also wound the fast stars to the dates of other public lists. A
 
 ## Check your own
 
-[check.py](check.py) tells you whether a fast star was at your place on your day. It needs only Python and the file [fast_stars.csv](fast_stars.csv) (4,746 stars).
+[check.py](check.py) tells you whether a fast star was at your place on your day. It needs only Python and the file [fast_stars.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/moving_stars/fast_stars.csv) (4,746 stars).
 
 ```
 python check.py 164.0938 6.9961 2024-10-10

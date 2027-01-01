@@ -10,7 +10,7 @@ I showed three stars on which TESS and ZTF agree. The same list by Snowstar38 ha
 
 ## Where can the eclipses be seen?
 
-I should have said this at once. Many eclipses happen in daylight, below the horizon or close to the Sun. [visibility.csv](visibility.csv) gives for each of the 256 eclipses the distance from the Sun and the hours of dark sky at nine places. For ZTF some part of 109 of them is visible, the middle of 35. **34 cannot be seen from any of the nine places**, among them the very first one (30 December 2026; the star stands 21 degrees from the Sun) and those of 7 January (08:31) and 21 January.
+I should have said this at once. Many eclipses happen in daylight, below the horizon or close to the Sun. [visibility.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/second_witness/visibility.csv) gives for each of the 256 eclipses the distance from the Sun and the hours of dark sky at nine places. For ZTF some part of 109 of them is visible, the middle of 35. **34 cannot be seen from any of the nine places**, among them the very first one (30 December 2026; the star stands 21 degrees from the Sun) and those of 7 January (08:31) and 21 January.
 
 Good ones for observers, with the middle of the eclipse in a dark sky:
 

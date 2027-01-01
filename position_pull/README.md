@@ -44,7 +44,7 @@ The worst quarters, for a new light that is 1.5 to 6 times fainter than the core
 - The fainter the new light is compared with the core, the stronger the pull. A new light far from anything bright is not pulled.
 - On the chips with a strong pull it points towards the middle of the chip.
 
-All 64 quarters are in [quarters.csv](quarters.csv), and [pull_table.csv](pull_table.csv) has them split by brightness. To test an alert of your own:
+All 64 quarters are in [quarters.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/position_pull/quarters.csv), and [pull_table.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/position_pull/pull_table.csv) has them split by brightness. To test an alert of your own:
 
 `python where.py 21 20.3 19.6 0.64 -0.08`
 
@@ -69,7 +69,7 @@ For a new light alone in the sky this is little, less than a tenth of an arcseco
 | Brighter than usual | −0.01″ | +0.02″ | +0.07″ | +0.11″ | +0.12″ | +0.16″ | +0.16″ |
 | Fainter than usual | +0.07″ | +0.05″ | +0.01″ | −0.02″ | −0.03″ | −0.06″ | −0.08″ |
 
-Where the stars move fastest to the east (autumn sky) the brightenings sit 0.25″ too far west in 2026, where they move fastest to the west (spring sky) 0.30″ too far east. Part of the second number is the pull, which is towards the east on most quarters. The numbers per slice of sky are in [drift.csv](drift.csv).
+Where the stars move fastest to the east (autumn sky) the brightenings sit 0.25″ too far west in 2026, where they move fastest to the west (spring sky) 0.30″ too far east. Part of the second number is the pull, which is towards the east on most quarters. The numbers per slice of sky are in [drift.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/position_pull/drift.csv).
 
 In one formula: a light that is *r* times fainter than the core below it is shifted by −(motion of the stars) × [(years since 2015) + *r* × (years since the comparison picture)].
 
@@ -77,7 +77,7 @@ In one formula: a light that is *r* times fainter than the core below it is shif
 
 - **Torn stars could be missed.** Searches often demand that a flare sits within about half an arcsecond of the core. On the worst quarters a faint one may fail that test. I looked for signs of it in 129 known torn stars seen by ZTF: 19 lie on the twelve worst quarters, where 24 would be expected. That is no clear lack.
 - **Quasars that jump are not double.** 49 quasars whose flicker seemed to jump between two places looked like double quasars or gravitational lenses. Nearly all of the jumps are east-west and on the bad quarters. It is the camera.
-- **My own lists.** 9 lights on the page [never_registered](../never_registered/README.md) sit 0.4″ to 0.7″ beside a galaxy core, but the camera alone could have done that. They may be flares of the core instead of supernovae. They are in [our_own.csv](our_own.csv).
+- **My own lists.** 9 lights on the page [never_registered](../never_registered/README.md) sit 0.4″ to 0.7″ beside a galaxy core, but the camera alone could have done that. They may be flares of the core instead of supernovae. They are in [our_own.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/position_pull/our_own.csv).
 
 ## Checked by a second program
 

@@ -34,7 +34,7 @@ I cannot tell which one it is. That is why this page says "flared twice" and not
 - "On no list" means: not in the Transient Name Server (26 December 2026), SIMBAD, Milliquas, VSX, the ZTF Bright Transient Survey, nor among the overlooked flares in galaxy centres that [Quintin and others 2025](https://arxiv.org/abs/2511.19016) found in the same ZTF archive. ZTF sent out alerts under the name ZTF19aasckgw.
 - Searching old ZTF data for such flares is not a new idea; see that paper, and [Hinkle and others 2026](https://arxiv.org/abs/2606.06578) on the known cases that did not come back on time.
 
-The galaxy is worth a look now and then: a third flare would settle a lot. If you know of an earlier report, please open an issue and I will credit it. The measurements are in [ZTF19aasckgw.csv](ZTF19aasckgw.csv).
+The galaxy is worth a look now and then: a third flare would settle a lot. If you know of an earlier report, please open an issue and I will credit it. The measurements are in [ZTF19aasckgw.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/flared_twice/ZTF19aasckgw.csv).
 
 ---
 

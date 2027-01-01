@@ -68,7 +68,7 @@ The eROSITA team has published [31 torn-star candidates](https://arxiv.org/abs/2
 - **Why I trust it:** in all three the new light is a sharp dot on the centre of the galaxy (to within 0.6″), at 16 to 20 times the noise for J0820 and J0838. J1401 is weaker: 5 to 12 times the noise on each of four separate dates in March and April 2020, 7 times in the sum of eight photos. In the years before nothing is there. Afterwards J0820 may have kept a weak remainder through the winter (6 ± 1 µJy). The others were gone.
 - **The rest of the nine:** J1436−17 had a flash too, in the summer of 2018, a year and a half before the X-rays were seen. That is not new: [Eyles-Ferris and others 2025](https://arxiv.org/abs/2508.08389) found it in ZTF and ATLAS data. The photos agree: green 19.9 on 8 August 2018, on the centre of the galaxy. J0916+06 has a hint of extra light in early 2020 (magnitude 22), too weak to count. J1305+01 has none. J1421−29, J1456−28, J1459−26 and J1534−09 can't be judged with these photos.
 
-The measurements are in [light_first.csv](light_first.csv).
+The measurements are in [light_first.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/soft_xrays/light_first.csv).
 
 ## Galaxies that switched on in X-rays alone
 
@@ -88,7 +88,7 @@ Among 62 steady galaxies, chance alone would give less than one such case.
 
 *Yellow circle: where the X-rays come from. J0434 and J0311 probably switched on too, but not beyond doubt.*
 
-[list.csv](list.csv) has all 62 quiet galaxies with very soft X-rays that I found in none of the papers below. **Most of them are not proven to have changed.** Many may be weak active cores that have always glowed.
+[list.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/soft_xrays/list.csv) has all 62 quiet galaxies with very soft X-rays that I found in none of the papers below. **Most of them are not proven to have changed.** Many may be weak active cores that have always glowed.
 
 ## What is not proven
 
@@ -122,10 +122,10 @@ If you know one of these, please open an issue and I will credit you.
 
 ## The files
 
-- [list.csv](list.csv): all 62 galaxies, the most clearly changed first
-- [flashes.csv](flashes.csv): the ZTF measurements of the six flashes in 8-day steps
-- [light_first.csv](light_first.csv): the light of J0820+19, J1401+08 and J0838+19, measured on ZTF photos after taking away the quiet years
-- [j0648_photos.csv](j0648_photos.csv): the measurements of J0648, photo by photo
+- [list.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/soft_xrays/list.csv): all 62 galaxies, the most clearly changed first
+- [flashes.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/soft_xrays/flashes.csv): the ZTF measurements of the six flashes in 8-day steps
+- [light_first.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/soft_xrays/light_first.csv): the light of J0820+19, J1401+08 and J0838+19, measured on ZTF photos after taking away the quiet years
+- [j0648_photos.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/soft_xrays/j0648_photos.csv): the measurements of J0648, photo by photo
 
 ---
 

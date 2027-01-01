@@ -55,7 +55,7 @@ The black hole eats, but we do not see the food. The simplest explanation is a m
 
 ## Check it yourself
 
-The 58 quasars with speeds: [helium_gas.csv](helium_gas.csv). Rules, failures and results in the order they were written: [RULES.md](RULES.md). Code, blind answers and the key: [code](code).
+The 58 quasars with speeds: [helium_gas.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/falling_gas/helium_gas.csv). Rules, failures and results in the order they were written: [RULES.md](RULES.md). Code, blind answers and the key: [code](code).
 
 Data: DESI Data Release 1, served by NOIRLab's SPARCL.
 

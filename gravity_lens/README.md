@@ -32,7 +32,7 @@ A faint star in the Milky Way slowly grew brighter through the summer of 2025, w
 - A rare kind of flaring star could look alike. A second rise at the same place would rule out a lens.
 - "On no list" means: not in the Transient Name Server (list of 26 December 2026), not among 9,475 published positions of lensing events that I collected (OGLE's early warning lists of 2018 to 2026, and the ZTF papers by [Mróz and others 2020](https://arxiv.org/abs/2001.09584), [Rodriguez and others 2022](https://arxiv.org/abs/2112.07684), [Medford and others 2023](https://arxiv.org/abs/2201.08335) and [Zhai and others 2024](https://arxiv.org/abs/2311.18627)), not in the variable star index VSX, and nothing under its name on the web. The SIMBAD database did not answer when I asked. I could not look into the target lists of teams that follow such events up, such as BHTOM. ZTF itself sent the alerts, from 23 June 2025 on, so the ZTF team may know it.
 
-If you know of an earlier report, please open an issue and I will credit it. The measurements are in [measurements.csv](measurements.csv).
+If you know of an earlier report, please open an issue and I will credit it. The measurements are in [measurements.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/gravity_lens/measurements.csv).
 
 ---
 

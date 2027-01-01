@@ -18,7 +18,7 @@ The Transient Name Server is the official register of new lights in the sky. I w
 | (5490) Burbidge | carries the name of Margaret and Geoffrey Burbidge, who helped show that stars and supernovae make the elements | 2.1 | [AT 2023ohs](https://www.wis-tns.org/object/2023ohs) |
 | 2018 NB | small rock, 32 million km from the Earth that night | 0.2 | [AT 2018geb](https://www.wis-tns.org/object/2018geb) |
 
-All 1,782 are in [list.csv](list.csv).
+All 1,782 are in [list.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/asteroids_in_register/list.csv).
 
 ## How does an asteroid get in?
 
@@ -26,7 +26,7 @@ A survey knows that asteroids move. So it usually waits until it has seen a new 
 
 1. **It hardly moves.** Seen from the moving Earth, every asteroid stands still for a few days now and then, and the far ones like Eris always crawl. 558 of the 1,782 moved less than 3″ an hour. Two pictures half an hour apart show them at the same place.
 2. **It was seen only once.** 476 entries rest on a single ZTF picture. Most of them came from ALeRCE, whose program judges a new light from its very first picture, to catch supernovae young.
-3. **Two different asteroids.** This one surprised me. On 7 August 2026 the asteroid Fitzsimmons crossed a certain spot, and one night later asteroid 1998 SC61 crossed the same spot, to within a tenth of an arcsecond. Seen twice, same place: [AT 2026zhk](https://www.wis-tns.org/object/2026zhk). It happened at least 49 times. At 7 more places the second asteroid came by a year or more after the entry was filed. All 56, night by night, are in [two_asteroids.csv](two_asteroids.csv).
+3. **Two different asteroids.** This one surprised me. On 7 August 2026 the asteroid Fitzsimmons crossed a certain spot, and one night later asteroid 1998 SC61 crossed the same spot, to within a tenth of an arcsecond. Seen twice, same place: [AT 2026zhk](https://www.wis-tns.org/object/2026zhk). It happened at least 49 times. At 7 more places the second asteroid came by a year or more after the entry was filed. All 56, night by night, are in [two_asteroids.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/asteroids_in_register/two_asteroids.csv).
 
 ![Two asteroids, one entry](two.png)
 

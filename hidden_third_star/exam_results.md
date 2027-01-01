@@ -4,7 +4,7 @@ The rules are in [exam_rules.md](exam_rules.md), pushed 28 December 2026, 05:12 
 
 ## Test 1: Gaia's speeds. Verdict by the rule: **no answer** (28 December 2026)
 
-Gaia measured the speed of the pair 65 times between September 2014 and September 2019, all marked valid, typical error 4.1 km/s. All of them are in [exam_speeds.csv](exam_speeds.csv).
+Gaia measured the speed of the pair 65 times between September 2014 and September 2019, all marked valid, typical error 4.1 km/s. All of them are in [exam_speeds.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_third_star/exam_speeds.csv).
 
 | | *s* (1 = third star as predicted, 0 = none) |
 |---|---|
@@ -41,7 +41,7 @@ ASAS-SN photographed the star 12,415 times (good points only) between April 2014
 
 All five groups lie within one error of the prediction. But a plain pair, with 0 everywhere, is only 1.9 errors away in the one group that could tell them apart, and the rule asked for more than 3. The early pictures of ASAS-SN are too few and too coarse. So this is not a pass.
 
-**Where that leaves the third star:** both tests came out where the third star puts them, and neither was sharp enough to count. It stays a well supported candidate, not a proven star. The next real chances are six good spectra in 2027, and the eclipses in [eclipse_times_corrected.csv](eclipse_times_corrected.csv).
+**Where that leaves the third star:** both tests came out where the third star puts them, and neither was sharp enough to count. It stays a well supported candidate, not a proven star. The next real chances are six good spectra in 2027, and the eclipses in [eclipse_times_corrected.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_third_star/eclipse_times_corrected.csv).
 
 Data: ASAS-SN Sky Patrol (Shappee and others 2014, Kochanek and others 2017, Hart and others 2023).
 

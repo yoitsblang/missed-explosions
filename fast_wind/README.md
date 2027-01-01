@@ -64,7 +64,7 @@ I found no paper about the wind of this quasar. If you know one, please tell me.
 
 ## Check it yourself
 
-All 132 with names, places, speeds and sizes: [fast_winds.csv](fast_winds.csv). Rules and changes in the order they were written: [RULES.md](RULES.md). Code, blind sheets, my marks and the key: [code](code).
+All 132 with names, places, speeds and sizes: [fast_winds.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/fast_wind/fast_winds.csv). Rules and changes in the order they were written: [RULES.md](RULES.md). Code, blind sheets, my marks and the key: [code](code).
 
 Data: Sloan Digital Sky Survey and DESI Data Release 1, served by NOIRLab's SPARCL, and SDSS Data Release 20.
 

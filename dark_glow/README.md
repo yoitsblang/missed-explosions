@@ -19,7 +19,7 @@ We live inside the Milky Way's big ball of dark matter. So such a glow would com
 | Strongest bump away from known lines | 2.8 times the usual scatter, at 3.65 micrometers. The rule fixed before asked for 4.75 |
 | Limit on the link to light (95 % sure) | typically 3.5 x 10^-11 per GeV, best 1.3 x 10^-11 at 1.43 micrometers |
 
-The full table is in [limit.csv](limit.csv); the grey dashed line in the picture is the limit from old stars. It holds if these particles make up all of the dark matter.
+The full table is in [limit.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/dark_glow/limit.csv); the grey dashed line in the picture is the limit from old stars. It holds if these particles make up all of the dark matter.
 
 ## How I kept myself honest
 

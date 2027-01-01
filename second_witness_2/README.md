@@ -20,7 +20,7 @@ Of the 70 I use **63**. One is wrong or doubtful (see below), three have a secon
 
 ## Three checks
 
-**1. The TESS satellite itself.** From the new periods I calculated when TESS should have caught another eclipse, and then looked at its pictures. 31 calculated eclipses fell into months when TESS was watching: **23 were there, 7 unclear, 1 missing**. At 2,213 wrong times in the same pictures 6 looked like an eclipse. Two of the 23 I had seen by hand before the test. The missing one is TIC 398962175, a faint star in a crowded place, where my small measuring circle does not see the eclipse that is known either, so it decides nothing. List: [tess_check.csv](tess_check.csv).
+**1. The TESS satellite itself.** From the new periods I calculated when TESS should have caught another eclipse, and then looked at its pictures. 31 calculated eclipses fell into months when TESS was watching: **23 were there, 7 unclear, 1 missing**. At 2,213 wrong times in the same pictures 6 looked like an eclipse. Two of the 23 I had seen by hand before the test. The missing one is TIC 398962175, a faint star in a crowded place, where my small measuring circle does not see the eclipse that is known either, so it decides nothing. List: [tess_check.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/second_witness_2/tess_check.csv).
 
 **2. Snowstar38's newer lists.** I compared them after my result was finished. Of the 19 stars on both, 17 have the same period to within three minutes. **One of mine is wrong or doubtful:** TIC 381008526, 80.15 days here, 80.42 there. For one we disagree: TIC 133486339. Snowstar38 rejected a repeat with 54.33 days; with 54.31 days I find two more eclipses in TESS (sectors 8 and 110).
 
@@ -32,17 +32,17 @@ Of the 70 I use **63**. One is wrong or doubtful (see below), three have a secon
 - Clear to the eye: **TIC 330488259** (dark in 1934, 1951, 1968 and 1982), **TIC 443484100** (1916, 1925, 1944), **TIC 347620870** (1926, 1932, 1936, 1943). Weaker, they pass the rule but the plates scatter a lot: TIC 159095971 and TIC 345653122.
 - Neighbouring stars on the same plates have normal light: within 0.04 mag on average, while the five were 0.14 to 0.63 mag fainter. For TIC 159095971 there is only one neighbour of similar brightness.
 - Their periods are now known up to 17 times better. Within the errors all five clocks have kept time for a century, so there is no sign of a third star that pulls.
-- Lists: [plates.csv](plates.csv) (every plate during a calculated eclipse of the five), [plates_all_tested.csv](plates_all_tested.csv) (all 104).
+- Lists: [plates.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/second_witness_2/plates.csv) (every plate during a calculated eclipse of the five), [plates_all_tested.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/second_witness_2/plates_all_tested.csv) (all 104).
 
 ![A plate of 1944](star_1944.png)
 
 ## The next eclipses, fixed now
 
-[forecast.csv](forecast.csv) lists **487 eclipses of the 63 stars from 28 December 2026 to the end of 2028**. It was made on 27 December 2026; the date of the commit is the proof. **It will not be changed.** Corrections and results go into new files.
+[forecast.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/second_witness_2/forecast.csv) lists **487 eclipses of the 63 stars from 28 December 2026 to the end of 2028**. It was made on 27 December 2026; the date of the commit is the proof. **It will not be changed.** Corrections and results go into new files.
 
 Grade A (27 stars): confirmed by a third source (TESS, plates or Snowstar38). B (27): at least two dark rounds in ASAS-SN. C (9): one dark round only, or one round with normal light among dark ones.
 
-[visibility.csv](visibility.csv) tells for each eclipse how far the Sun is and where the sky is dark. 82 of the 487 cannot be seen from any of nine places. Some good ones, with the middle of the eclipse in a dark sky:
+[visibility.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/second_witness_2/visibility.csv) tells for each eclipse how far the Sun is and where the sky is dark. 82 of the 487 cannot be seen from any of nine places. Some good ones, with the middle of the eclipse in a dark sky:
 
 | Middle (UT) | Star | Position | Brightness G | Darker by | Lasts | Where |
 |---|---|---|---|---|---|---|

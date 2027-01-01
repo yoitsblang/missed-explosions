@@ -33,7 +33,7 @@ An alert can be absent although the star is dark. On 611 dark pictures of earlie
 | TIC 247399113 | 2 Jul 2026, 11:34 | 0.7 h | 8 h | -0.3 (red) | 6 / 7 % |
 | TIC 783243 | 15 Sep 2026, 05:15 | 0.3 h | 8 h | -2.1 (green) | 10 / 10 % |
 
-All 160 looks, also those where nothing was seen: [blind_test.csv](blind_test.csv).
+All 160 looks, also those where nothing was seen: [blind_test.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/calculated_eclipses/blind_test.csv).
 
 I also ran the two public programs, [make_observations.py](make_observations.py) and [score2.py](score2.py), from nothing on the first list for this year. Many looks at one eclipse count like at most four, so that a single well-watched eclipse cannot decide the test: 31 eclipses looked at, 10 hits, no miss, 10.3 dark looks for 8.3 expected (4.2 to 12.6). Verdict of the program: success.
 

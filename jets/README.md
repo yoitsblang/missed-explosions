@@ -29,7 +29,7 @@ For 12 of the 28, DESI's own data table already holds the right number. DESI had
 
 **Correction, 29 December 2026:** this list had 49 entries. I withdrew J1322.3-0606. A closer look at the light of both telescopes shows only a weak pair of lines and no iron next to it, and that is not enough.
 
-The full list is in [jets.csv](jets.csv). The light of all of them, the withdrawn one included, is in these pictures, so that anybody can judge it: [1](evidence_1.png), [2](evidence_2.png), [3](evidence_3.png), [4](evidence_4.png).
+The full list is in [jets.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/jets/jets.csv). The light of all of them, the withdrawn one included, is in these pictures, so that anybody can judge it: [1](evidence_1.png), [2](evidence_2.png), [3](evidence_3.png), [4](evidence_4.png).
 
 ## How I know that I am not fooling myself
 
@@ -42,7 +42,7 @@ The full list is in [jets.csv](jets.csv). The light of all of them, the withdraw
 
 If gas darkens the light of a jet, the jet must be behind the gas. That makes some published distances impossible.
 
-* **A new table of 706 Fermi jets** ([Nlowie and others 2026](https://arxiv.org/abs/2607.26175)) comes with the latest Sloan data. For 27 of its 573 distances with the flag "reliable", the same light shows gas farther away than the jet is supposed to be: [list with every line](gas_farther_than_the_table_says.csv). 24 of these are firm, 2 likely, 1 doubtful. The authors say themselves that 38.7 percent of their distances miss when they compare with known ones, so please use the table with care. It is a good table in another way: it made the second-telescope test above possible, and it has many distances first.
+* **A new table of 706 Fermi jets** ([Nlowie and others 2026](https://arxiv.org/abs/2607.26175)) comes with the latest Sloan data. For 27 of its 573 distances with the flag "reliable", the same light shows gas farther away than the jet is supposed to be: [list with every line](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/jets/gas_farther_than_the_table_says.csv). 24 of these are firm, 2 likely, 1 doubtful. The authors say themselves that 38.7 percent of their distances miss when they compare with known ones, so please use the table with care. It is a good table in another way: it made the second-telescope test above possible, and it has many distances first.
 * **The iron test.** Two dark lines side by side could be a coincidence. Gas that leaves the magnesium pair usually also leaves lines of iron, at places that can be calculated beforehand. The first author of the table suggested looking for them. In 22 of the 27 the pair comes with at least one clear iron line. DESI has usable light of eight of them: six show the gas at the same distance in both telescopes, one shows it only in DESI, and the last is the doubtful one.
 * **Why the table goes wrong.** In 12 of the 27, the listed distance puts a line of an ordinary galaxy exactly on a strong line of the far gas. If I move the listed distances at random, that happens for about 2 of 27, and in none of 5,000 trials for as many as 12. It looks as if the program that searched for the galaxy sometimes caught the gas instead. That can be repaired: hide the narrow lines of the gas first, then search again.
 
@@ -50,7 +50,7 @@ If gas darkens the light of a jet, the jet must be behind the gas. That makes so
 
 *Blue: where gas at one single distance must leave its lines. Orange: where the magnesium and iron lines of a galaxy at the listed distance would be.*
 
-* **The Fermi catalogue of jets (4LAC)** lists 11 distances that look wrong to me and that I found corrected nowhere, and five more that others had corrected before: [list](listed_distances_that_look_wrong.csv).
+* **The Fermi catalogue of jets (4LAC)** lists 11 distances that look wrong to me and that I found corrected nowhere, and five more that others had corrected before: [list](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/jets/listed_distances_that_look_wrong.csv).
 
 This matters because the distances of these jets are used to measure how much starlight fills the universe, and to look for new particles.
 

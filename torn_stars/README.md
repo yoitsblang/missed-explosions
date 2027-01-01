@@ -5,7 +5,7 @@ In the middle of almost every big galaxy sits a giant black hole. Most of them a
 This page lists 29 flares that look like that, found in the public data of the Zwicky Transient Facility (ZTF). None of them is in the Transient Name Server, the official register of new lights in the sky (26 December 2026). Twelve of the 29 I could not find on any list. The others stand in published tables of flares, without a class or with a computed guess. Two of them were listed as possible bright supernovae, and one as a black hole that may have switched on. The section "Who was first" says which.
 
 <!-- register -->
-**21 of the 29 have official names now** (state: 29 December 2026, 11:00 UT). Brandon Lang reported them to the register on 28 December 2026 as possible flares of galaxy cores. They are the ones found on no other list. See the column `register_name` in [candidates.csv](candidates.csv).
+**21 of the 29 have official names now** (state: 29 December 2026, 11:00 UT). Brandon Lang reported them to the register on 28 December 2026 as possible flares of galaxy cores. They are the ones found on no other list. See the column `register_name` in [candidates.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/torn_stars/candidates.csv).
 <!-- /register -->
 
 Seven more, found the other way round (from their X-rays), are on the page [soft_xrays](../soft_xrays/README.md).
@@ -41,7 +41,7 @@ How rare is such a steady rest? I ran the same test on all 12,000 light curves o
 | known active cores | 181 | 32 |
 | unknown | 1,487 | 25 |
 
-So the rest speaks against an ordinary supernova. An extremely bright one or an active core can have it too. The 25 unknown ones are in [steady_rest.csv](steady_rest.csv). Most of them flicker up and down afterwards, like active cores. Only two show one sharp flare, a smooth fade and then a flat line: ZTF20aapdqlk, and the next one.
+So the rest speaks against an ordinary supernova. An extremely bright one or an active core can have it too. The 25 unknown ones are in [steady_rest.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/torn_stars/steady_rest.csv). Most of them flicker up and down afterwards, like active cores. Only two show one sharp flare, a smooth fade and then a flat line: ZTF20aapdqlk, and the next one.
 
 **AT 2019hbh** (ZTF19aavihif, 18:33:19.43 +34:41:03.4, in Lyra) has been in the register since 29 May 2019, reported by J. Nordin and others for ZTF, but without a class. It shot up within four weeks, was brightest in early June 2019 (magnitude 19.4), stayed blue, and faded to a steady rest of about 10 microjansky that has now lasted from 2021 to the end of the data in autumn 2024. The dust glowed as well, with about three times the normal infrared light. I found no paper about it. It is in three tables ([1](https://arxiv.org/abs/2111.09391), [2](https://doi.org/10.1051/0004-6361/202451340), [3](https://arxiv.org/abs/2607.28510)), and the third gives it 60% for a torn star. Flare, dust glow and steady rest together make it one of the better cases I have seen here.
 
@@ -94,11 +94,11 @@ A blue flare, warm dust and soft X-rays that fade are what a torn star should gi
 
 **ZTF20abluzvg** and **ZTF19aailksu** were the most powerful, if the distances hold: true brightness about −23.6 and −22.7. Both sat in red galaxies that show no sign of a feeding black hole, and both stayed much bluer than a supernova of that age. ZTF19aailksu was hotter than about 25,000 K for about three months. Hot, powerful flares in red galaxies make up a [small group of their own](https://arxiv.org/abs/2602.21624) among the known torn stars.
 
-ZTF20abluzvg has more. Somebody had the Swift telescope look at it nine times between 10 October and 29 November 2020, under its ZTF name. I found no paper about it, so I measured the public pictures myself ([swift_uv.csv](swift_uv.csv)). It was bright in ultraviolet light on all nine days. Its temperature was about 24,000 K at all three times I could measure: 24,000 ± 1,000 K in mid-October, 24,000 ± 1,500 K around 3 November and 24,000 ± 4,000 K in late November (simple glowing-body fits, with the estimated distance). An ordinary supernova cools in that time. The slowest of the very bright supernovae may hardly cool, because at this distance the seven weeks are only four weeks for the star itself. So the temperature alone does not decide it. What speaks more for a torn star is the place: within 0.1″ of the centre of a big red galaxy, where few heavy young stars are left to explode. In six and a half hours in all, Swift saw no X-rays from it. (Until 26 December 2026 this page said 21,000, 25,000 and 26,000 K, so slowly getting hotter. That was a mistake of mine: I had taken out the dust of our own galaxy twice in part of the data, and a faint star 3.9″ away was in the measuring circle.)
+ZTF20abluzvg has more. Somebody had the Swift telescope look at it nine times between 10 October and 29 November 2020, under its ZTF name. I found no paper about it, so I measured the public pictures myself ([swift_uv.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/torn_stars/swift_uv.csv)). It was bright in ultraviolet light on all nine days. Its temperature was about 24,000 K at all three times I could measure: 24,000 ± 1,000 K in mid-October, 24,000 ± 1,500 K around 3 November and 24,000 ± 4,000 K in late November (simple glowing-body fits, with the estimated distance). An ordinary supernova cools in that time. The slowest of the very bright supernovae may hardly cool, because at this distance the seven weeks are only four weeks for the star itself. So the temperature alone does not decide it. What speaks more for a torn star is the place: within 0.1″ of the centre of a big red galaxy, where few heavy young stars are left to explode. In six and a half hours in all, Swift saw no X-rays from it. (Until 26 December 2026 this page said 21,000, 25,000 and 26,000 K, so slowly getting hotter. That was a mistake of mine: I had taken out the dust of our own galaxy twice in part of the data, and a faint star 3.9″ away was in the measuring circle.)
 
 ## The others
 
-Here I have the light curve and the galaxy, and little more. Places and numbers are in [candidates.csv](candidates.csv).
+Here I have the light curve and the galaxy, and little more. Places and numbers are in [candidates.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/torn_stars/candidates.csv).
 
 | Flare | Lit up | Distance | Note |
 |---|---|---|---|
@@ -154,7 +154,7 @@ So the rule misses more than half of the torn stars, and it hardly ever lets a s
 - **[Necker and others (2025)](https://doi.org/10.1051/0004-6361/202451340)** list the dust glows of ZTF20aapdqlk, ZTF18abtnfnq, ZTF19abdyhfe and AT 2019hbh, without the flares of the first three.
 - The other twelve flares I found on no list: ZTF19abdyhfe, ZTF21abtykjw, ZTF21aceftwp, ZTF20abolloq, ZTF19aailksu, ZTF22abroeku, ZTF21aaicbdb, ZTF20aahjpsu, ZTF21aaekiqw, ZTF24aaupreu, ZTF24aaqqhno and ZTF19aawmgso.
 
-If you know of an earlier report of one of these, please open an issue and I will credit it. The measurements are in [measurements.csv](measurements.csv) and [infrared.csv](infrared.csv).
+If you know of an earlier report of one of these, please open an issue and I will credit it. The measurements are in [measurements.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/torn_stars/measurements.csv) and [infrared.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/torn_stars/infrared.csv).
 
 ---
 

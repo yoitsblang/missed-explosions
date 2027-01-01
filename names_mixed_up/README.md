@@ -51,7 +51,7 @@ Not in this list, because it is known: [SN 2022mop](https://arxiv.org/abs/2503.0
 | [SN 2018mnh](https://www.wis-tns.org/object/2018mnh) | SN Ia | 2018-12-17 | 2024-03-29 | 5.3 | 18.02 | a spot of missing light |
 | [SN 2019aauy](https://www.wis-tns.org/object/2019aauy) | SN Ia-91T-like | 2019-05-05 | 2024-06-26 | 5.1 | 16.84 | a spot of missing light |
 
-All 50 are in [wrong_year.csv](wrong_year.csv).
+All 50 are in [wrong_year.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/names_mixed_up/wrong_year.csv).
 
 **Why it happens.** ZTF gives a place its own number the first time anything changes there, and keeps it for ever. When a real explosion comes years later, the date of that very first alert is sent to the register. For 23 of the 50 I could look at the first alert. In 14 it was a stray point of light, seen on one or two nights. **In 9 it was not even a new light, but a spot of missing light**, a common flaw in the bright middle of galaxies. Three more were [asteroids](../asteroids_in_register/README.md), and for three the single point came from another survey. For 21 the old alert is not public.
 
@@ -77,7 +77,7 @@ All 50 are in [wrong_year.csv](wrong_year.csv).
 | [SN 2026ccx](https://www.wis-tns.org/object/2026ccx) (Ia) | [SN 2026egu](https://www.wis-tns.org/object/2026egu) (Ia) | 2.83 |
 | [SN 2018lyg](https://www.wis-tns.org/object/2018lyg) (Ia) | [SN 2021vav](https://www.wis-tns.org/object/2021vav) (Ia) | 2.98 |
 
-SN 2020umi has a third name, AT 2021htp. In 38 pairs only one of the two is typed, so the other still looks like an unsolved case. All of them: [two_names.csv](two_names.csv). There are two causes. The places given were more than about 1″ apart, or the second report carried an old date (see 2).
+SN 2020umi has a third name, AT 2021htp. In 38 pairs only one of the two is typed, so the other still looks like an unsolved case. All of them: [two_names.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/names_mixed_up/two_names.csv). There are two causes. The places given were more than about 1″ apart, or the second report carried an old date (see 2).
 
 That AT 2018meh and AT 2023clx are the same was noticed before me ([2506.05476](https://arxiv.org/abs/2506.05476), [2601.12691](https://arxiv.org/abs/2601.12691)).
 

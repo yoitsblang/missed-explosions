@@ -18,11 +18,11 @@ The rules are written at the top of the program. Its limits: if all errors of th
 
 ## Where on Earth can an eclipse be seen?
 
-I should have said this at once. Many eclipses happen in daylight or below the horizon for ZTF. [visibility.csv](visibility.csv) gives for each of the 302 eclipses the hours of dark sky (star higher than 25 degrees, Sun lower than -12) at nine places from Hawaii to Australia. At ZTF's place some part of 202 of them is visible, the middle of 60. Nine cannot be seen from any of the nine places. Of the table "The next ones" on the main page: 12 January, 01:43 is for Europe; 12 January, 04:38 and 18 January for North America; 4 February for Europe and the eastern USA; 20 January and 10 February (13:24) can be seen only in part, best from Japan.
+I should have said this at once. Many eclipses happen in daylight or below the horizon for ZTF. [visibility.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/calculated_eclipses/visibility.csv) gives for each of the 302 eclipses the hours of dark sky (star higher than 25 degrees, Sun lower than -12) at nine places from Hawaii to Australia. At ZTF's place some part of 202 of them is visible, the middle of 60. Nine cannot be seen from any of the nine places. Of the table "The next ones" on the main page: 12 January, 01:43 is for Europe; 12 January, 04:38 and 18 January for North America; 4 February for Europe and the eastern USA; 20 January and 10 February (13:24) can be seen only in part, best from Japan.
 
 ## Two eclipses that were left out
 
-The forecast begins on 1 January 2027, so it skipped two eclipses in the last days of 2026. They are in [forecast_addition_2026-12-27.csv](forecast_addition_2026-12-27.csv), made with the same program:
+The forecast begins on 1 January 2027, so it skipped two eclipses in the last days of 2026. They are in [forecast_addition_2026-12-27.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/calculated_eclipses/forecast_addition_2026-12-27.csv), made with the same program:
 
 | Middle (UT) | Star (Gaia DR4) | G | Darker by | How long | Error | Where |
 |---|---|---|---|---|---|---|

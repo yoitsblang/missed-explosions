@@ -79,6 +79,6 @@ So the result comes from the ones that flicker strongly. In the calm ones I see 
 - The Gaia list of flickering black holes seems to leave out objects with untidy dots. So the strongest movers may be missing here.
 - It does not say how far out the steady glow sits. The shift is a lower limit.
 
-Values for each object: [jets.csv](jets.csv) (first test), [jets_second.csv](jets_second.csv) (second test), [radio_check.csv](radio_check.csv) (predicted and measured offsets from the radio core).
+Values for each object: [jets.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/jets_that_flicker/jets.csv) (first test), [jets_second.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/jets_that_flicker/jets_second.csv) (second test), [radio_check.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/jets_that_flicker/radio_check.csv) (predicted and measured offsets from the radio core).
 
 *Data: ESA/Gaia/DPAC (Gaia DR4); jet directions from [Plavin, Kovalev and Pushkarev 2022](https://arxiv.org/abs/2203.13750); radio maps of J0806+5931 from the [Astrogeo VLBI image database](http://astrogeo.org/vlbi_images/) (maps by Leonid Petrov and Alexander Pushkarev); radio positions from the [Radio Fundamental Catalog](https://doi.org/10.3847/1538-4365/ad8c36) (Petrov and Kovalev 2025, release rfc_2026d). 30 and 31 December 2026.*

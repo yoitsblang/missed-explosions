@@ -48,7 +48,7 @@ Once both distances are known, the gap between the images gives the weight insid
 - **A mistake I caught.** At first I compared the ring with the size of each galaxy and got an equally strong trend. That one was worthless: brightness errors alone create it, because the brightness enters on both axes (made-up galaxies showed it in 93 of 100 cases). The picture uses the plain radius of the ring, which has no brightness in it.
 - That lens galaxies are mostly dark, and more so farther out, was found before with other lenses and other light (Rusin and Kochanek 2005, Auger and others 2010, [Oguri, Rusu and Falco 2014](https://arxiv.org/abs/1309.5408)). New here are the 25 galaxies. If heavy galaxies make more dim small stars than light ones do, part of the trend is stars after all.
 
-All weights: [weights.csv](weights.csv).
+All weights: [weights.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/lens_distances/weights.csv).
 
 ## Can this method be trusted?
 
@@ -79,7 +79,7 @@ The program was frozen first, and the limit for "clear signal" (1,000) was writt
 
 ## Tables
 
-[Galaxy distances](galaxy_distances.csv) · [Quasar distances of open pairs](quasar_distances_candidates.csv) · [Weights and dark matter](weights.csv) · [Third test, all 70 lenses](test_70_lenses.csv) · [First two tests](../quasar_lens_J1827/test_known_lenses.csv) · [Programs](code)
+[Galaxy distances](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/lens_distances/galaxy_distances.csv) · [Quasar distances of open pairs](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/lens_distances/quasar_distances_candidates.csv) · [Weights and dark matter](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/lens_distances/weights.csv) · [Third test, all 70 lenses](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/lens_distances/test_70_lenses.csv) · [First two tests](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_lens_J1827/test_known_lenses.csv) · [Programs](code)
 
 A redshift says how much the light was stretched on its way. 0.24 means that the light travelled about 2.8 billion years, 0.5 about 5 billion, 1 nearly 8 billion, 3 about 11.4 billion.
 

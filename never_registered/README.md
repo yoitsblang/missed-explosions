@@ -91,7 +91,7 @@ I sent only what is in none of the five tables named above and in nobody else's 
 - **How far:** NED gives the galaxy a redshift of 0.085, estimated and not measured from a spectrum. That is about 1.1 billion light-years. With the dust of our own galaxy taken off, the explosion then has a true brightness of about −19.4, which is usual for type Ia.
 - **In the register** since 27 December 2026 as [AT 2026ardw](https://www.wis-tns.org/object/2026ardw), reported by Brandon Lang. Before that there was no entry within 60″.
 
-If you can take a spectrum: it is fading, so soon is better. The measurements are in [ZTF26acjfgyc.csv](ZTF26acjfgyc.csv).
+If you can take a spectrum: it is fading, so soon is better. The measurements are in [ZTF26acjfgyc.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/never_registered/ZTF26acjfgyc.csv).
 
 ## Missed in 2018: ZTF18abivoni = AT 2018mzj
 
@@ -151,11 +151,11 @@ If one of these is on a list I did not check, please open an issue and I will cr
 
 The lists show who registered what, as of 27 December 2026, 17:00 UT.
 
-- [list.csv](list.csv): the 485 probable ones, newest first
-- [possible.csv](possible.csv): the 995 possible ones
-- [light_curves.csv](light_curves.csv): all ZTF alert measurements of both lists
+- [list.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/never_registered/list.csv): the 485 probable ones, newest first
+- [possible.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/never_registered/possible.csv): the 995 possible ones
+- [light_curves.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/never_registered/light_curves.csv): all ZTF alert measurements of both lists
 - `probable_01.jpg` to `probable_13.jpg` and `possible_01.jpg` to `possible_25.jpg`: light curve and picture of each one, 40 to a page, in the order of the lists. Yellow dots are infrared light.
-- [left_out.csv](left_out.csv): what I took out, and why
+- [left_out.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/never_registered/left_out.csv): what I took out, and why
 
 ---
 

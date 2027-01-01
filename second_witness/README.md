@@ -38,7 +38,7 @@ For the other 29 stars I found no earlier report of a second eclipse (Snowstar38
 ## How sure is each star?
 
 - The clearest are TIC 462580814 (dark in 18 nights), 405541872 (7 nights), 115580503, 783243, 376606601 and 11352470.
-- Eleven stars rest on a single dark night in ZTF: column `ztf_nights_dark` in [second_witness.csv](second_witness.csv). The column `best_wrong_date_score` shows how well the best wrong date did. If it is close to `score`, be careful (TIC 427818512, 230668688, 237769187).
+- Eleven stars rest on a single dark night in ZTF: column `ztf_nights_dark` in [second_witness.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/second_witness/second_witness.csv). The column `best_wrong_date_score` shows how well the best wrong date did. If it is close to `score`, be careful (TIC 427818512, 230668688, 237769187).
 - **Two passed the rule, but I do not trust them by eye:** TIC 273934002 is a restless star, and TIC 99233805 has dark points outside the eclipse too.
 - Six have a second possible period (column `second_solution`).
 - For the other 74 tested stars ZTF decides nothing. It never had enough good nights at every date that Gaia's period allows, so I cannot say of a single one that the eclipse did *not* repeat.
@@ -46,7 +46,7 @@ For the other 29 stars I found no earlier report of a second eclipse (Snowstar38
 
 ## The next eclipses, fixed now
 
-[forecast.csv](forecast.csv) lists 256 eclipses of 23 stars from 30 December 2026 to the end of 2028. **It was made on 27 December 2026; the date of the commit is the proof. It will not be changed.** Corrections and results go into new files. Left out are the two doubtful stars, the other five with a second possible period, and TIC 230668688: it has three stars, and there the clock can wander.
+[forecast.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/second_witness/forecast.csv) lists 256 eclipses of 23 stars from 30 December 2026 to the end of 2028. **It was made on 27 December 2026; the date of the commit is the proof. It will not be changed.** Corrections and results go into new files. Left out are the two doubtful stars, the other five with a second possible period, and TIC 230668688: it has three stars, and there the clock can wander.
 
 Some of the first ones that are deep and well timed (times are UT for the Earth, middle of the eclipse):
 

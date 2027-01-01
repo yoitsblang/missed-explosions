@@ -26,7 +26,7 @@ I wrote down the rule before measuring: gas if the disc stands out by more than 
 | 20 known planetary nebulae | 4.8 to 79 for 19 of them. One failed, 1.6 (a bright star beside it) |
 | **this disc** | **15.7** (11 to 25), 14.5 times the scatter |
 
-The filter only lets light through that is hardly shifted (up to about 2,800 km/s), so a distant galaxy cannot do this. Honest detail: I had looked at the picture once before I wrote the rule, and for the small nebulae and bright galaxies I had to measure the whole object with its core, because my star mask covered them. Numbers: [h_alpha_test.csv](h_alpha_test.csv), rule and program in `code/`.
+The filter only lets light through that is hardly shifted (up to about 2,800 km/s), so a distant galaxy cannot do this. Honest detail: I had looked at the picture once before I wrote the rule, and for the small nebulae and bright galaxies I had to measure the whole object with its core, because my star mask covered them. Numbers: [h_alpha_test.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/nebulae/h_alpha_test.csv), rule and program in `code/`.
 
 ## The first signs
 

@@ -5,7 +5,7 @@ In 2018 the Zwicky Transient Facility (ZTF) in California started to photograph 
 This is a list of 231 such places. In each one the light went missing for good, something shone there while the master was made and then faded, and it sits on a galaxy. None is in the official register of new stars (Transient Name Server) or in the other lists named below. The first 95 (H1 to H95) were published here on 25 December 2026. The other 136 came out of a second round, which also looked at the middles of galaxies and at fainter ones.
 
 <!-- register -->
-**80 of the 231 have official names now** (state: 29 December 2026, 11:00 UT). Brandon Lang reported them to the Transient Name Server on 28 December 2026: the ones with a sharp dot on the photos and enough good nights. See the column `register_name` in [list.csv](list.csv).
+**80 of the 231 have official names now** (state: 29 December 2026, 11:00 UT). Brandon Lang reported them to the Transient Name Server on 28 December 2026: the ones with a sharp dot on the photos and enough good nights. See the column `register_name` in [list.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_2018/list.csv).
 <!-- /register -->
 
 ![Six examples](examples.jpg)
@@ -25,7 +25,7 @@ On 29 May 2018 the Gaia satellite's alert team reported a new star, Gaia18bjh (A
 3. There had to be a second sign that something shone there at the right time. Either the source fades in the public light curves (146 of the 231), or it was brighter in 2018 by just as much light as is missing now (56), or the Gaia satellite saw a short-lived source at the spot (29).
 4. Anything within 10″ of a known event of that time was taken out, and so were known active galaxies, galaxies with the infrared colour of an active core, and known flaring stars.
 5. **The photo test.** I took ZTF photos from the time when it was brightest and subtracted photos taken a year or more later. If a star exploded there, one sharp dot is left. Every one of the 136 new ones had to show it.
-6. I looked at every light curve, galaxy and difference. 179 places with a doubt are in [less_certain.csv](less_certain.csv) and are not counted. Among them are a few that kept shining for more than a year or lit up again later.
+6. I looked at every light curve, galaxy and difference. 179 places with a doubt are in [less_certain.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_2018/less_certain.csv) and are not counted. Among them are a few that kept shining for more than a year or lit up again later.
 
 ## Why I think they are supernovae
 
@@ -55,9 +55,9 @@ That supernovae can sit in ZTF's masters is not my discovery. The ZTF team dealt
 
 | File | What is in it |
 |---|---|
-| [list.csv](list.csv) | the 231 events with places, dates, brightness, galaxy, photo test, Gaia source |
-| [light_curves.csv](light_curves.csv) | the public ZTF brightness measurements, 2018 to early 2020 |
-| [less_certain.csv](less_certain.csv) | 179 more that did not make the list, and why |
+| [list.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_2018/list.csv) | the 231 events with places, dates, brightness, galaxy, photo test, Gaia source |
+| [light_curves.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_2018/light_curves.csv) | the public ZTF brightness measurements, 2018 to early 2020 |
+| [less_certain.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_2018/less_certain.csv) | 179 more that did not make the list, and why |
 
 "Brightest seen" is the brightest moment in the public photos. The real peak may have been earlier. Brightness is that of the explosion alone, without its galaxy.
 

@@ -1,6 +1,6 @@
 # Three stars that cover each other
 
-**Published 27 December 2026. The dates in [forecast.csv](forecast.csv) are frozen: they will not be changed, and corrections go into new files.**
+**Published 27 December 2026. The dates in [forecast.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/three_stars/forecast.csv) are frozen: they will not be changed, and corrections go into new files.**
 
 > **Corrected the same day** after a second AI (Google's Gemini) went through everything. The dates stand. Wrong were the colour of the predicted depths, a missing credit and some details: see [CORRECTIONS.md](CORRECTIONS.md).
 
@@ -49,7 +49,7 @@ The best chances (times in UT at the Earth, middle of the dip):
 | 21 October 2028 | 16:16 ± 2 h | 6 hours | 25 % | 20 % |
 | 23 October 2028 | 09:46 ± 2 h | 5 hours | 26 % | 21 % |
 
-All dates until June 2029 with more than 1 % are in [forecast.csv](forecast.csv). Its depths are not for red light, as the heading says, but for the near-infrared band of TESS; the depths for each colour are in [forecast_depths_2026-12-27.csv](forecast_depths_2026-12-27.csv). The star never sets for places north of about 18 degrees, and a telescope of 20 cm with a camera is enough. The first dip of July 2027 suits Europe, the second one East Asia.
+All dates until June 2029 with more than 1 % are in [forecast.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/three_stars/forecast.csv). Its depths are not for red light, as the heading says, but for the near-infrared band of TESS; the depths for each colour are in [forecast_depths_2026-12-27.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/three_stars/forecast_depths_2026-12-27.csv). The star never sets for places north of about 18 degrees, and a telescope of 20 cm with a camera is enough. The first dip of July 2027 suits Europe, the second one East Asia.
 
 **And a slow one:** the pair's own small dips are at their deepest now (2.5 and 3.1 % in TESS, measured as in the picture). They will shrink to about 0.6 % by 2037 and then grow again, with a rhythm of 22 to 23 years. In the second solution they nearly vanish around 2039.
 
@@ -72,6 +72,6 @@ All dates until June 2029 with more than 1 % are in [forecast.csv](forecast.csv)
 - **Not checked:** the 13 compact triples of Pate (Zenodo 25662858, files closed until 2030). If the star is one of them, Pate was first.
 - The missing light comes from the star's own place in the TESS pictures; the next star brighter than magnitude 18.5 is 54 arcseconds away. Seven fainter ones are closer (29 to 53 arcseconds); each has at most 2 % of its light.
 
-**Files:** [CORRECTIONS.md](CORRECTIONS.md), [forecast_depths_2026-12-27.csv](forecast_depths_2026-12-27.csv), [solution.json](solution.json) (all numbers with their formal errors; the errors in the table above are wider on purpose), [light_tess.csv](light_tess.csv), [light_ztf.csv](light_ztf.csv), code in [code/three_stars](../code/three_stars).
+**Files:** [CORRECTIONS.md](CORRECTIONS.md), [forecast_depths_2026-12-27.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/three_stars/forecast_depths_2026-12-27.csv), [solution.json](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/three_stars/solution.json) (all numbers with their formal errors; the errors in the table above are wider on purpose), [light_tess.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/three_stars/light_tess.csv), [light_ztf.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/three_stars/light_ztf.csv), code in [code/three_stars](../code/three_stars).
 
 *Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed. Data: Gaia DR4 (ESA), TESS full-frame pictures through TESScut (NASA/MAST), ZTF through the SNAD viewer.*

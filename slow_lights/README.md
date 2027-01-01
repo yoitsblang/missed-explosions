@@ -39,13 +39,13 @@ ZTF19abdcamt is at the very centre of its galaxy. So it can also be a star torn 
 - There is no spectrum of any of them, as far as I know, and now nobody can take one. A spectrum of the three galaxies would still give the distances, and would show whether the core of the first one is active.
 - A core that is almost always asleep and flares once in a decade cannot be ruled out for ZTF19abdcamt.
 - There is a gap in the data each spring, when the Sun is in the way. The dates of the drops are uncertain by that much.
-- "On no list" means: nothing within 60″ in the Transient Name Server (26 December 2026), the Open Supernova Catalog and the other lists named in [hidden_2018](../hidden_2018/README.md), and nothing in VSX and Milliquas. SIMBAD did not answer. The three also stand in my own list of [less certain holes](../hidden_2018/less_certain.csv).
+- "On no list" means: nothing within 60″ in the Transient Name Server (26 December 2026), the Open Supernova Catalog and the other lists named in [hidden_2018](../hidden_2018/README.md), and nothing in VSX and Milliquas. SIMBAD did not answer. The three also stand in my own list of [less certain holes](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_2018/less_certain.csv).
 
 ## One that did not make it
 
 A fourth light, **ZTF19aasckyb** (16:38:02.93 +42:54:16.0), looked best of all: flat for half a year in 2018, then a smooth fade over a year. But a public spectrum of its galaxy exists, taken by the [DESI](https://data.desi.lbl.gov/doc/releases/dr1/) survey in June 2021. It shows a broad line of magnesium at a redshift of 0.950. So the light comes from a faint quasar, a black hole that feeds all the time, more than seven billion light-years away. In 2018 it was about four times as bright as in the years after. Quasars do flare now and then, so this is no lost supernova.
 
-If you know of an earlier report of one of these, please open an issue and I will credit it. The measurements are in [measurements.csv](measurements.csv).
+If you know of an earlier report of one of these, please open an issue and I will credit it. The measurements are in [measurements.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/slow_lights/measurements.csv).
 
 ---
 

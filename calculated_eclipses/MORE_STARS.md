@@ -1,6 +1,6 @@
 # Eleven more stars
 
-**Made on 27 December 2026. [forecast_addition_2.csv](forecast_addition_2.csv) lists 25 eclipses of these 11 stars from January 2027 to December 2028. The date of the commit on GitHub is the proof. The file will not be changed; results and corrections go into new files.**
+**Made on 27 December 2026. [forecast_addition_2.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/calculated_eclipses/forecast_addition_2.csv) lists 25 eclipses of these 11 stars from January 2027 to December 2028. The date of the commit on GitHub is the proof. The file will not be changed; results and corrections go into new files.**
 
 The [first list](README.md) had stars that got darker in two rounds of their orbit in ZTF pictures, or once in ZTF and once in TESS. 493 other stars had only one dark night at a calculated time. For those I looked in two more places: in ZTF's alerts about missing light, which cover the last year, and in months of TESS light around the other calculated times. I also ran the rest of the Gaia list, 9,034 stars with ZTF light curves, through the same rule.
 

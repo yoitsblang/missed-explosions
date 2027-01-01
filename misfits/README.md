@@ -67,7 +67,7 @@ J101948.24+051328.8 and J123444.21-043622.3 have no quasar lines at all. Both sh
 
 ## A second list: 951 quasars that cannot exist
 
-The Sloan survey's public table has the same problem in a stronger form. Its older spectra (SDSS I to IV, still in Data Release 20) contain 990 entries for 951 objects marked "quasar", farther than redshift 5.1, without any warning, that show clear blue light. That is impossible: at such a distance hydrogen on the way swallows all blue light. 277 of them stand in Milliquas with a good distance, and not one agrees with Sloan's value. Many others are ordinary stars. Specialists know that this program is not reliable at large distances, and the hand-checked Sloan quasar catalogue does not contain these errors. But the raw table gives no hint. The list is in [sloan_impossible.csv](sloan_impossible.csv).
+The Sloan survey's public table has the same problem in a stronger form. Its older spectra (SDSS I to IV, still in Data Release 20) contain 990 entries for 951 objects marked "quasar", farther than redshift 5.1, without any warning, that show clear blue light. That is impossible: at such a distance hydrogen on the way swallows all blue light. 277 of them stand in Milliquas with a good distance, and not one agrees with Sloan's value. Many others are ordinary stars. Specialists know that this program is not reliable at large distances, and the hand-checked Sloan quasar catalogue does not contain these errors. But the raw table gives no hint. The list is in [sloan_impossible.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/misfits/sloan_impossible.csv).
 
 ## What this does not say
 
@@ -77,8 +77,8 @@ The Sloan survey's public table has the same problem in a stronger form. Its old
 
 ## Files
 
-- [misfits.csv](misfits.csv): all 389, with DESI's value, my value, every other value I found, and the infrared test
-- [sloan_impossible.csv](sloan_impossible.csv)
+- [misfits.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/misfits/misfits.csv): all 389, with DESI's value, my value, every other value I found, and the infrared test
+- [sloan_impossible.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/misfits/sloan_impossible.csv)
 - [code](code/): the programs, [the rules and the log](code/RULES.md), and my readings as they were frozen before the comparison
 
 ## Data and thanks

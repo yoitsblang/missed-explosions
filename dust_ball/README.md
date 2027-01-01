@@ -27,7 +27,7 @@ Dust in the Milky Way carries tiny flakes of soot (chemists call them PAHs). Sta
 
 ![Extra light at the colour of soot](soot.png)
 
-*Light above the even glow beside it. The lines show how much empty places nearby scatter. Table: [soot.csv](soot.csv).*
+*Light above the even glow beside it. The lines show how much empty places nearby scatter. Table: [soot.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/dust_ball/soot.csv).*
 
 The ball has extra light at exactly that colour, 3.5 times the scatter. Another dust cloud from my list looks the same (3.4 times), a galaxy shows nothing (0.6 times). None of the empty places is as bright as the ball. **But before I looked I had set the limit at 4 times, so by my own rule this is no answer yet.** The satellite keeps coming back to the same place, and more pictures will decide it.
 
@@ -56,8 +56,8 @@ Written down on 28 December 2026:
 
 I looked at 511 faint glows with the colour of starlight, 5 to 10 degrees from the band of the Milky Way. 223 are also on the old plates. Every one got the test "stars or dust". It recognised 71 of 84 known galaxies.
 
-- [dust_glows.csv](dust_glows.csv): **12 glows are dust**, this one among them. Most are pieces of longer wisps. Four others are small and stand alone (102, 94, 197, 103), but none is as round.
-- [unlisted_galaxies.csv](unlisted_galaxies.csv): **9 galaxies that are in no galaxy list I could read**, and 8 more undecided ones. The NASA database has only nameless infrared points at these places. They are ordinary galaxies hidden behind the stars of the Milky Way.
+- [dust_glows.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/dust_ball/dust_glows.csv): **12 glows are dust**, this one among them. Most are pieces of longer wisps. Four others are small and stand alone (102, 94, 197, 103), but none is as round.
+- [unlisted_galaxies.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/dust_ball/unlisted_galaxies.csv): **9 galaxies that are in no galaxy list I could read**, and 8 more undecided ones. The NASA database has only nameless infrared points at these places. They are ordinary galaxies hidden behind the stars of the Milky Way.
 - Two glows were known gas nebulae, PHR J0745-3535 and LoTr 8. The search finds the right things.
 
 ## What is weak

@@ -39,7 +39,7 @@ The idea that a young white dwarf spins up by shrinking is not mine: Popov and o
 
 ASAS-SN has watched this part of the sky since 2018 in blue-green light. I have not looked at its data for this star yet; it opens for me on 28 December 2026 at 19:00 (US East).
 
-The steady clock: first wave brightest at BJD(TDB) 2457952.454540 + N × 0.0248943456 days. For each calendar year in which ASAS-SN shows the beat with more than 4 errors, I measure how many minutes it comes early. Then I fit *constant + s × [curve.csv](curve.csv)*, with errors widened to the real scatter of the years.
+The steady clock: first wave brightest at BJD(TDB) 2457952.454540 + N × 0.0248943456 days. For each calendar year in which ASAS-SN shows the beat with more than 4 errors, I measure how many minutes it comes early. Then I fit *constant + s × [curve.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/speeding_star/curve.csv)*, with errors widened to the real scatter of the years.
 
 - **Survives:** *s* within 2 errors of 1, and more than 3 errors away from 0.
 - **Fails:** *s* within 2 errors of 0 while the error is 0.33 or less, or *s* negative by more than 2 errors.
@@ -49,7 +49,7 @@ The finished program is [code/exam_speed.py](code/exam_speed.py). On made-up dat
 
 ## The forecast
 
-[forecast.csv](forecast.csv) gives one bright moment per month from 2027 to 2033, for both cases. It will not be changed.
+[forecast.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/speeding_star/forecast.csv) gives one bright moment per month from 2027 to 2033, for both cases. It will not be changed.
 
 - **Right:** in 2030 the bright moments come 9 to 15 minutes earlier than the steady clock says.
 - **Wrong:** they come within 4 minutes of it.

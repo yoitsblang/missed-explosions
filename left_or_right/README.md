@@ -29,7 +29,7 @@ The simplest reading: one small field leans by chance, and the sky as a whole do
 5. With the coin still on, every group had to come out even. It did (largest difference 1.5 errors).
 6. A second sample of 30,607 galaxies was chosen without the Euclid team's artificial intelligence, in case that prefers one direction. Result: 49.89 ± 0.29 per cent.
 
-The full record, with every time and every change: **[RULES.md](RULES.md)**. All shares: [Euclid](euclid_result.txt), [Webb](webb_result.txt). [Programs, my blind answers and the two coins](code/).
+The full record, with every time and every change: **[RULES.md](RULES.md)**. All shares: [Euclid](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/left_or_right/euclid_result.txt), [Webb](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/left_or_right/webb_result.txt). [Programs, my blind answers and the two coins](code/).
 
 ## What went wrong on the way
 

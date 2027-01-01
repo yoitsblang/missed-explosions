@@ -55,7 +55,7 @@ The flicker said "one quasar". If that is right, a galaxy has to stand in front.
 
 **What doesn't fit neatly:** in the simplest lens the galaxy stands closer to the fainter dot. Here it stands near the middle, a little closer to the brighter one. A lopsided galaxy, a neighbour, or stars in it that brighten one image could do that. So could a small error in my star template.
 
-**What is missing:** a spectrum of each dot and the distance of the galaxy. Until then it is a strong candidate, not a proven lens. All numbers are in [galaxy.csv](galaxy.csv).
+**What is missing:** a spectrum of each dot and the distance of the galaxy. Until then it is a strong candidate, not a proven lens. All numbers are in [galaxy.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/twin_quasars/galaxy.csv).
 
 ## The Hubble exam
 
@@ -70,7 +70,7 @@ After this page was public I found that the Hubble telescope had photographed ma
 - **J2244-0550 and J2343+0435, called one quasar: not settled.** Both show a little extra light in a fitting place, but less than my limit.
 - **What the flicker missed:** in J2122-1621 Hubble shows a galaxy between the dots, so it is probably a lens. The flicker could not tell (likeness 0.23).
 
-**An honest word about the method.** I wanted to decide by numbers alone. The first version failed its own test, because cosmic ray hits had slipped in among my comparison stars. The repaired version is still too coarse for most pictures. So the three pairs in the picture are judged by eye, where the light is plain to see. The people who took the pictures may well know all this already. I found no paper about it yet. All values are in [hubble.csv](hubble.csv).
+**An honest word about the method.** I wanted to decide by numbers alone. The first version failed its own test, because cosmic ray hits had slipped in among my comparison stars. The repaired version is still too coarse for most pictures. So the three pairs in the picture are judged by eye, where the light is plain to see. The people who took the pictures may well know all this already. I found no paper about it yet. All values are in [hubble.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/twin_quasars/hubble.csv).
 
 ## Why I believe it
 
@@ -88,10 +88,10 @@ After this page was public I found that the Hubble telescope had photographed ma
 
 ## The tables
 
-- **[pairs.csv](pairs.csv)**: all 74 pairs with positions, brightness, flicker, likeness, all chance values and the verdict.
-- **[leak.csv](leak.csv)**: the leak for each of the 197 quasar and star pairs.
-- **[hubble.csv](hubble.csv)**: the Hubble exam, picture by picture.
-- **[galaxy.csv](galaxy.csv)**: the galaxy in front of J0131+3624, picture by picture, with the star-pair controls.
+- **[pairs.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/twin_quasars/pairs.csv)**: all 74 pairs with positions, brightness, flicker, likeness, all chance values and the verdict.
+- **[leak.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/twin_quasars/leak.csv)**: the leak for each of the 197 quasar and star pairs.
+- **[hubble.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/twin_quasars/hubble.csv)**: the Hubble exam, picture by picture.
+- **[galaxy.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/twin_quasars/galaxy.csv)**: the galaxy in front of J0131+3624, picture by picture, with the star-pair controls.
 
 Data: ESA Gaia DR4 (tables grav_lens_component and grav_lens_observation), Pan-STARRS, CFHT MegaCam pictures of the PAndAS survey (PI Alan McConnachie) from the Canadian Astronomy Data Centre, NASA/ESA Hubble pictures from MAST (programs 17308, 17455, 9744, 14254, 15320, 15652). Spectra by others: Lemon and others 2023 ([arXiv 2206.07714](https://arxiv.org/abs/2206.07714)), [arXiv 2501.08541](https://arxiv.org/abs/2501.08541). Picture candidates: He and others 2023 (A&A 672, A123).
 

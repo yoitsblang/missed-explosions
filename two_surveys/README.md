@@ -271,7 +271,7 @@ So the only verdicts kept are the ones the working half gives.
 
 ![Ten quasars the picture decides](figures/decided.png)
 
-**Ten objects, listed in [`data/decided.csv`](data/decided.csv).** The
+**Ten objects, listed in [`data/decided.csv`](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_surveys/data/decided.csv).** The
 control's error rate predicts 0.3 of them by chance. Eight are in SDSS's
 catalogue at redshift 4.02 to 6.59 and are plainly resolved galaxies;
 DESI puts them at 0.06 to 0.40, and in seven of the eight the ratio is
@@ -383,8 +383,8 @@ two surveys disagree, not that either one is wrong. Only the two objects
 in the table above are decided, and they are decided by the picture, not
 by the count.
 
-Working files: [`data/lya_crossings.csv`](data/lya_crossings.csv) (all
-1,242) and [`data/lya_decided.csv`](data/lya_decided.csv) (the ten).
+Working files: [`data/lya_crossings.csv`](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_surveys/data/lya_crossings.csv) (all
+1,242) and [`data/lya_decided.csv`](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_surveys/data/lya_decided.csv) (the ten).
 
 ## Each survey against itself
 
@@ -541,7 +541,7 @@ So for 167 of 191 there is one published answer and one that is not, and
 for 24 there is one from each program or phase. The 99 serious ones are
 therefore not 99 wrong published redshifts.
 
-The new answers are in [`data/self_meta_dr1.csv`](data/self_meta_dr1.csv),
+The new answers are in [`data/self_meta_dr1.csv`](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_surveys/data/self_meta_dr1.csv),
 made by [`code/dr1all.py`](code/dr1all.py) and counted by
 [`code/dr1sum.py`](code/dr1sum.py). `data/double_primary.csv`,
 `data/self_meta.csv` and `code/selfmeta.py` are the faulty ones. They stay
@@ -620,18 +620,18 @@ clean flag. It publishes the 0.0581. The same is true of the other SDSS
 case. So on the two SDSS objects the rule decides, SDSS keeps the right
 one both times.
 
-List: [`data/self_decided.csv`](data/self_decided.csv). Code:
+List: [`data/self_decided.csv`](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_surveys/data/self_decided.csv). Code:
 [`code/selfphoto.py`](code/selfphoto.py).
 
-Files: [`data/self_disagree.csv`](data/self_disagree.csv) (all 198 DESI),
-[`data/sdss_self_disagree.csv`](data/sdss_self_disagree.csv) (all 1,048
-SDSS), [`data/self_vs_sdss.csv`](data/self_vs_sdss.csv),
-[`data/self_primary.csv`](data/self_primary.csv). Code:
+Files: [`data/self_disagree.csv`](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_surveys/data/self_disagree.csv) (all 198 DESI),
+[`data/sdss_self_disagree.csv`](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_surveys/data/sdss_self_disagree.csv) (all 1,048
+SDSS), [`data/self_vs_sdss.csv`](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_surveys/data/self_vs_sdss.csv),
+[`data/self_primary.csv`](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_surveys/data/self_primary.csv). Code:
 [`code/self.py`](code/self.py), [`code/self_sdss.py`](code/self_sdss.py).
 
 ## The list
 
-[`data/disagree_list.csv`](data/disagree_list.csv) - all 2,675, sorted by
+[`data/disagree_list.csv`](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_surveys/data/disagree_list.csv) - all 2,675, sorted by
 how badly the two disagree. Columns: position, DESI's distance, SDSS's
 distance, the size of the difference, the pair of lines the fingerprint
 names (blank where no ratio fits), and which survey gives the larger

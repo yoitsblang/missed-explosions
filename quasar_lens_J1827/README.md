@@ -45,7 +45,7 @@ I tested it on objects whose answer is known.
 - **Galaxy distance, second test, on 19 fresh lenses, with the stricter limit written down first: passed.** 12 of 13 right above the limit, 18 of 19 in all, typical error 0.02. *(Later the same day, on 70 more lenses: 15 of 18 above the limit. In all 31 of 35. See [lens_distances](../lens_distances/README.md).)* J1827+7126 is far above that limit (3,071; the limit is 1,000).
 - **Galaxy in the Euclid pictures:** found in 14 of 16 proven lenses; false alarm in 1 of 62 made-up quasar and star pairs.
 
-The tables: [known lenses](test_known_lenses.csv), [single quasars](test_single_quasars.csv), [spectrum of J1827+7126](spectrum_J1827.csv). The programs are in [code](code).
+The tables: [known lenses](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_lens_J1827/test_known_lenses.csv), [single quasars](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_lens_J1827/test_single_quasars.csv), [spectrum of J1827+7126](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/quasar_lens_J1827/spectrum_J1827.csv). The programs are in [code](code).
 
 ## Who did what before
 

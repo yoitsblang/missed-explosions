@@ -1,10 +1,10 @@
 # The exam: two sets of data this model has never seen
 
-Written and pushed on 28 December 2026 **before** either set of data was downloaded. The time of the commit is the proof. The model is the frozen one behind [forecast.csv](forecast.csv); it is not fitted again. Results will go into a new file, also if they are bad.
+Written and pushed on 28 December 2026 **before** either set of data was downloaded. The time of the commit is the proof. The model is the frozen one behind [forecast.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_third_star/forecast.csv); it is not fitted again. Results will go into a new file, also if they are bad.
 
 ## What the model says about the past
 
-From [exam_prediction.csv](exam_prediction.csv), made with [code/exam.py](code/exam.py). "Late" is against the straight clock of the forecast page.
+From [exam_prediction.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/hidden_third_star/exam_prediction.csv), made with [code/exam.py](code/exam.py). "Late" is against the straight clock of the forecast page.
 
 | Year | Third star, all data | Third star, without the old data | Plain pair, no third star | Simple curve through the TESS times |
 |---|---|---|---|---|

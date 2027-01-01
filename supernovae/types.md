@@ -23,7 +23,7 @@ Written 28 December 2026. Nobody took a proper spectrum of these supernovae whil
 | Right type | 90% | **97%** (149 of 153 answers) |
 | Right distance (redshift within 0.02) | 90% | **100%** (153 of 153, half of them within 0.003) |
 
-It answered 153 of 293 usable ones and said "don't know" to the rest. All answers: [types_exam.csv](types_exam.csv).
+It answered 153 of 293 usable ones and said "don't know" to the rest. All answers: [types_exam.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/types_exam.csv).
 
 **The first version failed this exam** (87% right types). I changed it, froze it again and used fresh supernovae for the second exam. Both are in [code_types](code_types).
 
@@ -35,7 +35,7 @@ It answered 153 of 293 usable ones and said "don't know" to the rest. All answer
 | active galaxy cores and torn stars | 87 | **5 (6%)** |
 | other rare flashes | 5 | 0 |
 
-All five wrong calls in galaxy cores were "type II". My limit, set before, was 5%. So **type II close to the centre of a galaxy (within 1.5 arcseconds) cannot be trusted**. None of the type II answers below is that close; the nearest is 3.4 arcseconds away. Four type Ia answers are (S7, S29, S38, S192); no core was ever called Ia. All answers: [types_impostors.csv](types_impostors.csv).
+All five wrong calls in galaxy cores were "type II". My limit, set before, was 5%. So **type II close to the centre of a galaxy (within 1.5 arcseconds) cannot be trusted**. None of the type II answers below is that close; the nearest is 3.4 arcseconds away. Four type Ia answers are (S7, S29, S38, S192); no core was ever called Ia. All answers: [types_impostors.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/types_impostors.csv).
 
 **3. The galaxies agree.** The program never sees which galaxy a supernova is in. For 19 of the 42, other astronomers have measured the distance of the galaxy. **All 19 agree within 0.01 in redshift.** When I shuffle the 19 distances, not one of 200,000 tries fits that well.
 
@@ -101,7 +101,7 @@ Distance = how long the light travelled, in million years. It uses the measured 
 | S196 | - | Ia | 0.053 | - | 710 | Gaia19dob | noisy |
 | S200 | SN 2016jqa | II | 0.045 | - | 610 | SN2018fmf |  |
 
-More columns: [types.csv](types.csv). All 42 curves: [types_all.png](types_all.png).
+More columns: [types.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/supernovae/types.csv). All 42 curves: [types_all.png](types_all.png).
 
 ## Credit
 
