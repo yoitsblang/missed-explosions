@@ -1050,3 +1050,14 @@ colours cannot see at all, so nothing is claimed about who is wrong there.
 Nothing here says how often SDSS makes this mistake overall, only that it
 made it in these 108 of 839,964 clean pairs; galaxies SDSS measured where
 DESI never looked are not in the count.
+
+
+## Entry 18, 1 January 2027, 13:28 ET: entry 17 corrected
+Seen while fetching pictures for a post: one galaxy stood in the 108 twice. The 856,705 are pairs, not galaxies
+(760,729 galaxies within 1.5 arcsec; the repeats are one SDSS spectrum matched to several DESI rows). One clean pair
+per galaxy at random (seed 20270101): 744,668 galaxies, 2,029 disagree, real list 1,289 against a slid median of
+1,189.5 and maximum 1,286, spike 104 against 3.1. The 108 pairs are 105 galaxies; the colour rule judged 54: 53 DESI,
+1 SDSS. After the fact: three DESI answers lie above z = 1.635, where [O II] is outside DESI's range; the three are red
+and fit SDSS. Entry 17's sentence "108 SDSS spectra are at the wrong distance" was too strong and is withdrawn:
+53 SDSS errors, 4 DESI errors, 48 open. Rules from it: count objects and not pairs; a verdict covers only what was judged;
+check that each survey could see the line at all.

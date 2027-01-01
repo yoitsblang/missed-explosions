@@ -629,91 +629,100 @@ SDSS), [`data/self_vs_sdss.csv`](https://raw.githubusercontent.com/yoitsblang/mi
 [`data/self_primary.csv`](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_surveys/data/self_primary.csv). Code:
 [`code/self.py`](code/self.py), [`code/self_sdss.py`](code/self_sdss.py).
 
-## The same test on 856,705 galaxies, and one mistake it caught
+## The same test on 760,729 galaxies, and one mistake it caught
+
+> **Corrected on 1 January 2027, 1:30 PM ET, half an hour after this section
+> first went up.** It said that 108 SDSS spectra were wrong and that DESI had
+> all 108 right. Two things were wrong with that. Some galaxies were measured
+> more than once and had been counted more than once: the 108 pairs are 105
+> galaxies. And the verdict was stretched over all of them, although the
+> colours had decided only about half, and in four galaxies the evidence
+> points the other way: there DESI is the one that is wrong. The text below
+> is the corrected one.
 
 Everything above is quasars. Galaxies were pulled next, and the test was
 written down before a single one was fetched, including the warning that it
 would probably fail: a galaxy's named lines span a factor of 1.8 in
 wavelength where a quasar's span a factor of 5, so the ratios crowd, and two
 thirds of any galaxy disagreement would land on some named swap for nothing.
-
 That warning was right, and it is why the blanket number is not quoted here.
-What survived is narrower and much harder.
 
 **The sample.** 14.7 million DESI galaxy redshifts against 2,790,220 SDSS
-galaxy spectra, matched within 1 arcsecond and alone inside 3: **856,705
-galaxies measured by both**. Of those, 839,964 are clean on both sides, and
-**2,260 disagree by more than 1 per cent** — 0.27 per cent, a little better
-than the quasars' 0.35 per cent.
+galaxy spectra, matched within 1 arcsecond and alone inside 3, give 856,705
+pairs of measurements of **760,729 different galaxies**. 744,668 of them have
+a pair that is clean on both sides. Taking one such pair per galaxy, drawn at
+random, **2,029 disagree by more than 1 per cent** (0.27 per cent, a little
+better than the quasars' 0.35).
 
-**The control had to be replaced.** The first one drew made-up ratio lists
-into the gaps between the real ratios, and only 5 per cent of the span was
-free, so "no made-up list did as well" meant nothing. The fair version slides
-the real list as a whole, which keeps its crowding. On the clean pairs the
-real list catches 1,443, and 146 slid copies catch a median of 1,336, at most
-1,442. A real excess, but only about a hundred pairs — and it is not spread
-out. It is three spikes.
+**The control.** The whole list of real line ratios is slid sideways, which
+keeps its crowding. The real list catches 1,289 disagreements; 146 slid
+copies catch a median of 1,189 and at most 1,286. A real excess of about a
+hundred, and it is not spread out. It is three spikes.
 
 ![Where the clean galaxy disagreements sit](figures/gal_fingerprint.png)
 
 | ratio of the two answers | what that is | found | expected | |
 |---|---|---|---|---|
-| 1.7612 | [O II] 3727 read as H-alpha 6563 | **108** | 3.4 | 57 sigma |
-| 1.0121 | [O III] 4959 against [O III] 5007 | 36 | 10.2 | 8.1 sigma |
-| 1.3425 | [O II] against [O III] 5007 | 21 | 5.2 | 6.9 sigma |
+| 1.7612 | [O II] 3727 against H-alpha 6563 | **104** | 3.1 | 57 sigma |
+| 1.0121 | [O III] 4959 against [O III] 5007 | 30 | 8.4 | 7.4 sigma |
+| 1.3425 | [O II] against [O III] 5007 | 21 | 4.4 | 7.9 sigma |
 
-### The big spike is one-sided, and it can be settled
+(With every clean pair kept instead of one per galaxy, the big spike holds
+108 pairs of 105 galaxies. The list below has all 105.)
 
-In **108 of the 108**, DESI gives the higher redshift. So DESI is calling
-that line [O II] and SDSS is calling it H-alpha, and in every one of these
-galaxies one of the two is wrong.
+### Who is wrong
 
-The colours of the galaxy itself can say which. The rule for it was written
-down before any galaxy was pulled and has not been touched since: build the
-track of g−r and r−i against redshift from the galaxies the two surveys agree
-on, then ask which of the two answers the galaxy's own colours fit. It judged
-56 of the 108, and it chose **the DESI value 54 times and the SDSS value
-twice**. Across all clean disagreements it backs SDSS 394 to 160, so it is
-not a rule that merely likes DESI.
+In all 105, DESI gives the higher redshift: it has the answer that goes with
+[O II], and SDSS the one that goes with H-alpha. One of the two is wrong each
+time. Three things can say which.
 
-**The obvious objection, and the test of it.** A colour track could simply
-prefer the higher of two redshifts a factor 1.76 apart. So a false answer was
-planted at exactly that factor in 40,000 galaxies whose redshift both surveys
-confirm. The rule falls for a false answer **below** the truth 1.00 per cent
-of the time, and for one **above** the truth **27.28 per cent** of the time.
-The bias is real, it is large, and it points against us.
+| | galaxies |
+|---|---|
+| the galaxy's own colours fit DESI's answer | **53** |
+| the colours fit SDSS's answer | 1 |
+| DESI's answer would put [O II] outside the range DESI can see | 3 |
+| not decided | 48 |
 
-It still cannot make this result. If these galaxies were really at the SDSS
-value, the rule would have picked DESI in about 15 of the 56, not 54. Putting
-numbers on it: 54 for DESI out of 56 has a probability of 0.09 if the
-galaxies are at the DESI value, and 2.8 × 10⁻²⁸ if they are at the SDSS
-value. Odds of about 10²⁶ to one.
+**The colours.** The rule was written down before any galaxy was pulled: build
+the track of g-r and r-i against redshift from the galaxies the two surveys
+agree on, then ask which of the two answers the galaxy's colours fit. It works
+up to redshift 1.2 and judged 54 of the 105. Across all clean disagreements
+(one pair per galaxy) it backs SDSS 361 to 158, so it does not simply like DESI.
 
-**So in 108 clean SDSS galaxy spectra the [O II] line was read as H-alpha and
-the galaxy was placed at the wrong distance.** Clean means SDSS's own warning
-flag is zero: nothing in the entry says anything is amiss. DESI has all 108
-right, and they are real galaxies at redshift 0.75 to 1.68, not nearby ones.
+**The attack on it.** A colour track could prefer the higher of two redshifts
+a factor 1.76 apart. So a false answer was planted at exactly that factor in
+40,000 galaxies whose redshift both surveys confirm. The rule falls for a
+false answer below the truth 1.00 per cent of the time, and for one above it
+27.28 per cent of the time. That bias is real and points against us. If all
+54 were really at the SDSS value, it would have picked DESI about 15 times,
+not 53.
+
+**The three out of reach.** DESI's spectra end at 9,824 angstroms, so it
+cannot see [O II] above redshift 1.635. Three of its answers lie above that.
+All three galaxies are red, which a galaxy at redshift 0.51 is and a faint
+blue star-forming one is not, and for one of them DESI's own second
+measurement gives 0.513, the same as SDSS. This check was thought of after
+the list was in hand, so it is a correction and not a test.
+
+**So: in 53 clean SDSS galaxy spectra [O II] was read as H-alpha and the
+galaxy was placed far too close. In four galaxies it is DESI that is wrong.
+48 stay open.** Most of the 48 are beyond redshift 1.2, where the colour track
+ends. Clean means that the survey's own warning flag is zero.
 
 Files: [data/gal_oii_halpha.csv](https://raw.githubusercontent.com/yoitsblang/missed-explosions/main/two_surveys/data/gal_oii_halpha.csv)
-— all 108, with both redshifts, the colour verdict and the two colours.
-Code: [code/gal.py](code/gal.py), [code/gal_fair.py](code/gal_fair.py),
-[code/gal_colour.py](code/gal_colour.py),
-[code/gal_oii_control.py](code/gal_oii_control.py).
+- all 105, with both redshifts, the two colours, who is right and what decided it.
+Code: [code/gal.py](code/gal.py), [code/onepergal.py](code/onepergal.py),
+[code/gal_fair.py](code/gal_fair.py), [code/gal_colour.py](code/gal_colour.py),
+[code/gal_oii_control.py](code/gal_oii_control.py), [code/gal_out2.py](code/gal_out2.py).
 
 **This mistake is not a new idea.** A single emission line that could be
 [O II] or H-alpha is one of the oldest known traps in redshift work, with
 papers devoted to it since the Canada-France Redshift Survey in 1995 and the
-DEEP2 survey in 2007. What is new here is not the trap but the list: 108
-named SDSS entries it caught, each with its position, where SDSS's own
-warning flag says nothing is wrong, and each decided against SDSS by a
-measurement that is neither survey's redshift.
+DEEP2 survey in 2007. What is new here is the list.
 
-**What it does not show.** The 52 pairs the colours could not judge are
-counted for neither side. The other two spikes are not settled: an [O III]
+**What it does not show.** The other two spikes are not settled: an [O III]
 4959-against-5007 mix-up moves the redshift by 1.2 per cent, which no colour
-can see, so we say only that the spike is there. And this is not a rate: it
-says these 108 of 839,964 clean pairs are wrong, not how often SDSS makes the
-mistake in galaxies DESI never looked at.
+can see. And this is not a rate for either survey.
 
 ## The list
 
